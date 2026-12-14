@@ -63,3 +63,19 @@ The Android app is the first delivery platform, not the limit of the overall amb
 - Do not promote a future or parked idea to active without the user's direction.
 - Do not use the separately archived old Goal Model.
 - See [TASKS.md](TASKS.md) for the practical route to each goal.
+
+
+## Finished MyAi app — end reference
+
+The finished Android app is the product end reference for the current MyAi 2.0 programme. It should bring the following capabilities together as one coherent experience on the initial target device, Samsung Galaxy A14 5G (4 GB RAM baseline):
+
+- **Brain:** genuine AI conversation and useful responses.
+- **Memory:** remember, retrieve and manage information and experiences with clear provenance and user control.
+- **Personality:** a recognisable character that can develop over time within approved boundaries.
+- **Mood:** changing simulated emotional states that can respond to context without implying consciousness or literal human feelings.
+- **Orientation:** understand and follow its identity, purpose and operating boundaries.
+- **Body and interaction:** a usable app interface and interaction through supported input methods.
+- **Speech:** voice input and spoken output as supported, integrated interaction capabilities.
+- **Diagnostics and recovery:** report operational state accurately and support safe handling of failures.
+
+This is the end reference, not a requirement to implement every capability in the current beta. Preserve the existing goals and their IDs; use the milestone roadmap to deliver the capabilities in manageable stages. Any new goal or change to the end reference remains subject to the user's approval.
