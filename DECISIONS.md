@@ -8,19 +8,19 @@
 
 ## Main-goal sequence — current
 1. Complete the MyAi 2.0 Records Foundation — complete.
-2. Complete MyAi 2.0 Architecture and Source-Code Design — current.
-3. Develop the MyAi 2.0 Source Code Map — next, after Goal 2 approval.
-4. Get the MyAi 2.0 app testable.
-5. Resume MyAi 2.0 development.
+2. **Current primary goal: Build a working, installable and testable MyAi 2.0 beta app.**
+3. After a working beta exists, continue necessary architecture refinement and live source-code mapping for subsequent development.
+4. Resume broader MyAi 2.0 development and progress through the retained product milestones.
 
-All other existing goals remain retained unless the user explicitly changes them. The seven product milestones are retained in `MASTER_RECORD.md`.
+The user explicitly changed the priority on 14 December 2026: the working test beta app is now the primary goal. The former architecture/source-design and Source Code Map sequence is no longer a prerequisite gate. Preserve their approved decisions and useful design work; complete only what is necessary to build and test the beta. All future goals remain retained unless explicitly changed.
 
 ## Sequencing and approval — current
-- Complete and obtain user approval for the architecture/source-code design before beginning the Source Code Map.
-- Do not edit application source code as part of the current design-only goal.
-- The Source Code Map follows completion and approval of the architecture goal; app-testability follows the Source Code Map; development resumes after app-testability.
-- `/continue` never overrides an explicit stop boundary or required user approval.
-- Historical Records Foundation stop instructions remain part of the timeline but are no longer the current active-goal boundary.
+- Prioritise the smallest practical working beta that can be built, installed and manually tested on the Samsung Galaxy A14 5G (4 GB RAM baseline).
+- Inspect the live source repository and current build/CI state before making changes.
+- Source-code edits, focused builds and test preparation are now within the scope of this primary goal.
+- Do not add speculative features or complete architecture paperwork that does not materially help the working beta.
+- Preserve approved architecture decisions and existing data/behaviour; make only necessary changes and verify them.
+- `/continue` does not override explicit stop boundaries, required user approval or safety constraints.
 
 ## Repository roles
 - `PeareMichael/Myai-records`: authoritative project records.
@@ -109,3 +109,9 @@ The user requested that the proposed encryption and recovery work be added to th
 **Current-stage boundary:** this future goal does not approve a particular encryption scheme, key-recovery mechanism or backup implementation. During the active architecture-design goal, do only the necessary groundwork: identify data-protection boundaries and preserve interfaces that will allow secure storage and key management to be introduced later without redesigning modules. Keep existing storage compatible; do not migrate or encrypt existing records now without a separately reviewed design and explicit approval. The detailed proposal remains open, not an approved technical specification.
 
 Do not change the active main-goal sequence. Before activating this future goal, review dependencies and schedule it with the user against the retained product milestones and current main-goal sequence.
+
+
+## Approved priority change — working test beta app (14 December 2026)
+**Status: Approved by explicit user instruction; current primary goal.**
+
+The user changed the immediate priority to getting a working, installable and testable MyAi 2.0 beta app. This supersedes the former requirement to finish the full architecture/source-design goal and Source Code Map before touching application source. Preserve prior approved decisions and existing architecture work, but treat them as supporting material; complete only the design and engineering needed for a practical working beta. Source inspection, implementation, builds and test preparation are now in scope. Target baseline remains Samsung Galaxy A14 5G (4 GB RAM). The beta must be genuinely testable; CI/build success alone is not physical-device verification.
