@@ -125,3 +125,14 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Added G-10 Core Intelligence, G-11 Learning System and G-12 Integrated MyAi Operating System.
 - Aligned the Task Line with the new goal/milestone structure and added future tasks for Learning and full-system integration.
 - G-03 / M2 remains the active goal. The user's beta acceptance choice in T-002 remains open; no beta scope was assumed.
+
+
+### Interactive Goal Selection Centre and automatic command recommendation — 14 December 2026
+- User requested that /goal present selectable goal buttons in the same style as the /c Command Centre, allowing the user to choose which goal should be prioritised going forward.
+- User explicitly instructed that the complete behaviour be saved so nothing is lost; this is an approved workflow requirement.
+- The selector must show the overall vision, milestones and all goals with evidence-based status. Each goal button identifies its ID, title and status.
+- Selecting a goal explicitly changes the working priority. Reassess the Task Line, dependencies and ordering against the selected goal, the full Goal Line and future-readiness rule; preserve history and mark obsolete tasks superseded rather than deleting them.
+- Following selection and reassessment, automatically recommend the most useful next command based on current goal, task order, blockers and evidence. Recommendation is not execution; no command runs without the user's instruction.
+- G-03 / M2 remains the current priority until the user selects another goal.
+- The recommendation behaviour is not a separately approved /nextcmd command. /task/priority displays the ordered task plan without execution; /task/priority/continue is the explicit execution instruction described in COMMANDS.md.
+- Updated GOALS.md, TASKS.md, DECISIONS.md, MASTER_RECORD.md and COMMANDS.md; this timeline entry records the approved behaviour and boundaries.
