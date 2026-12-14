@@ -94,3 +94,18 @@ After the current core MyAi 2.0 goals and initial development sequence have been
 4. Define evaluation criteria and tests for continuity, appropriate emotional responses, stable behaviour, user control and safeguards against manipulative or unstable behaviour.
 
 This is a future main goal, not part of the currently active architecture-design goal and not permission to begin implementation now. Preserve the existing active goal order. Before activating this future goal, review dependencies and schedule it against the seven product milestones and the current main-goal sequence with the user. The approved architecture direction remains valid and can inform present design contracts without prematurely implementing these future capabilities.
+
+
+## Future main goal: MyAi Data Protection, Encryption and Recovery
+**Status: Approved as a future main goal; deferred, not active.**
+
+The user requested that the proposed encryption and recovery work be added to the future main goals. The user also clarified that the project should do what is necessary for the current stage. Accordingly:
+1. In a future dedicated goal, assess and implement appropriate encryption for private local data, including relevant Memory, Identity and Personality data, and private backups/exports.
+2. Design protected encryption-key storage and lifecycle using suitable Android platform facilities, including key loss, device reset/uninstall, rotation and recovery implications.
+3. Design an optional user-controlled encrypted backup and a safe recovery route, without silently uploading private data.
+4. Define migration, compatibility, integrity and rollback safeguards before encrypting or transforming existing stored data.
+5. Verify performance, usability and recovery behaviour on the target device.
+
+**Current-stage boundary:** this future goal does not approve a particular encryption scheme, key-recovery mechanism or backup implementation. During the active architecture-design goal, do only the necessary groundwork: identify data-protection boundaries and preserve interfaces that will allow secure storage and key management to be introduced later without redesigning modules. Keep existing storage compatible; do not migrate or encrypt existing records now without a separately reviewed design and explicit approval. The detailed proposal remains open, not an approved technical specification.
+
+Do not change the active main-goal sequence. Before activating this future goal, review dependencies and schedule it with the user against the retained product milestones and current main-goal sequence.
