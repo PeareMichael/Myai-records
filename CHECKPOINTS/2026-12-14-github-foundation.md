@@ -43,3 +43,18 @@ This confirms the connector can write and read back content in the records repos
 4. Review the resulting repository tree and commit history.
 5. Prepare minimal purpose/readme documentation for the source-code and beta repositories.
 6. Reconcile the older Library master record and checkpoints without deleting historical sources.
+
+## Additional completed work
+
+- Created and fetched back the records baseline files: `README.md`, `MASTER_RECORD.md`, `WORKSTREAMS.md`, `COMMANDS.md`, `TIMELINE.md` and this checkpoint. All exact-content comparisons passed.
+- Reconciled the preserved Library Master Record V2 and GitHub Recovery Checkpoint into the current master record. Added the Fact/Experience/Imagination memory classes, memory privacy constraints, destructive-action confirmation/export approval boundaries, and historical Kotlin/Compose/Material 3/API/Gradle/JDK baseline with an explicit instruction to recheck source before relying on it.
+- Added and fetched back purpose/scope READMEs in the source-code and beta repositories. No application source, APK, or unverified artifact was copied.
+- Verified commit history: six commits in the records repository, one in source-code and one in beta at the time of this checkpoint update.
+
+## Current next actions
+
+1. Inspect the legacy source repository and its latest branch/commit/CI state; treat the old implementation details as historical until reverified.
+2. Prepare a non-destructive source inventory and migration proposal. Do not copy/move or delete legacy source without explicit user approval.
+3. Reconcile remaining Library records and checkpoints into GitHub while preserving the original Library files/backups.
+4. Test recovery using the new records repository as the starting point.
+5. Once the foundation is reliable, return to the Android product milestones.
