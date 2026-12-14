@@ -17,3 +17,9 @@
 - Reconciled additional approved memory/privacy constraints and historical Android baseline details from the preserved Library Master Record V2 and recovery checkpoint into `MASTER_RECORD.md`; fetched back and confirmed exact content.
 - Added purpose/scope `README.md` files to `MyAi-source-code` and `MyAi-2.0-beta`; each fetched back with an exact content match. No source code or APKs were migrated.
 - Verified commit history in all three repositories: six commits in `Myai-records`, one in `MyAi-source-code`, and one in `MyAi-2.0-beta` at the time of review. All three remain public on `main` with admin/push access.
+
+- Read-only inspection of legacy `myai-growing-mind` found branch `myai-2.0-v0.2-foundation` at HEAD `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` ("fix: bound and clarify crash diagnostics export").
+- Latest branch workflow run #42 (`49375641344`) completed successfully for that exact HEAD; Android unit tests, debug APK build and artifact upload all passed. Artifact `myai-2.0-debug` was present and not expired at inspection. No physical-device testing is established.
+- Verified that SpeechController and MemoryPage extraction already exist in the legacy branch; stale README/architecture next-step statements were identified. No dedicated SpeechController or DiagnosticsReportBuilder test files were found.
+- Created `SOURCE_INVENTORY.md` with the read-only inventory, CI evidence, test inventory and review observations. Updated README link and master record; all three updated files were fetched back with exact content matches.
+- Legacy repository remains untouched. Source migration is not authorised yet; new source-code repository still contains only its purpose README.
