@@ -302,3 +302,105 @@ Architecture is not complete until:
 6. Final module manifest and interface names/types after source blueprint mapping.
 
 No item in this section is promoted to approved status merely by being documented here. The approved high-level architecture and initial modularity strategy remain the only authority until the user explicitly approves further choices.
+
+
+## Source-code blueprint mapped to verified existing files — proposed
+
+The following mapping is based on files fetched from `PeareMichael/MyAi-source-code` on `main`. It is a destination design, not a claim that the proposed destination classes or folders already exist. No source files were edited.
+
+### Verified existing source responsibilities
+
+| Existing file | Verified responsibility | Proposed destination / treatment |
+|---|---|---|
+| `MainActivity.kt` | Android Activity, app composition, Compose navigation/screens, Orientation preferences, diagnostics export/crash capture, Speech wiring | Reduce to app entry/composition root. Move screens to `presentation/`; move report/export/crash coordination behind Diagnostics use cases; move Orientation persistence behind its repository |
+| `core/data/MemoryRecord.kt` | Memory JSON model and unknown-field preservation | Move/retain under Memory-owned model/data boundary when safe; preserve JSON compatibility |
+| `core/data/MemoryRepository.kt` | SharedPreferences adapter for `memories` JSON key | Memory-owned repository interface + existing SharedPreferences adapter implementation |
+| `feature/memory/MemoryRules.kt` | Pure memory validation/category/search rules with JVM-testable logic | Keep in Memory module/domain package and retain tests |
+| `feature/memory/MemoryPage.kt` | Memory UI | Presentation feature screen; invoke Memory use cases/interface, not SharedPreferences directly |
+| `core/diagnostics/AppEventLogger.kt` | Bounded recent event-name log | Diagnostics event recorder behind a Core-facing interface |
+| `core/diagnostics/DiagnosticsReportBuilder.kt` | App/device/system diagnostic text report | Diagnostics report builder; make report schema versioned and add a clear preview/redaction contract |
+| `core/speech/SpeechController.kt` | Android TextToSpeech lifecycle and observable status | Keep as platform adapter/service behind a speech capability interface; do not place Android TTS implementation in the Brain module |
+
+### Proposed package and responsibility blueprint
+
+```text
+com.myai.app/
+├── app/
+│   ├── MyAiApplication.kt          # composition root, create Core dependencies
+│   └── MainActivity.kt             # host Activity; set content and lifecycle bridge
+├── presentation/
+│   ├── navigation/                 # navigation state/routes
+│   ├── home/                       # home screen and view state
+│   ├── orientation/                # five-question UI
+│   ├── memory/                     # Memory UI only
+│   └── diagnostics/                # health/report preview and export UI
+├── core/
+│   ├── system/                     # SystemManager, lifecycle/readiness
+│   ├── modules/                    # ModuleManager, manifest registry
+│   ├── communication/              # typed requests/events/router
+│   ├── security/                   # policy, permissions, protected operations
+│   ├── configuration/              # validated app/Core settings
+│   ├── diagnostics/                # diagnostics orchestration and report policy
+│   └── updates/                    # UpdateManager and validation/apply workflow
+├── modules/
+│   ├── brain/                      # conversation orchestration and Brain contracts
+│   ├── memory/                     # models, rules, use cases, repositories
+│   ├── identity/                   # protected Identity profile/rules
+│   ├── personality/                # user-approved behaviour preferences
+│   ├── learning/                   # learning events and proposals
+│   └── mindmap/                    # map/node/relationship model and use cases
+├── data/
+│   ├── local/                      # SharedPreferences/JSON and future local adapters
+│   ├── repositories/               # repository implementations where cross-cutting
+│   ├── models/                     # shared persistence envelope only
+│   └── migrations/                 # versioned, tested migrations
+├── integrations/
+│   ├── model/                      # offline model adapter boundary
+│   └── transport/                  # local file exchange now; optional network later
+└── common/
+    ├── contracts/                  # stable public module interfaces/envelopes
+    ├── errors/                     # shared error types
+    └── utilities/                  # small platform-neutral helpers
+```
+
+### Dependency direction and composition
+
+- `MyAiApplication` (or a small composition factory) creates concrete platform adapters and Core managers, then injects interfaces into modules and presentation.
+- `MainActivity` owns Android Activity lifecycle only; it must not own persistence, module policy or report construction.
+- Compose presentation observes state and invokes use cases. It must not hold raw SharedPreferences, database handles or security policy.
+- Functional modules depend on common contracts and their own domain code, not each other's concrete classes.
+- Core managers coordinate via interfaces; avoid a global service locator that lets every component access every service.
+- Platform-specific implementations (SharedPreferences, TextToSpeech, Android files/Keystore) sit behind interfaces and are injected.
+- The initial implementation remains a single Gradle `:app` module. Package boundaries and dependency rules are enforced first; build-module splitting is a later optional optimisation.
+
+### Incremental extraction order proposed
+
+1. Extract Orientation repository/use case and Orientation screen from `MainActivity`, preserving exact preference keys and five original answers.
+2. Extract Home and Diagnostics screens; keep MainActivity as composition root.
+3. Move diagnostics export/report/crash capture behind Diagnostics interfaces and preserve the current privacy exclusions.
+4. Define Memory module repository interface, then adapt the existing SharedPreferences/JSON implementation without changing its on-device format.
+5. Move Memory model/rules/repository behind the Memory package boundary; preserve unknown JSON fields and existing tests.
+6. Define Identity model and Security Manager contract before introducing any automatic Identity-writing capability.
+7. Add Personality and Learning interfaces only when their milestone work begins.
+8. Add Brain/model adapter when offline inference is ready; keep Speech as a platform capability, not a substitute for Brain.
+9. Add Mindmap contracts when that module's work begins.
+
+Every extraction is a separate small change with tests and a known rollback point. Do not create empty package shells merely to imitate the target tree.
+
+### Source-derived risks and safeguards
+
+- `MainActivity.kt` currently owns too many concerns (UI, navigation, preferences, report building/sharing and crash capture). This is the clearest first extraction target.
+- `MemoryPage` currently receives Android context/preferences; the planned interface should remove direct UI-to-storage coupling without changing the stored JSON format.
+- `AppEventLogger.record(name)` accepts a string from callers. The future event contract should use a fixed event catalogue or strict identifier validation/length limits so event names cannot accidentally contain user text.
+- The current diagnostics report includes manufacturer/model, Android version, ABIs, RAM/storage availability, app package/version, memory count, orientation completion, recent event names and bounded crash stack frames/thread name. It excludes saved Memory text and Orientation answers. A future preview must state these categories explicitly; decide whether model/ABI and crash metadata are necessary before retaining them in the formal Data Report schema.
+- Diagnostics currently records event names and technical details; do not expand it to collect private prompts, memory text, Identity profile/rules or arbitrary module payloads.
+- The current Orientation UI saves exactly five answers as JSON and locks the original answers in the prototype. Extraction must preserve this behaviour unless separately changed by an approved decision.
+
+### Source blueprint completion status
+
+- High-level package map: drafted.
+- Existing-file mapping: drafted from live file reads.
+- Incremental extraction sequence: drafted.
+- Final class/interface names, module manifest fields and typed Kotlin signatures: still to be finalised.
+- Security, encryption, key recovery and Data Report field decisions: open.
+- Complete user review and approval: not yet obtained.
