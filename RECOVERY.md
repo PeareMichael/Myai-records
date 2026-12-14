@@ -46,3 +46,11 @@ Resume directly from the latest checkpoint, identify the current task and contin
 - G-03 / M2 remains the current priority until the user selects another goal.
 - /task/priority is review-only. /task/priority/continue is the explicit task-execution instruction. /nextcmd is not an approved command.
 - This workflow is recorded in GOALS.md, TASKS.md, DECISIONS.md, TIMELINE.md, MASTER_RECORD.md and COMMANDS.md. Verify these records on resume before continuing.
+
+
+## Latest approved programme goal — G-13 (14 December 2026)
+G-13 — ChatGPT capability, understanding and training — is approved under new milestone M10. It aims to review ChatGPT as the MyAi development partner and improve the project-specific workflow through clear explanations, capability/limitations documentation, actual tool/action transparency, approval boundaries, verification, teaching, feedback and repeatable performance reviews.
+
+This does not retrain OpenAI's underlying GPT model or change model weights, expose hidden chain-of-thought/private system internals, or enable background work. G-13 is not the active goal automatically: G-03 / M2 remains active until the user selects another goal.
+
+Supporting tasks T-020 to T-024 are in TASKS.md. /chatgpt review is the review workflow; see COMMANDS.md. On resume, verify these records and maintain transparent reporting of intended, attempted, completed and verified work.
