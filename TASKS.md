@@ -61,6 +61,8 @@ The current scope is to be reviewed before further source implementation. The di
 
 - `/task` reads this register and reports every incomplete, blocked, deferred, awaiting-decision and unverified task relevant to the requested scope.
 - `/goal` reads the authoritative goal records and reports progress with evidence; it does not infer completion from task descriptions.
+- When the user selects a goal as the priority through `/goal`, treat that as an explicit priority-setting decision. Reassess all active and deferred tasks against the selected goal, the overall Goal Line and future-readiness rule; reorder or add tasks as needed, identify blockers, and mark tasks that no longer serve the priority as superseded while preserving history. Keep every active task mapped to an approved goal. Then automatically recommend the most useful next command. The recommendation must not execute work.
+- The automatic command recommendation should use the current goal, Task Line, blockers and available evidence. In particular, `/task/priority` displays the ordered task list without starting work; `/task/priority/continue` is the explicit command to start the highest-priority approved task and continue until a genuine blocker or user decision. Do not treat the previously proposed `/nextcmd` as an active command unless the user separately approves it.
 - `/priority` and `/task/priority` correlate the goal line with this task line. They must not create a second competing task list.
 - A task is complete only when its stated acceptance evidence has been checked. A GitHub commit alone is not proof that the resulting behaviour works.
 - Preserve task IDs when updating status. Add new tasks here rather than creating parallel lists in checkpoints or chat.
