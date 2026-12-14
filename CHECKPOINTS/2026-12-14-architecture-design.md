@@ -185,3 +185,37 @@ This is a future main goal, not part of the currently active architecture-design
 The user requested that encryption and recovery be added to the future main goals, while doing only what is necessary for the current stage. Future work covers private-data encryption, protected key storage/lifecycle and recovery, optional user-controlled encrypted backup, safe migration/rollback and target-device verification.
 
 **Current-stage boundary:** architecture work should establish data-protection boundaries and preserve interfaces for later secure storage/key management. The exact encryption scheme, key-recovery model and backup design remain open proposals. Do not encrypt or migrate existing data now without a separately reviewed design and explicit approval. Existing storage compatibility remains a priority. This future goal does not alter the active main-goal sequence and must be scheduled with the user before activation.
+
+## Working beta — initial source and build audit (14 December 2026)
+
+### Verified repository/build baseline
+- Source repository: `PeareMichael/MyAi-source-code`, branch `main`.
+- Android project uses a single Gradle application module `:app`, Kotlin, Jetpack Compose and Material 3; min SDK 26, compile/target SDK 35, Java/Kotlin 17.
+- App version in Gradle: `0.2.0` (versionCode 2); application ID `com.myai.app`.
+- Latest inspected source repository commit: `c7eb91693b05ce14c1385db793064a09c3663324` (repository documentation/import update).
+- GitHub Actions run #3, ID `49386053255`, for that commit completed successfully. The job reports successful unit-test, debug APK build and artifact-upload steps.
+- Artifact: `myai-2.0-debug`, ID `16805019169`, 9,107,943 bytes, SHA-256 `6cf1ce46be572e9caa79344f035c1bb5744fd37996063337e1975a475c3b9fbc`, retained until 14 March 2027.
+
+### Existing functionality confirmed by source inspection
+- Home screen and navigation between Home, Orientation, Memory and Diagnostics.
+- Five open-ended Orientation questions, saved locally in SharedPreferences/JSON; original answers are locked after saving in the current prototype.
+- Local Memory supports Fact, Experience and Imagination, search, export and confirmed deletion; existing SharedPreferences key and JSON fields are preserved.
+- Android TextToSpeech controller supports speak/status/stop/shutdown lifecycle.
+- Diagnostics report includes app/device information, module status, recent event names and bounded crash details; Memory text and Orientation answers are excluded.
+- JVM tests exist for Memory record mapping, repository behaviour, Memory rules and event logging.
+
+### Known limitations and risks from the audit
+- Offline AI/Brain inference is not integrated. The current app is a functional foundation shell, not yet an AI assistant.
+- Physical installation and runtime behaviour on the Samsung Galaxy A14 5G remain unverified; CI success is not device-test evidence.
+- `MainActivity` still owns navigation, screen composition, storage access, diagnostics export and crash-handler installation; this is technical debt, but a full refactor is not required before first device smoke testing.
+- The crash handler is installed from Activity `onCreate`; repeated Activity recreation can wrap the prior default handler more than once. Review/fix if the beta smoke test or lifecycle review confirms this risk.
+- Memory repository currently treats malformed JSON as an empty list on load. Before treating the beta as safe for valuable user data, improve corruption handling so a failed parse cannot be followed by an accidental overwrite of the original stored value.
+- Speech engine availability/language depends on the Android device's installed TTS service and must be checked on-device.
+
+### Current readiness assessment
+The repository already produces a debug APK and reports passing automated checks. It is ready for a first controlled installation/smoke test, not yet declared a verified working device beta. Next gate is physical installation and testing of launch, Orientation persistence, Memory add/search/export/delete, TextToSpeech, Diagnostics export and offline behaviour. Record results and fix any failures before calling Beta 1 device-tested.
+
+### Immediate next actions
+1. User installs the current debug APK from GitHub Actions run [#49386053255](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386053255) on the Galaxy A14 5G.
+2. Run the first-device checklist and share any failures or the generated Diagnostics report.
+3. In parallel, prepare focused fixes for data-corruption safety and crash-handler lifecycle, without changing the established storage format.
