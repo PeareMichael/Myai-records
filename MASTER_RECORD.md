@@ -144,3 +144,11 @@ When this idea is brought into the final plan at the appropriate stage, consider
 - Making source, build, test, diagnostics and update-management workflows transferable.
 
 This is deliberately deferred. It does not change the current main-goal sequence, authorise Goal 2 work, or make the future development software part of the current Source Code Map task. The user will decide when it belongs in the final plan and when work should begin.
+
+
+## 13. Decision capture and record governance
+The user has explicitly directed that **all MyAi 2.0 decisions already made and all future decisions must be preserved and reflected in the project plan**. This is an approved governance rule. See [DECISION_GOVERNANCE.md](DECISION_GOVERNANCE.md).
+
+Decision status must be explicit: proposed, approved, rejected, superseded, deferred/parked or open. Assistant proposals are not approved until the user agrees. Approved decisions must be reflected in the decision register and relevant plan/checklist/architecture records; material changes must be added to the timeline. Preserve historical decisions and explain supersession rather than silently deleting them. Fetch every substantive write back and verify it.
+
+The latest active goal sequence and architecture checkpoint govern current work. Older conflicting wording in historical records must be reconciled, not treated as a new instruction. Never store credentials or secrets in public records.
