@@ -110,7 +110,7 @@ Never silently convert Imagination into Fact. Avoid logging private memory conte
 
 The 14 December 2026 recovery checkpoint recorded the existing Android foundation as Kotlin, Jetpack Compose, Material 3, minimum API 26, compile/target SDK 35, JDK 17 and Gradle 8.9 in GitHub Actions. Treat these as historical recorded details until the active source/build configuration is rechecked before a code change. The Samsung Galaxy A14 5G 4 GB RAM baseline remains the target. No physical-device testing is established by CI results.
 
-The historical recovery checkpoint also recorded memory model/repository tests and extraction of AppEventLogger from MainActivity, including bounded event retention, timestamps, write-failure resilience and restart restoration. Inspect the current legacy branch/source before relying on those implementation details for a new change; the new source-code repository is not yet populated with migrated application code.
+The historical recovery checkpoint also recorded memory model/repository tests and extraction of AppEventLogger from MainActivity, including bounded event retention, timestamps, write-failure resilience and restart restoration. Inspect the current source repository before relying on those implementation details for a new change; the approved legacy snapshot is now copied into `PeareMichael/MyAi-source-code` with provenance recorded in `docs/SOURCE_IMPORT.md`. Destination CI verification is tracked separately.
 
 ## 11. Latest legacy source verification — 14 December 2026
 
