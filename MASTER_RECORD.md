@@ -138,3 +138,12 @@ Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. CI workfl
 - Run #2, ID `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`: unit tests, debug APK build and artifact upload steps all completed successfully. At the latest check, the overall job remained in post-job cleanup, so its final conclusion was still pending. [Run #2](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386007505).
 - Artifact `myai-2.0-debug`, ID `16807305721`, size 9,107,944 bytes, SHA-256 `1228ff5dc3d8dbecaedc8d8701c512e66c0463e6f6545097daf3b90485e281e0`, not expired at inspection.
 - Both destination CI runs have now completed the test, build and upload steps successfully; run #1 has a confirmed overall `success` conclusion. Run #2 awaits final cleanup conclusion. Neither run constitutes physical-device verification. No APK was published to the beta repository.
+
+
+## Destination CI final verification — 14 December 2026
+
+Both destination Android Actions runs are now terminal successes:
+- Run #1: `49385985995`, commit `ab780f06cfa321d40178aabe03edd47090d99709`, conclusion `success`. Unit tests, debug APK build, artifact upload and cleanup all passed. Artifact ID `16804179918`, size 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`.
+- Run #2: `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`, conclusion `success`. Unit tests, debug APK build, artifact upload and cleanup all passed. Artifact ID `16807305721`, size 9,107,944 bytes, SHA-256 `1228ff5dc3d8dbecaedc8d8701c512e66c0463e6f6545097daf3b90485e281e0`.
+
+Both artifacts are available in Actions and were not expired at inspection. These are duplicate debug build artifacts; neither has been promoted or published to `MyAi-2.0-beta`. Automated CI is verified; physical-device installation and testing remain unverified.
