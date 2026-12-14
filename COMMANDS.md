@@ -24,6 +24,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/plan` — create or revise a practical task plan.
 - `/audit` — inspect records, repositories or process consistency.
 - `/optimise` — find the fastest practical improvement without unnecessary scope.
+- `/chatgpt review` — review how ChatGPT handled a task: explain the actual tools/functions used, information accessed, changes attempted/completed, approval boundaries, verification, limitations and improvements. Never claim unperformed actions or expose hidden internal reasoning.
 - `/chatgpt update` — work on the approved ChatGPT workspace/system update.
 - `/stop update` — stop that update workflow.
 
