@@ -206,3 +206,11 @@ The user requested that encryption and recovery be pursued as a future main goal
 - Performance, usability and recovery verification on the target device.
 
 For the active architecture-design goal, limit work to necessary groundwork: define data-protection boundaries and preserve suitable repository/security interfaces for later secure storage and key management. The specific encryption scheme, key-recovery model and backup implementation remain open proposals. Do not encrypt or migrate existing user data now without a separately reviewed design and explicit approval. This future goal does not alter the current main-goal sequence and must be scheduled with the user before activation.
+
+
+## 16. Interactive Goal Selection Centre and automatic command recommendation — approved 14 December 2026
+The /goal workflow is an interactive Goal Selection Centre, styled consistently with the /c Command Centre. It displays the overall vision, milestones and all retained goals with evidence-based status, and provides a selectable button for each goal (ID, title and status). The user can select which goal should be the working priority going forward.
+
+A selection authorises reassessment of the Task Line: reorder and revise tasks, dependencies and priorities to serve the selected goal while considering the full Goal Line and future-readiness rule. Preserve task history; mark obsolete tasks superseded rather than deleting them. Do not silently rewrite goals, infer completion, or implement deferred capabilities simply because a goal is selected. Until the user selects another goal, G-03 / M2 remains the current priority.
+
+After selection and Task Line reassessment, automatically recommend the most useful next command based on the selected goal, ordered tasks, blockers and evidence. Recommendation is not execution; do not run a command or imply work has started without the user's instruction. /task/priority displays the ordered task plan without execution. /task/priority/continue is the explicit instruction to start the highest-priority approved task and continue until a genuine blocker or required user input. The automatic recommendation behaviour is not a separate /nextcmd command; that name remains unapproved. See COMMANDS.md, GOALS.md, TASKS.md and DECISIONS.md.
