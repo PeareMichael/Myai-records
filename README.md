@@ -9,7 +9,7 @@ This repository is the intended authoritative home for MyAi 2.0 project records.
 - [Commands](COMMANDS.md) — approved workflow command register.
 - [Timeline](TIMELINE.md) — dated decisions and significant changes.
 - [Checkpoints](CHECKPOINTS/) — recoverable work-session checkpoints.
-- [Source inventory](SOURCE_INVENTORY.md) — read-only verified inventory of the legacy Android codebase.
+- [Source inventory](SOURCE_INVENTORY.md) — verified inventory and migration status for the Android codebase.
 
 ## Record rules
 
