@@ -121,12 +121,13 @@ Every substantive record change must be followed by an independent fetch/read-ba
 
 ## 11. Main-goal sequence
 
-1. **Current:** Complete the MyAi 2.0 Records Foundation.
-2. **Next:** Develop the MyAi 2.0 Source Code Map.
-3. **After goal 2:** Get the MyAi 2.0 app testable.
-4. **After goal 3:** Resume MyAi 2.0 development.
+1. **Complete:** Complete the MyAi 2.0 Records Foundation (14 December 2026).
+2. **Current:** Complete MyAi 2.0 Architecture and Source-Code Design. This is the active goal established by the user on 14 December 2026. Its checklist and current checkpoint are in [CHECKPOINTS/2026-12-14-architecture-design.md](CHECKPOINTS/2026-12-14-architecture-design.md).
+3. **Next:** Develop the MyAi 2.0 Source Code Map, using the agreed architecture as its design target and inspecting the live source repository.
+4. **After goal 3:** Get the MyAi 2.0 app testable.
+5. **After goal 4:** Resume MyAi 2.0 development.
 
-The app-testable goal follows completion of the Source Code Map. Goal 4 follows Goal 3. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
+The architecture/source-design goal must be completed before the Source Code Map. No source implementation is authorised as part of the current design goal. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
 
 ## 12. Future direction — independent MyAi Development Environment (parked idea)
 
