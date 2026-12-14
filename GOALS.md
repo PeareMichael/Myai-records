@@ -57,6 +57,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 ## Goal Line operating rules
 
 - `/goal` displays this register and the major milestone roadmap, including status and evidence-based progress. It does not turn the goal list into a task list.
+- When `/goal` is invoked, present the goal register as an interactive Goal Selection Centre using selectable buttons in the style of `/c`. Show each goal's ID, concise title and evidence-based status. Allow the user to select a goal as the priority going forward. A selection is an explicit priority change: reassess and update the Task Line, dependencies and priorities while preserving history; do not silently change the user's Goal Line or mark work complete. After the selection and reassessment, automatically recommend the most useful next command for that state. A recommendation is not execution; never imply an unapproved command is active or run it without the user's instruction.
 - The user may add or change goals in ordinary conversation. Reflect an explicitly approved change here and then reassess the Task Line.
 - Major milestones are part of the Goal Line. Update their status only when their stated outcome has supporting evidence.
 - Preserve completed goals and historical order; mark changed or superseded goals clearly rather than erasing their history.
