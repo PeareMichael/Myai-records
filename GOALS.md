@@ -36,6 +36,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | M7 — Security, privacy and resilience | Protect private data and provide dependable backup, recovery and controlled updates. | G-06; G-07 | Future. Requires separately reviewed designs and explicit approval before implementation. |
 | M8 — Secure connected operation | Enable secure, user-controlled direct report/update communication through a cloud or internet service. | G-08 | Future. Current workflow remains ChatGPT-mediated and user-controlled. |
 | M9 — MyAi development ecosystem | Explore a purpose-built development environment that can support MyAi without making the app dependent on ChatGPT. | G-09 | Parked idea; not active. |
+| M10 — ChatGPT capability, understanding and training | Establish a transparent, reliable and continually improved ChatGPT working partnership for MyAi. | G-13 | Approved; not started. Improves the project workflow, not the underlying GPT model. |
 
 ## Current goal register
 
@@ -53,6 +54,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | G-08 | Enable secure direct report/update communication through a cloud or internet service. | M8 | Future | Future goal; current workflow remains ChatGPT-mediated and user-controlled. |
 | G-02 | Develop the MyAi 2.0 Source Code Map. | M1 supporting activity | Deferred | Supporting reference work, not a gate before beta implementation. Revisit when the working beta exists or a concrete blocker requires it. |
 | G-09 | Explore a purpose-built MyAi Development Environment. | M9 | Parked idea | Retain as a future idea only; not an active development task. |
+| G-13 | Learn, teach and train the ChatGPT-based MyAi development partner: understand its capabilities, tools, limitations, approval boundaries and verification; review and improve how it carries out user requests. | M10 | Approved; not started | Training improves project-specific instructions, workflows and evaluations; it does not retrain OpenAI's underlying model. |
 
 ## Goal Line operating rules
 
@@ -80,3 +82,20 @@ The finished Android app is the product end reference for the current MyAi 2.0 p
 - **Diagnostics and recovery:** report operational state accurately and support safe handling of failures.
 
 This is the end reference, not a requirement to implement every capability in the current beta. Preserve the existing goals and their IDs; use the milestone roadmap to deliver the capabilities in manageable stages. Any new goal or change to the end reference remains subject to the user's approval.
+
+
+## G-13 — ChatGPT capability, understanding and training (M10)
+
+**Desired outcome:** Make ChatGPT a transparent, reliable and continually improving development partner for MyAi, and ensure the user understands what happens when they ask ChatGPT to do something.
+
+The work includes:
+- Explain meaningful work: intended action, actual functions/tools used, files or systems affected, what was analysed versus changed, and verification performed.
+- Maintain an accurate capability and limitations guide for this ChatGPT workspace.
+- Distinguish read-only work, drafting, external changes, builds, tests, device verification and releases.
+- Explain approval boundaries and never imply an action was approved when it was not.
+- Review errors, omissions, unnecessary work and continuity failures; improve project-specific instructions, commands, checklists and evaluations using explicit feedback and approved decisions.
+- Teach the user what commands and workflows do, what they change, and what they cannot do.
+
+**Boundaries:** This improves the MyAi-specific ChatGPT workflow. It cannot retrain OpenAI's underlying GPT model, change model weights, expose hidden chain-of-thought or private system instructions, guarantee perfect future behaviour, or run background work.
+
+**Acceptance evidence:** a capability/limitations guide, action-transparency checklist, repeatable performance review, and documented improvements based on actual results.
