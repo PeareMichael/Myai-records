@@ -9,7 +9,7 @@ Project: **MyAi 2.0**.
 
 ChatGPT is the primary workspace for planning, coordination, records and development. GitHub is the approved external exception for durable records, source hosting and approved release hosting. Do not move development to other external platforms without the user's approval.
 
-This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [TASKS.md](TASKS.md) as the single permanent goal-linked task register, and [CHECKPOINTS/2026-12-14-github-foundation.md](CHECKPOINTS/2026-12-14-github-foundation.md) for the latest detailed state.
+This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [GOALS.md](GOALS.md) as the user's permanent high-level Goal Line and [TASKS.md](TASKS.md) as the assistant-maintained execution roadmap, and [CHECKPOINTS/2026-12-14-github-foundation.md](CHECKPOINTS/2026-12-14-github-foundation.md) for the latest detailed state.
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
