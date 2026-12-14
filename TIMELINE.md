@@ -80,3 +80,10 @@
 - Added proposed privacy-safe Data Report and ChatGPT-mediated Update File workflows, including validation, explicit approval, non-executable data-only updates, rollback and future optional transport boundary.
 - Recorded compatibility-first storage guidance: preserve current SharedPreferences/JSON until a separately approved migration; SQLite/Room remains unapproved.
 - These are design proposals, not additional approved decisions. No application source files were changed.
+
+
+### Source blueprint mapped to live code — 14 December 2026
+- Inspected live MainActivity, Memory model/repository/rules, Diagnostics logger/report builder, SpeechController, Gradle settings and existing architecture document.
+- Mapped verified responsibilities to the proposed package blueprint and drafted a safe incremental extraction order in `ARCHITECTURE_DESIGN.md`.
+- Identified MainActivity's combined responsibilities, current SharedPreferences/JSON compatibility, diagnostics report categories and the need to constrain event identifiers.
+- No source files changed; all new mappings remain proposed design.
