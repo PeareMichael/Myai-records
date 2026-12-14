@@ -50,3 +50,12 @@ Destination CI run #1 (`49385985995`) and run #2 (`49386007505`) both reached te
 ## Current stop boundary
 
 No source repository writes, code edits, CI changes, new builds or APK publication during this phase. `/continue` continues records work only.
+
+
+## Main-goal sequence update — 14 December 2026
+
+1. Current: Complete the MyAi 2.0 Records Foundation.
+2. Next: Develop the MyAi 2.0 Source Code Map.
+3. After goal 2: **Get the MyAi 2.0 app testable**.
+
+All other retained goals remain in place. This sequence does not authorise source work before the records foundation is complete and the user gives direction.
