@@ -50,3 +50,18 @@ This confirms the connector can write and read back content in the records repos
 3. Reconcile remaining Library records and checkpoints into GitHub while preserving original Library files and backups.
 4. Test recovery using the new records repository as the starting point.
 5. Once the foundation is reliable, return to the Android product milestones.
+
+## Latest legacy source verification
+
+- Branch: `myai-2.0-v0.2-foundation`.
+- HEAD: `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` — `fix: bound and clarify crash diagnostics export`.
+- Latest workflow: run #42, ID `49375641344`, completed successfully for the exact HEAD. Unit tests, debug APK build and artifact upload passed.
+- Artifact: `myai-2.0-debug`, 9,107,944 bytes, created 14 December 2026 19:44:59 UTC, not expired at inspection.
+- Source already includes Memory model/repository/rules/UI, diagnostics/event logging, and TextToSpeech controller. SpeechController and MemoryPage extractions are already done despite stale legacy README/architecture statements.
+- No dedicated SpeechControllerTest or DiagnosticsReportBuilderTest was found. CI does not prove physical-device behaviour.
+- Added [SOURCE_INVENTORY.md](../SOURCE_INVENTORY.md) with the inspected paths, test inventory, documentation drift and review observations. The master record and README now link it.
+- The legacy repository was read only and remains untouched. The new source-code repository contains only its purpose README. Migration requires explicit user approval.
+
+## Current next action
+
+Prepare the migration approach for review and ask the user to approve or decline copying the verified legacy source into `MyAi-source-code`. Preserve the legacy repository and branch either way. Do not perform migration until approval is explicit.
