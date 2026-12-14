@@ -85,3 +85,9 @@ Mandatory handling:
 - Reconcile existing approved decisions without changing their status by assumption.
 
 See `DECISION_GOVERNANCE.md`. The detailed architecture content drafted in conversation remains proposed unless the user explicitly approves it.
+
+
+## Newly approved decision — Android source-code modularity strategy (14 December 2026)
+The user explicitly approved: one native Android application initially; one central Core; six independent functional module packages; shared contracts; gradual package-level separation first; separate Gradle modules considered later only where concretely beneficial. Preserve existing suitable code and behaviour, avoid premature build complexity and unnecessary data migrations. This approval is design-only and does not authorise source implementation before Goal 2 is complete and the user approves proceeding.
+
+The proposed package blueprint is recorded in `ARCHITECTURE_DESIGN.md`. Exact interfaces and package/class mapping remain open. SQLite/Room remains an unapproved proposal. Continue Goal 2 by resolving remaining interfaces, storage/security decisions and the full blueprint; do not begin the Source Code Map or source edits yet.
