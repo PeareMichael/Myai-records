@@ -449,3 +449,16 @@ After the current core MyAi 2.0 goals and initial development sequence have been
 4. Define evaluation criteria and tests for continuity, appropriate emotional responses, stable behaviour, user control and safeguards against manipulative or unstable behaviour.
 
 This is a future main goal, not part of the currently active architecture-design goal and not permission to begin implementation now. Preserve the existing active goal order. Before activating this future goal, review dependencies and schedule it against the seven product milestones and the current main-goal sequence with the user. The approved architecture direction remains valid and can inform present design contracts without prematurely implementing these future capabilities.
+
+
+## Future main goal: Data Protection, Encryption and Recovery
+**Status: Approved as a future main goal; deferred, not active.**
+
+The user requested that the proposed encryption and recovery work be added to the future main goals, while doing what is necessary for the current stage. The future goal should cover:
+1. Select and implement suitable encryption for private local data and private backups/exports.
+2. Establish protected key storage and a lifecycle/recovery design, including device reset/uninstall, key loss and rotation.
+3. Provide optional user-controlled encrypted backup and a safe recovery route; do not silently upload private data.
+4. Design and verify compatibility-preserving migration, integrity checks, rollback and recovery before changing existing stored data.
+5. Measure performance and verify usability/recovery on the target device.
+
+**Current architecture-stage scope:** only establish the data classification/protection boundaries and preserve repository/security interfaces that allow secure storage and key management to be introduced later. The concrete encryption scheme, key-recovery model and backup implementation remain open proposals, not approved technical decisions. Preserve existing SharedPreferences/JSON behaviour and data; no encryption or migration of existing records is authorised now. This deferred goal does not alter current main-goal order and must be scheduled with the user before activation.
