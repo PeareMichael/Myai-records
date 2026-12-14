@@ -158,7 +158,7 @@ This improves the MyAi-specific workflow. It does not retrain OpenAI's underlyin
 ## Approved: SFD L3 — GitHub-only development mode — 14 December 2026
 **Status: Approved by explicit user instruction ("Ok save").**
 
-- **Command:** `/l3` as the standalone Xperia L3 GitHub-only mode; `/task/sfd/l3` as the composed task-execution command.
+- **Command:** `/l3` as the standalone Xperia L3 GitHub-only mode. Task selection and Source-First Development remain separate commands (`/task` and `/sfd`).
 - **Purpose:** Use the Xperia L3 as the command and supervision device for a dedicated Source-First Development workflow, without treating the phone as the development workstation.
 - **GitHub-only scope:** Work only with the authorised, connected GitHub repositories and resources. Do not rely on files stored locally on the L3 or other phone-local access.
 - **No routine file transfers:** The workflow must not require the user to download, upload, copy or move project files between the phone, ChatGPT and another computer. Read and write supported source and record files directly through GitHub tools.
