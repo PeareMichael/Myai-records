@@ -214,3 +214,13 @@ The /goal workflow is an interactive Goal Selection Centre, styled consistently 
 A selection authorises reassessment of the Task Line: reorder and revise tasks, dependencies and priorities to serve the selected goal while considering the full Goal Line and future-readiness rule. Preserve task history; mark obsolete tasks superseded rather than deleting them. Do not silently rewrite goals, infer completion, or implement deferred capabilities simply because a goal is selected. Until the user selects another goal, G-03 / M2 remains the current priority.
 
 After selection and Task Line reassessment, automatically recommend the most useful next command based on the selected goal, ordered tasks, blockers and evidence. Recommendation is not execution; do not run a command or imply work has started without the user's instruction. /task/priority displays the ordered task plan without execution. /task/priority/continue is the explicit instruction to start the highest-priority approved task and continue until a genuine blocker or required user input. The automatic recommendation behaviour is not a separate /nextcmd command; that name remains unapproved. See COMMANDS.md, GOALS.md, TASKS.md and DECISIONS.md.
+
+
+## 17. G-13 — ChatGPT capability, understanding and training — approved 14 December 2026
+New milestone M10 and goal G-13 approved. Purpose: review ChatGPT as the MyAi development partner and improve how it handles the user's requests through learning, teaching and workflow training.
+
+Requirements: maintain an accurate capability/limitations guide; explain meaningful actions in plain language, including actual tools/functions used, affected files/systems, what changed, approval boundaries and verification; distinguish intended, attempted, completed and verified work; review errors, omissions, unnecessary work and continuity failures; improve project-specific instructions, command workflows and test cases using explicit feedback and approved decisions.
+
+Boundaries: this improves the project-specific workflow but cannot directly retrain OpenAI's underlying model, change model weights, expose hidden chain-of-thought/private system internals, guarantee perfect future behaviour or perform background work. Do not claim tool use or verification that did not occur.
+
+G-13 is approved but not automatically the active priority. G-03 / M2 remains active until the user selects another goal. Supporting tasks T-020 to T-024 are recorded in TASKS.md. The /chatgpt review workflow is recorded in COMMANDS.md.
