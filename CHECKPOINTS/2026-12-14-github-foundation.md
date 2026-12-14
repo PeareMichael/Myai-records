@@ -45,11 +45,11 @@ This confirms the connector can write and read back content in the records repos
 
 ## Current next actions
 
-1. Inspect the legacy source repository and its latest branch, commit and CI state; treat old implementation details as historical until reverified.
-2. Prepare a non-destructive source inventory and migration proposal. Do not copy, move or delete legacy source without explicit user approval.
-3. Reconcile remaining Library records and checkpoints into GitHub while preserving original Library files and backups.
-4. Test recovery using the new records repository as the starting point.
-5. Once the foundation is reliable, return to the Android product milestones.
+1. Check destination GitHub Actions runs #1 and #2; inspect job logs if either fails and diagnose/fix safely.
+2. Verify the imported file set and key source/test contents against the approved legacy snapshot.
+3. Update the source inventory and checkpoint with final CI evidence.
+4. Reconcile remaining Library records and test recovery from the GitHub records repository.
+5. When the foundation is reliable, return to Android product milestones.
 
 ## Latest legacy source verification
 
@@ -60,7 +60,7 @@ This confirms the connector can write and read back content in the records repos
 - Source already includes Memory model/repository/rules/UI, diagnostics/event logging, and TextToSpeech controller. SpeechController and MemoryPage extractions are already done despite stale legacy README/architecture statements.
 - No dedicated SpeechControllerTest or DiagnosticsReportBuilderTest was found. CI does not prove physical-device behaviour.
 - Added [SOURCE_INVENTORY.md](../SOURCE_INVENTORY.md) with the inspected paths, test inventory, documentation drift and review observations. The master record and README now link it.
-- The legacy repository was read only and remains untouched. The new source-code repository contains only its purpose README. Migration requires explicit user approval.
+- The legacy repository was read only and remains untouched. The approved snapshot migration is complete in `MyAi-source-code`; see `docs/SOURCE_IMPORT.md` there for provenance.
 
 ## Current next action
 
