@@ -56,6 +56,7 @@ No source repository writes, code edits, CI changes, new builds or APK publicati
 
 1. Current: Complete the MyAi 2.0 Records Foundation.
 2. Next: Develop the MyAi 2.0 Source Code Map.
-3. After goal 2: **Get the MyAi 2.0 app testable**.
+3. After goal 2: Get the MyAi 2.0 app testable.
+4. After goal 3: **Resume MyAi 2.0 development**.
 
 All other retained goals remain in place. This sequence does not authorise source work before the records foundation is complete and the user gives direction.
