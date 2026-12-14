@@ -123,3 +123,11 @@ The inspected source already contains Memory data/repository, Memory rules/UI, d
 The user explicitly approved copying the verified legacy source snapshot. The source tree at `PeareMichael/myai-growing-mind` commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` was copied into `PeareMichael/MyAi-source-code` on `main`. The destination README was preserved and the original legacy README was retained as `docs/LEGACY_README.md`. The import comprises 22 legacy files plus `docs/SOURCE_IMPORT.md`; the destination tree also retains its original README. No binary files were present. A basic scan found no obvious credential/private-key patterns; this is not a full security audit.
 
 Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. CI workflow was adapted to run on destination `main`; first destination Actions runs are in progress at checkpoint update time. The legacy repository remains unchanged. No APK was published to the beta repository.
+
+
+## Destination CI evidence — 14 December 2026
+
+- Source repository CI run #1, ID `49385985995`, commit `ab780f06cfa321d40178aabe03edd47090d99709`: Android unit tests, debug APK build and artifact upload steps all completed successfully. At the latest check, the job was still in its post-job cleanup stage, so the overall run had not yet reported a terminal conclusion. [Run #1](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49385985995).
+- Run #1 artifact `myai-2.0-debug`, artifact ID `16804179918`, size 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`, not expired at inspection.
+- Source repository CI run #2, ID `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`: unit tests completed successfully; debug APK build was still in progress at the latest check. [Run #2](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386007505).
+- The destination repository has therefore produced a verified build artifact in run #1. Do not treat run #2 as complete until its build, upload and final status are checked. CI does not prove physical-device behaviour. No artifact has been published to the beta repository.
