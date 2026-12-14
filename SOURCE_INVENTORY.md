@@ -75,3 +75,10 @@ Suggested next review: inspect the speech controller lifecycle and diagnostics/p
 - The controller does not inspect the return value from `TextToSpeech.setLanguage` or the result of `speak`; unsupported-language and engine-request failure handling are potential test/review gaps.
 - Diagnostics report generation is explicitly user-triggered. The builder includes device/app resource metadata, memory record count, recent event names and a bounded crash summary; it excludes memory text and orientation answers. Crash exception messages are omitted and stack frames are limited to 24 at capture.
 - No dedicated diagnostics report tests were found in the inspected test tree. Existing passing CI proves current tests/build only, not the untested speech/diagnostics runtime paths.
+
+
+## Approved snapshot migration completed — 14 December 2026
+
+The user approved copying the inspected source snapshot into the designated source repository. The exact source was legacy commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` on `myai-2.0-v0.2-foundation`. The snapshot is now present in `PeareMichael/MyAi-source-code` on `main`, destination import commit `49a4a8626b540d825036612be5730eb150c2f06a`. All 22 legacy text/source files were imported; the destination README was preserved and the legacy README retained as `docs/LEGACY_README.md`. Provenance is recorded in the destination `docs/SOURCE_IMPORT.md`. Key source/test files were fetched back and blob SHAs matched the source tree. The legacy repository remains untouched.
+
+The Android CI workflow was adapted to target destination `main`. First destination runs #1 and #2 are still in progress at this update; destination build/test success remains unverified. No APK was copied to the beta repository and no physical-device testing is established.
