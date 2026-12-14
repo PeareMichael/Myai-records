@@ -146,3 +146,11 @@ The /goal workflow is to become an interactive **Goal Selection Centre**, using 
 - The current defined command choices include /task/priority to display the ordered task plan without execution, and /task/priority/continue as the proposed explicit instruction to start the highest-priority approved task and continue until a genuine blocker or required user input. Preserve the distinction between recommendation, review and execution.
 
 The visual button interface is a ChatGPT-rendered interaction convention; these conversational commands are not native Android command handlers and do not run in the background.
+
+
+## Approved: G-13 — ChatGPT capability, understanding and training — 14 December 2026
+The user approved adding a programme goal to review ChatGPT and improve the ChatGPT-based MyAi development partnership, with the purpose of learning, teaching and training ChatGPT. G-13 is assigned to new milestone M10.
+
+Scope: maintain an accurate capability/limitations guide; explain what ChatGPT actually does when carrying out meaningful requests; distinguish intended, attempted, completed and verified work; transparently identify actual tools/functions and affected files/systems; explain approval boundaries; review performance and improve project-specific instructions, command workflows and test procedures using explicit feedback and approved decisions.
+
+This improves the MyAi-specific workflow. It does not retrain OpenAI's underlying GPT model, change model weights, expose hidden chain-of-thought or private system internals, or guarantee future behaviour. G-13 is approved but not automatically active; G-03 remains active until the user selects another goal. Supporting tasks T-020 to T-024 are recorded in TASKS.md.
