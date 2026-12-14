@@ -20,18 +20,29 @@ Interpretation: source-code work is paused. The active work is limited to comple
 - Legacy `PeareMichael/myai-growing-mind` remains untouched.
 - Older Goal Model must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 
-## Completed records foundation
+## Current authoritative records
 
-Current authoritative files:
-- `README.md` — start page and record rules.
+- `README.md` — index and record rules.
 - `MASTER_RECORD.md` — identity, priorities, repositories, product direction, governance and key constraints.
+- `DECISIONS.md` — approved decisions, four-goal sequence and stop boundaries.
+- `RECOVERY.md` — fresh-chat recovery instructions and current sequence.
+- `LIBRARY_RECONCILIATION.md` — preserved Library source inventory, stale historical claims and reconciled durable product requirements.
 - `WORKSTREAMS.md` — six peer workstreams and boundaries.
 - `COMMANDS.md` — global commands and workstream aliases.
 - `TIMELINE.md` — dated decisions and milestones.
 - `SOURCE_INVENTORY.md` — source inspection, migration and CI evidence.
-- `CHECKPOINTS/2026-12-14-github-foundation.md` — current detailed checkpoint.
-- `RECOVERY.md` — recovery instructions for a fresh chat (created and fetched back).
-- `DECISIONS.md` — approved decisions register (created and fetched back).
+- This checkpoint — current detailed state and exact continuation boundary.
+
+## Library reconciliation completed
+
+The Library folder `/MyAi 2.0/` and its nested Backups folder were listed. The principal root records were read: Master Record V2, current working Master Record version 14, Resumption Point Update, Maps Register v0.1, GitHub Source Inspection Addendum, GitHub Recovery Checkpoint, SFD Checkpoint and GitHub Respo Fix note.
+
+Key reconciliation:
+- The Library Master Record version 14 contains durable product requirements that are now retained in the GitHub Master Record. Its old status claims that Android implementation and GitHub repository creation had not started are stale and contradicted by later verified source migration/CI evidence.
+- The Library Maps Register v0.1 contains useful map governance and logical architecture reference material. Its source snapshot is outdated and is not a verified map of the current source repository. Preserve it for Goal 2; Goal 2 must inspect the live repository afresh.
+- Earlier recovery checkpoints and next-task suggestions are historical; they do not override the later records-first user instruction.
+- Dated Library backups were identified and preserved. They were not deleted or modified. Not every backup was individually re-read; they remain historical rollback/provenance copies.
+- Details and limitations are recorded in `LIBRARY_RECONCILIATION.md`.
 
 ## Verified source migration and CI history (do not continue source work)
 
@@ -51,12 +62,11 @@ Destination CI run #1 (`49385985995`) and run #2 (`49386007505`) both reached te
 
 No source repository writes, code edits, CI changes, new builds or APK publication during this phase. `/continue` continues records work only.
 
-
-## Main-goal sequence update — 14 December 2026
+## Main-goal sequence — current
 
 1. Current: Complete the MyAi 2.0 Records Foundation.
 2. Next: Develop the MyAi 2.0 Source Code Map.
 3. After goal 2: Get the MyAi 2.0 app testable.
-4. After goal 3: **Resume MyAi 2.0 development**.
+4. After goal 3: Resume MyAi 2.0 development.
 
 All other retained goals remain in place. This sequence does not authorise source work before the records foundation is complete and the user gives direction.
