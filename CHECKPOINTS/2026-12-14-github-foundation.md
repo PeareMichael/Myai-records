@@ -30,8 +30,8 @@ Current authoritative files:
 - `TIMELINE.md` — dated decisions and milestones.
 - `SOURCE_INVENTORY.md` — source inspection, migration and CI evidence.
 - `CHECKPOINTS/2026-12-14-github-foundation.md` — current detailed checkpoint.
-- `RECOVERY.md` — recovery instructions for a fresh chat (to be added/verified).
-- `DECISIONS.md` — approved decisions register (to be added/verified).
+- `RECOVERY.md` — recovery instructions for a fresh chat (created and fetched back).
+- `DECISIONS.md` — approved decisions register (created and fetched back).
 
 ## Verified source migration and CI history (do not continue source work)
 
