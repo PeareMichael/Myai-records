@@ -13,20 +13,20 @@ This repository, `PeareMichael/Myai-records`, is the authoritative home for curr
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-## 2. Current main goal — records foundation
+## 2. Current main goal — architecture and source-code design
 
-**Current main goal: Complete the MyAi 2.0 Records Foundation.** GitHub Foundation & Workspace Reliability is a supporting part of this goal, not a separate higher-priority goal. The immediate task is to finish and verify the records foundation. Do not continue source-code work, code changes, CI changes, builds or APK publication until the user is told the records are complete and the user chooses the next stage.
+**Current main goal: Complete MyAi 2.0 Architecture and Source-Code Design.** The Records Foundation is complete. The active design goal must be completed and reviewed before beginning the Source Code Map or making application source changes.
 
-Records completion criteria:
-1. One authoritative current record for each information type, with no contradictory active instructions.
-2. Project identity, approved decisions, workstreams, commands, timeline, repository roles and current status are recorded.
-3. The latest checkpoint accurately states completed work, open work, blockers and next action.
-4. Recovery instructions let a fresh ChatGPT session reconstruct the project without relying on this conversation.
-5. Every substantive write is fetched back and checked.
-6. Historical Library records and backups are preserved and reconciled; see [LIBRARY_RECONCILIATION.md](LIBRARY_RECONCILIATION.md).
-7. No secrets or credentials are stored in public repositories.
+Current scope:
+1. Complete the central Core and seven Core-component specifications.
+2. Complete functional module contracts, interfaces, dependencies and failure handling.
+3. Complete communication, event, data provenance and classification rules.
+4. Complete local storage, privacy, security, backup and recovery design.
+5. Complete diagnostics/Data Report and controlled Update File design.
+6. Complete the Android source-code blueprint and compare it with live source and target-device constraints.
+7. Record open decisions and obtain the user's approval of the complete architecture/source blueprint.
 
-After the records foundation is explicitly confirmed complete, report and wait for the user's direction before starting the Source Code Map. Do not infer permission from `/continue`.
+The next goal is the fresh live-repository Source Code Map. Do not begin that map or implementation until this architecture-design goal is complete and the user approves proceeding. The historical Records Foundation completion requirements and its stop boundary are retained as historical governance, not as the current active goal. See [CHECKPOINTS/2026-12-14-architecture-design.md](CHECKPOINTS/2026-12-14-architecture-design.md) and [ARCHITECTURE_DESIGN.md](ARCHITECTURE_DESIGN.md).
 
 ## 3. GitHub repository roles
 
