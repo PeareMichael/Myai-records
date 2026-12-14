@@ -23,3 +23,9 @@
 - Verified that SpeechController and MemoryPage extraction already exist in the legacy branch; stale README/architecture next-step statements were identified. No dedicated SpeechController or DiagnosticsReportBuilder test files were found.
 - Created `SOURCE_INVENTORY.md` with the read-only inventory, CI evidence, test inventory and review observations. Updated README link and master record; all three updated files were fetched back with exact content matches.
 - Legacy repository remains untouched. Source migration is not authorised yet; new source-code repository still contains only its purpose README.
+
+- User explicitly approved a one-way copy of the verified Android source snapshot from legacy commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` into `PeareMichael/MyAi-source-code`. The legacy repository, branch and history were not changed.
+- Copied all 22 legacy text/source files into the new source repository, preserving its existing README and retaining the legacy README as `docs/LEGACY_README.md`; added `docs/SOURCE_IMPORT.md` with provenance. The destination tree contains 24 files including its original README.
+- Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. Key source/test files were fetched back and their blob SHAs matched the legacy source tree. Full destination tree was inspected and is not truncated.
+- Adapted the copied Android CI workflow to target `main` for push and pull-request events. Two initial push-triggered Android build runs were observed in progress: #1 for `ab780f06cfa321d40178aabe03edd47090d99709`, and #2 for `448915b97b1d68179071df280d0bd1915eb008b0`. Await final results before declaring destination CI passed.
+- No APK was copied or published to the beta repository. No physical-device testing is established.
