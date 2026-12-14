@@ -73,3 +73,10 @@
 - This is a Goal 2 architecture decision only and does not authorise implementation/source edits before the architecture-design goal is completed and the user approves the next stage.
 - Existing suitable code and behaviour should be preserved. The proposed SQLite/Room storage technology remains open and unapproved.
 - Detailed decision and remaining open design items recorded in `ARCHITECTURE_DESIGN.md`.
+
+
+### Architecture contracts and secure data workflows drafted — 14 December 2026
+- Expanded the architecture design document with proposed Core manager responsibilities/authority, lifecycle, module manifest and lifecycle contracts, specialist module interfaces, communication/dependency rules and data envelopes.
+- Added proposed privacy-safe Data Report and ChatGPT-mediated Update File workflows, including validation, explicit approval, non-executable data-only updates, rollback and future optional transport boundary.
+- Recorded compatibility-first storage guidance: preserve current SharedPreferences/JSON until a separately approved migration; SQLite/Room remains unapproved.
+- These are design proposals, not additional approved decisions. No application source files were changed.
