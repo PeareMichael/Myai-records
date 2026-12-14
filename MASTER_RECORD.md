@@ -127,7 +127,7 @@ Every substantive record change must be followed by an independent fetch/read-ba
 4. **After goal 3:** Get the MyAi 2.0 app testable.
 5. **After goal 4:** Resume MyAi 2.0 development.
 
-The architecture/source-design goal must be completed before the Source Code Map. No source implementation is authorised as part of the current design goal. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
+The architecture/source-design goal must be completed before the Source Code Map. No source implementation is authorised as part of the current design goal. All other previously retained goals and the seven product milestones remain retained unless the user changes them. The separately deferred future main goal for Human-like Personality Development is recorded below; it does not alter the active sequence.
 
 ## 12. Future direction — independent MyAi Development Environment (parked idea)
 
@@ -145,6 +145,19 @@ When this idea is brought into the final plan at the appropriate stage, consider
 
 This is deliberately deferred. It does not change the current main-goal sequence, authorise Goal 2 work, or make the future development software part of the current Source Code Map task. The user will decide when it belongs in the final plan and when work should begin.
 
+
+
+
+## Future main goal: Human-like Personality Development
+**Status: Approved as a future main goal; deferred, not active.**
+
+After the current core MyAi 2.0 goals and initial development sequence have been completed or reviewed, establish a dedicated main goal to develop the approved human-like Personality capabilities further. Its work should be planned as distinct, reviewable stages:
+1. Develop bounded internal drives (for example curiosity, learning, interaction and goal completion) that influence priorities without overriding user instructions, safety or protected Identity.
+2. Develop emotional memory that records the model's interpreted emotional significance of relevant experiences, with provenance, context, privacy controls and clear separation from objective facts.
+3. Develop personality consistency so the character remains recognisable over time, with gradual, explainable, experience-informed development while temporary moods can vary.
+4. Define evaluation criteria and tests for continuity, appropriate emotional responses, stable behaviour, user control and safeguards against manipulative or unstable behaviour.
+
+This is a future main goal, not part of the currently active architecture-design goal and not permission to begin implementation now. Preserve the existing active goal order. Before activating this future goal, review dependencies and schedule it against the seven product milestones and the current main-goal sequence with the user. The approved architecture direction remains valid and can inform present design contracts without prematurely implementing these future capabilities.
 
 ## 13. Decision capture and record governance
 The user has explicitly directed that **all MyAi 2.0 decisions already made and all future decisions must be preserved and reflected in the project plan**. This is an approved governance rule. See [DECISION_GOVERNANCE.md](DECISION_GOVERNANCE.md).
