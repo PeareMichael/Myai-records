@@ -2,34 +2,63 @@
 
 Last reviewed: 14 December 2026
 
-## Purpose and ownership
+## Purpose, ownership and structure
 
 The Goal Line is the user's high-level programme direction: the bigger ideas and outcomes the user wants MyAi to achieve. The user owns this line and may add, change, reorder, pause or remove goals.
 
-The Task Line is the assistant-maintained execution roadmap. It explains how to reach each current goal through practical tasks, dependencies, milestones, priorities and evidence. The Task Line must always be derived from the latest Goal Line.
+The Goal Line has three levels:
+1. **Overall vision:** build MyAi into a complete, independent, evolving AI system, with the Android app as its first home.
+2. **Major milestones:** the significant stages that demonstrate progress towards that vision.
+3. **Goals:** the outcomes that must be achieved within each milestone.
 
-**Change rule:** whenever a goal is added, changed, reordered, paused or removed, reassess the entire affected Task Line. Add newly required tasks, revise or reprioritise affected tasks, and mark obsolete tasks as superseded rather than silently deleting history. Do not continue executing tasks that no longer serve the current goals. Ask the user only where a genuine decision or approval is required.
+The Task Line in [TASKS.md](TASKS.md) is the assistant-maintained execution roadmap. It explains how to reach each current goal through practical tasks, dependencies, priorities, milestones and evidence. The Task Line must always be derived from the latest Goal Line.
+
+**Change rule:** whenever a goal is added, changed, reordered, paused or removed, reassess the affected Task Line. Add newly required tasks, revise or reprioritise affected tasks, and mark obsolete tasks as superseded rather than silently deleting history. Do not continue executing tasks that no longer serve the current goals. Ask the user only where a genuine decision or approval is required.
 
 A goal is not a task. Keep broad desired outcomes here; keep actionable steps and acceptance evidence in [TASKS.md](TASKS.md). Progress must be evidence-based. A proposed goal is not approved until the user explicitly approves it.
 
-## Current goal line
+## Overall vision
 
-| Goal ID | Bigger goal / outcome | Status | Notes |
+**Build MyAi into a complete, independent, evolving AI system, with the Android app as its first home.**
+
+The Android app is the first delivery platform, not the limit of the overall ambition. MyAi's core capabilities and boundaries should remain capable of evolving beyond a single app or device.
+
+## Major milestone roadmap
+
+| Milestone | Major outcome | Goals | Status / completion evidence |
 |---|---|---|---|
-| G-01 | Complete the MyAi 2.0 Records Foundation. | Completed | Permanent records and recovery foundation established. |
-| G-02 | Develop the MyAi 2.0 Source Code Map. | Deferred | Retained from the earlier goal sequence; not a prerequisite to the current test-beta work. Revisit when the working beta exists or a concrete blocker requires it. |
-| G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | Active | This is the current practical programme goal. The exact acceptance boundary between a Foundation test beta and fully functioning MyAi Beta 1 remains awaiting the user's decision. |
-| G-04 | Resume MyAi 2.0 development beyond the testable foundation. | Pending | Retained as the next broad development goal after the app is testable; detailed scope will be shaped when reached. |
-| G-05 | Develop the approved human-like evolving Personality system. | Future | Design direction approved; implementation remains future work. Includes bounded internal drives, emotional memory and personality consistency, with safeguards. |
-| G-06 | Establish MyAi data protection, encryption, backup and recovery. | Future | Requires a separately reviewed and approved design. No encryption or migration work is currently authorised. |
-| G-07 | Establish a secure controlled patch/update system. | Future | Future goal; existing document is a plan, not an implemented capability. |
-| G-08 | Enable secure direct report/update communication through a cloud or internet service. | Future | Future goal; current workflow remains ChatGPT-mediated and user-controlled. |
-| G-09 | Explore a purpose-built MyAi Development Environment. | Parked idea | Retain as a future idea only; not an active development task. |
+| M1 — Records and development foundation | Establish reliable project records, decisions, source foundations and a repeatable development workspace. | G-01; G-02 supporting | Records Foundation completed. Source Code Map remains deferred/supporting work and is not a prerequisite to current beta work. |
+| M2 — Working, testable Android app | Deliver a coherent, installable and genuinely testable MyAi 2.0 beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | G-03 | Active. Requires build evidence, working feature checks and physical-device test evidence; CI alone is insufficient. |
+| M3 — Core intelligence and conversation | Give MyAi a practical Brain capable of genuine assistant conversation, initially offline where feasible. | G-04; G-10 | Pending. Requires a selected feasible runtime/model, end-to-end input/response flow and verified operation on the target baseline. |
+| M4 — Memory and learning | Develop controlled learning from relevant experiences and feedback, with traceable and safe use of Memory. | G-11 | Future. Requires defined learning boundaries, user controls, evaluation and protection against unsupported facts or unwanted changes. |
+| M5 — Human-like evolving Personality | Develop the approved evolving Personality direction, including bounded drives, emotional memory and consistency. | G-05 | Future. Design direction approved; implementation and evaluation remain future work. |
+| M6 — Integrated MyAi system | Integrate Brain, Memory, Identity, Personality, Learning and supporting modules into one coherent operating system. | G-12 | Future. Requires verified module cooperation, lifecycle, permissions, continuity and end-to-end behaviour. |
+| M7 — Security, privacy and resilience | Protect private data and provide dependable backup, recovery and controlled updates. | G-06; G-07 | Future. Requires separately reviewed designs and explicit approval before implementation. |
+| M8 — Secure connected operation | Enable secure, user-controlled direct report/update communication through a cloud or internet service. | G-08 | Future. Current workflow remains ChatGPT-mediated and user-controlled. |
+| M9 — MyAi development ecosystem | Explore a purpose-built development environment that can support MyAi without making the app dependent on ChatGPT. | G-09 | Parked idea; not active. |
+
+## Current goal register
+
+| Goal ID | Goal / desired outcome | Milestone | Status | Notes |
+|---|---|---|---|---|
+| G-01 | Complete the MyAi 2.0 Records Foundation. | M1 | Completed | Permanent records and recovery foundation established. |
+| G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | M2 | Active | Current practical programme goal. Exact acceptance boundary between a Foundation test beta and full MyAi Beta 1 remains awaiting the user's decision. |
+| G-04 | Resume and advance MyAi 2.0 development beyond the testable foundation. | M3–M6 | Pending | Broad continuation goal covering the next major capability-development stages. Detailed outcomes are represented by G-10, G-11, G-05 and G-12. |
+| G-10 | Develop MyAi's Core Intelligence: a genuine working Brain and end-to-end assistant conversation capability. | M3 | Pending | Offline-first is preferred; feasibility on the 4 GB device must be evaluated rather than assumed. |
+| G-11 | Develop MyAi's Learning System: controlled learning from experiences and feedback while preserving provenance, user control and protected Identity. | M4 | Future | New goal approved as part of the programme roadmap; detailed design and implementation remain future work. |
+| G-05 | Develop the approved human-like evolving Personality system. | M5 | Future | Design direction approved; includes bounded internal drives, emotional memory and personality consistency, with safeguards. |
+| G-12 | Complete MyAi's Integrated Operating System: bring Brain, Memory, Identity, Personality, Learning and supporting modules together as one coherent system. | M6 | Future | New goal approved as part of the programme roadmap; integration scope and acceptance evidence to be defined when approached. |
+| G-06 | Establish MyAi data protection, encryption, backup and recovery. | M7 | Future | Requires a separately reviewed and approved design. No encryption or migration work is currently authorised. |
+| G-07 | Establish a secure controlled patch/update system. | M7 | Future | Future goal; existing document is a plan, not an implemented capability. |
+| G-08 | Enable secure direct report/update communication through a cloud or internet service. | M8 | Future | Future goal; current workflow remains ChatGPT-mediated and user-controlled. |
+| G-02 | Develop the MyAi 2.0 Source Code Map. | M1 supporting activity | Deferred | Supporting reference work, not a gate before beta implementation. Revisit when the working beta exists or a concrete blocker requires it. |
+| G-09 | Explore a purpose-built MyAi Development Environment. | M9 | Parked idea | Retain as a future idea only; not an active development task. |
 
 ## Goal Line operating rules
 
-- `/goal` displays this register: the user's bigger goals, their order, status and evidence-based progress. It does not turn the goal list into a task list.
-- The user may add or change goals in ordinary conversation. Reflect an explicitly approved change here and then rebuild/reconcile the Task Line.
+- `/goal` displays this register and the major milestone roadmap, including status and evidence-based progress. It does not turn the goal list into a task list.
+- The user may add or change goals in ordinary conversation. Reflect an explicitly approved change here and then reassess the Task Line.
+- Major milestones are part of the Goal Line. Update their status only when their stated outcome has supporting evidence.
 - Preserve completed goals and historical order; mark changed or superseded goals clearly rather than erasing their history.
 - Do not promote a future or parked idea to active without the user's direction.
 - Do not use the separately archived old Goal Model.
