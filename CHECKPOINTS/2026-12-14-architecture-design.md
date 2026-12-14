@@ -156,3 +156,11 @@ After the current core MyAi 2.0 goals and initial development sequence have been
 4. Define evaluation criteria and tests for continuity, appropriate emotional responses, stable behaviour, user control and safeguards against manipulative or unstable behaviour.
 
 This is a future main goal, not part of the currently active architecture-design goal and not permission to begin implementation now. Preserve the existing active goal order. Before activating this future goal, review dependencies and schedule it against the seven product milestones and the current main-goal sequence with the user. The approved architecture direction remains valid and can inform present design contracts without prematurely implementing these future capabilities.
+
+
+## Future main goal — Data Protection, Encryption and Recovery
+**Status: Approved as a future main goal; deferred, not active.**
+
+The user requested that encryption and recovery be added to the future main goals, while doing only what is necessary for the current stage. Future work covers private-data encryption, protected key storage/lifecycle and recovery, optional user-controlled encrypted backup, safe migration/rollback and target-device verification.
+
+**Current-stage boundary:** architecture work should establish data-protection boundaries and preserve interfaces for later secure storage/key management. The exact encryption scheme, key-recovery model and backup design remain open proposals. Do not encrypt or migrate existing data now without a separately reviewed design and explicit approval. Existing storage compatibility remains a priority. This future goal does not alter the active main-goal sequence and must be scheduled with the user before activation.
