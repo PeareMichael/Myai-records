@@ -37,3 +37,12 @@ All three new repositories are public by user direction. Never store secrets or 
 
 ## Recovery behaviour
 Resume directly from the latest checkpoint, identify the current task and continue within its scope. Distinguish verified facts from plans and historical results. Verify every substantive GitHub write by fetching it back. If access fails, diagnose and ask only when user action or permission is genuinely required. ChatGPT cannot run background work between messages or after a chat closes.
+
+
+## Latest approved workflow update — Interactive Goal Selection Centre (14 December 2026)
+- The /goal workflow is an interactive selector styled like /c, showing the overall vision, milestones and all goal IDs with evidence-based status and selectable goal buttons.
+- The user may select a goal to set the working priority. After selection, reassess and reorder the Task Line, dependencies and future-readiness foundations; preserve task history and mark obsolete tasks superseded.
+- Then automatically recommend the most useful next command based on the selected goal, task order, blockers and evidence. Recommendation is not execution; wait for the user's command.
+- G-03 / M2 remains the current priority until the user selects another goal.
+- /task/priority is review-only. /task/priority/continue is the explicit task-execution instruction. /nextcmd is not an approved command.
+- This workflow is recorded in GOALS.md, TASKS.md, DECISIONS.md, TIMELINE.md, MASTER_RECORD.md and COMMANDS.md. Verify these records on resume before continuing.
