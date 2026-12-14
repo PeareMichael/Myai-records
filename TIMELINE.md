@@ -136,3 +136,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - G-03 / M2 remains the current priority until the user selects another goal.
 - The recommendation behaviour is not a separately approved /nextcmd command. /task/priority displays the ordered task plan without execution; /task/priority/continue is the explicit execution instruction described in COMMANDS.md.
 - Updated GOALS.md, TASKS.md, DECISIONS.md, MASTER_RECORD.md and COMMANDS.md; this timeline entry records the approved behaviour and boundaries.
+
+
+### G-13 — ChatGPT capability, understanding and training — 14 December 2026
+- User requested a ChatGPT review to explain what ChatGPT does when asked to carry out a task, and approved a goal to learn, teach and train ChatGPT.
+- Added milestone M10 and goal G-13. Scope includes capability/limitations documentation, action and tool transparency, approval boundaries, verification, performance reviews and improvement of project-specific instructions and workflows.
+- Clarified that this means training the MyAi-specific ChatGPT workflow, not retraining OpenAI's underlying GPT model or changing model weights.
+- Added tasks T-020 to T-024, including a capability guide, action-transparency protocol, repeatable performance review, teach/train workflow and /chatgpt review.
+- G-13 is approved but not automatically active. G-03 / M2 remains active until the user selects a different goal.
