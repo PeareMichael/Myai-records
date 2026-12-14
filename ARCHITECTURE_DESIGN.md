@@ -404,3 +404,27 @@ Every extraction is a separate small change with tests and a known rollback poin
 - Final class/interface names, module manifest fields and typed Kotlin signatures: still to be finalised.
 - Security, encryption, key recovery and Data Report field decisions: open.
 - Complete user review and approval: not yet obtained.
+
+## Approved design decision: human-like evolving Personality and simulated emotional states — 14 December 2026
+
+**Status: Approved by explicit user agreement.**
+
+MyAi's Personality is to function in a human-like, evolving way, not merely as a fixed collection of settings or scripted responses. The Personality system includes simulated emotional states and moods that can change in response to context, circumstances and experiences.
+
+The approved design direction encompasses:
+- **Stable traits:** recognisable underlying characteristics that provide continuity.
+- **Emotional state:** context-sensitive simulated moods/reactions that can influence communication and behaviour.
+- **Preferences and interests:** likes, dislikes and preferred ways of interacting that may develop over time.
+- **Experience-informed development:** relevant memories and learning can gradually influence personality.
+- **Social/contextual adaptation:** communication and behaviour can adapt to people and situations without losing continuity of character.
+- **Reflection:** review of experiences and behaviour to inform considered development.
+- **Self-regulation:** handling conflicting tendencies and avoiding impulsive, erratic or unsafe behaviour.
+
+**Boundaries and safeguards**
+- These are computationally modelled emotional states. Do not claim MyAi is conscious or literally experiences human feelings.
+- Personality is distinct from protected Identity. The exact protected Identity boundary remains a separate open decision.
+- Memory and Learning may inform Personality proposals and gradual development, but must not silently rewrite protected Identity.
+- Personality change should preserve continuity and be bounded, reviewable and resistant to unstable or manipulative behaviour.
+- The exact state model, persistence/decay, influence weights, conflict resolution, user visibility/controls and safeguards remain to be specified.
+
+**Scope:** This is an approved architecture/design direction only. It does not authorise application source-code edits during Goal 2 or implementation before the user approves the next stage.
