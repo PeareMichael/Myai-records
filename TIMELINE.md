@@ -43,3 +43,9 @@
 - This update does not change the current records-only scope or lift the source-work stop boundary.
 
 - User added **Goal 4: Resume MyAi 2.0 development**, following Goal 3 (get the app testable). The current Records Foundation priority and source-work stop boundary remain unchanged.
+
+
+### Future-plan idea recorded — 14 December 2026
+- User wants the eventual final plan to consider a purpose-built **MyAi Development Environment** as the future development workspace, allowing the development workflow to migrate away from ChatGPT-centred development without rebuilding MyAi from scratch.
+- This is a parked future idea only. It is not an active stage, does not change the four-goal sequence, does not authorise starting Goal 2, and does not mean building the development software now.
+- At the appropriate planning stage, consider portable module boundaries/interfaces, documented APIs, versioned interchange formats, Data Reports, controlled Update Files, and keeping the Android app independent of ChatGPT.
