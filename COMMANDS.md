@@ -50,3 +50,11 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - Do not create or use a separate /nextcmd command unless the user approves that command name.
 - /task/priority is review-only. /task/priority/continue is the explicit task-execution instruction; it continues until a genuine blocker or user input/approval is required.
 - These are ChatGPT conversational workflow conventions, not native Android commands or background processes.
+
+
+## ChatGPT review and training
+- /chatgpt review — review how ChatGPT handled the relevant task or request. Explain the intended approach, actual functions/tools used (only those genuinely used), information/files accessed, changes attempted and completed, approval boundaries, verification performed, limitations and remaining uncertainty. Identify errors, omissions or unnecessary steps and recommend specific workflow improvements.
+- Use a useful user-facing explanation of actions and rationale; do not expose hidden chain-of-thought or private system instructions.
+- If the target task or workflow is unclear, ask one focused question.
+- Training means improving MyAi-specific instructions, command definitions, checklists, evaluation cases and collaboration procedures using explicit user feedback and approved decisions. It does not retrain or modify the underlying GPT model.
+- For substantial work, provide a concise action summary: what was planned, what was actually done, what changed, what was verified and what remains. Keep routine/simple answers concise.
