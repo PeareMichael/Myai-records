@@ -13,9 +13,9 @@ This repository, `PeareMichael/Myai-records`, is the authoritative home for curr
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-## 2. Current priority — records first
+## 2. Current main goal — records foundation
 
-**GitHub Foundation & Workspace Reliability** remains the temporary programme priority. The immediate task is to finish and verify the records foundation. Do not continue source-code work, code changes, CI changes, builds or APK publication until the user is told the records are complete and the user chooses to resume source-code work.
+**Current main goal: Complete the MyAi 2.0 Records Foundation.** GitHub Foundation & Workspace Reliability is a supporting part of this goal, not a separate higher-priority goal. The immediate task is to finish and verify the records foundation. Do not continue source-code work, code changes, CI changes, builds or APK publication until the user is told the records are complete and the user chooses the next stage.
 
 Records completion criteria:
 1. One authoritative current record for each information type, with no contradictory active instructions.
@@ -23,10 +23,10 @@ Records completion criteria:
 3. The latest checkpoint accurately states completed work, open work, blockers and next action.
 4. Recovery instructions let a fresh ChatGPT session reconstruct the project without relying on this conversation.
 5. Every substantive write is fetched back and checked.
-6. Historical Library records and backups are preserved until reconciliation is verified.
+6. Historical Library records and backups are preserved and reconciled; see [LIBRARY_RECONCILIATION.md](LIBRARY_RECONCILIATION.md).
 7. No secrets or credentials are stored in public repositories.
 
-After the records foundation is explicitly confirmed complete, ask the user before resuming source-code work. Do not infer that permission from `/continue`.
+After the records foundation is explicitly confirmed complete, report and wait for the user's direction before starting the Source Code Map. Do not infer permission from `/continue`.
 
 ## 3. GitHub repository roles
 
@@ -40,9 +40,9 @@ Legacy repository `PeareMichael/myai-growing-mind` is preserved. A one-way snaps
 
 ## 4. Product direction and device baseline
 
-After records completion and the user's approval to resume source work, the product goal remains the smallest practical working MyAi 2.0 on the Samsung Galaxy A14 5G, using the 4 GB RAM baseline.
+After records completion and the user's approval to begin the Source Code Map, the product goal remains the smallest practical working MyAi 2.0 on the Samsung Galaxy A14 5G, using the 4 GB RAM baseline.
 
-Seven product milestones:
+Seven retained product milestones:
 1. Development readiness.
 2. Android shell.
 3. Memory foundation.
@@ -111,19 +111,19 @@ The user explicitly approved copying the snapshot from legacy commit `7f6fdd9068
 
 ## 10. Historical details and preservation
 
-The older Library Master Record V2, recovery checkpoints and backups remain preserved historical sources unless and until reconciliation is verified. Do not delete or overwrite them as part of records completion.
+The older Library Master Record V2, version-14 working Master Record, recovery checkpoints, Maps Register and dated backups remain preserved unchanged. Durable product decisions and historical-source limitations have been reconciled in [LIBRARY_RECONCILIATION.md](LIBRARY_RECONCILIATION.md). Do not delete or overwrite these historical Library records as part of records completion.
+
+The Maps Register v0.1 is a reference for map governance and logical architecture only. Its source snapshot is outdated; Goal 2 must create a fresh source-code map from live repository evidence.
 
 Historical legacy checkpoint details (not current live-state claims): branch `myai-2.0-v0.2-foundation`; older commit `c43f894b79888ba3d00508025e0bd732195a51d1`; older Actions run #36. The later inspected legacy HEAD and run are recorded in [SOURCE_INVENTORY.md](SOURCE_INVENTORY.md).
 
 Every substantive record change must be followed by an independent fetch/read-back check. A commit SHA alone does not prove content correctness.
 
-
 ## 11. Main-goal sequence
 
-The current and next main goals are ordered as follows:
 1. **Current:** Complete the MyAi 2.0 Records Foundation.
 2. **Next:** Develop the MyAi 2.0 Source Code Map.
 3. **After goal 2:** Get the MyAi 2.0 app testable.
 4. **After goal 3:** Resume MyAi 2.0 development.
 
-The app-testable goal follows completion of the Source Code Map. It is the next product-delivery goal in the sequence; it does not authorise source-code work before the Records Foundation is complete. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
+The app-testable goal follows completion of the Source Code Map. Goal 4 follows Goal 3. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
