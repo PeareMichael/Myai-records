@@ -96,3 +96,18 @@ These are historical checkpoint details, not claims about the current branch hea
 This repository is the intended authoritative home for current MyAi 2.0 records. The ChatGPT Library Master Record V2 and older Master Record/backup files remain preserved historical sources unless and until reconciliation and migration are verified. Do not delete or overwrite them as part of initial setup.
 
 Every substantive record change must be followed by an independent fetch/read-back check. A commit SHA alone does not prove the intended content is correct.
+
+## 9. Memory and privacy constraints
+
+The approved memory classes are:
+- **Fact** — information represented as factual.
+- **Experience** — remembered experiences.
+- **Imagination** — fictional or imagined material.
+
+Never silently convert Imagination into Fact. Avoid logging private memory contents or conversation transcripts, and never store credentials. Destructive memory actions require confirmation; exports require explicit user action. These are product-level constraints to preserve during future implementation and testing.
+
+## 10. Historical Android implementation baseline
+
+The 14 December 2026 recovery checkpoint recorded the existing Android foundation as Kotlin, Jetpack Compose, Material 3, minimum API 26, compile/target SDK 35, JDK 17 and Gradle 8.9 in GitHub Actions. Treat these as historical recorded details until the active source/build configuration is rechecked before a code change. The Samsung Galaxy A14 5G 4 GB RAM baseline remains the target. No physical-device testing is established by CI results.
+
+The historical recovery checkpoint also recorded memory model/repository tests and extraction of AppEventLogger from MainActivity, including bounded event retention, timestamps, write-failure resilience and restart restoration. Inspect the current legacy branch/source before relying on those implementation details for a new change; the new source-code repository is not yet populated with migrated application code.
