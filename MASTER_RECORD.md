@@ -1,0 +1,98 @@
+# MYAI 2.0 — MASTER RECORD
+
+Last updated: 14 December 2026
+Status: Active working record
+
+## 1. Project identity and authority
+
+Project: **MyAi 2.0**.
+
+ChatGPT is the primary development workspace for planning, coordination, records and development. GitHub is the approved external exception for source-code and project-record hosting. Do not move development to other external platforms without the user's approval.
+
+The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
+
+## 2. Current temporary priority
+
+**GitHub Foundation & Workspace Reliability**
+
+Purpose: establish GitHub as a dependable permanent home for MyAi 2.0 records and development assets, while ChatGPT remains the central working environment.
+
+This is a temporary foundation priority ahead of further Android development. Once the records/workspace foundation is reliable, return to the Android product milestones.
+
+Success criteria:
+1. One authoritative record per information type; no competing active versions.
+2. Reliable recovery of current task, decisions, instructions and unfinished work.
+3. Approved changes are recorded, backed up where appropriate and independently checked after saving.
+4. Each repository and workstream has a defined purpose.
+5. Meaningful changes have identifiable Git history.
+6. Repository access, files, branches, builds and releases are verified rather than assumed.
+7. Errors are diagnosed; safe alternatives are tried while preserving working versions.
+8. Workflow commands are consistent and not duplicated.
+9. Project repositories remain public, as explicitly directed by the user. Never add secrets or credentials.
+10. Minimise administration and keep reports concise.
+
+## 3. GitHub repository structure
+
+All three repositories are intended to be **public**.
+
+- `PeareMichael/Myai-records` — authoritative project records, master record, timeline, decisions, workstream and command registers, checkpoints and archives.
+- `PeareMichael/MyAi-source-code` — Android application source, architecture documentation and tests.
+- `PeareMichael/MyAi-2.0-beta` — tested beta releases, APKs, release notes and beta documentation.
+
+The existing `PeareMichael/myai-growing-mind` repository is historical/current-source material to inspect before any migration. Do not alter, delete or migrate it without explicit approval. The three new repositories must not be populated with unverified or duplicate content.
+
+## 4. Product direction and device baseline
+
+After the temporary GitHub foundation priority, the product goal remains to build and verify the smallest practical working MyAi 2.0 on the Samsung Galaxy A14 5G, using the 4 GB RAM baseline.
+
+Seven product milestones:
+1. Development readiness.
+2. Android shell.
+3. Memory foundation.
+4. Offline Brain.
+5. Orientation and structured Memory.
+6. Learning and Personality.
+7. Beta 1 integration and verification.
+
+Beta 1 acceptance requires evidence for offline conversation, persistence, memory, orientation, learning, recall, diagnostics, recovery and resource/performance requirements. A successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
+
+## 5. Development principles
+
+- Prefer the fastest practical route and real development over unnecessary administration.
+- Inspect existing work before changing it.
+- Work in focused, small tasks; split larger tasks.
+- Protect existing functionality, source code and user data/storage.
+- Verify changes with evidence. Never claim success without verification.
+- Routine testing should not unnecessarily delay the next task; the user can invoke `/test` for manual testing.
+- On errors: diagnose, try a sensible safe fix or alternative, verify, and continue. Ask the user only when a decision, approval, input or hard capability limit genuinely requires it.
+- Keep verified, planned, historical, unknown and blocked states distinct.
+- Preserve approved workflow, command, governance and continuity changes in the authoritative records, then read them back to verify.
+- ChatGPT cannot run background work between messages or after chat closure. GitHub Actions can run independently after a push.
+
+## 6. Independent workstreams
+
+All six workstreams are peers at the same organisational level:
+- COORD — Coordination.
+- SFD — Source-First Development.
+- ARC — Architecture and Integration.
+- TST — Testing and Verification.
+- ADM — Development Administration.
+- SYS — In-app System Administration.
+
+See [WORKSTREAMS.md](WORKSTREAMS.md) for responsibilities.
+
+## 7. Repository and device baseline — historical details
+
+The prior Master Record V2 recorded:
+- Historical repository: `PeareMichael/myai-growing-mind`.
+- Historical active branch: `myai-2.0-v0.2-foundation`.
+- Historical checkpoint commit: `c43f894b79888ba3d00508025e0bd732195a51d1`.
+- Historical Actions run #36: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49361492583.
+
+These are historical checkpoint details, not claims about the current branch head or current CI status. Recheck GitHub before relying on them.
+
+## 8. Record authority and preservation
+
+This repository is the intended authoritative home for current MyAi 2.0 records. The ChatGPT Library Master Record V2 and older Master Record/backup files remain preserved historical sources unless and until reconciliation and migration are verified. Do not delete or overwrite them as part of initial setup.
+
+Every substantive record change must be followed by an independent fetch/read-back check. A commit SHA alone does not prove the intended content is correct.
