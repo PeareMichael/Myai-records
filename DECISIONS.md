@@ -129,3 +129,20 @@ The user approved reorganising the Goal Line into the most effective programme o
 - Three additional outcomes are added: G-10 Core Intelligence / genuine Brain and conversation; G-11 controlled Learning System; and G-12 Integrated MyAi Operating System.
 - This is approval of the programme goals and sequencing, not approval to prematurely implement future capabilities. The active goal remains G-03 / M2, and the existing T-002 beta-scope decision remains open.
 - Major milestone completion must be evidence-based. The Task Line must be aligned to these milestones and maintained as development proceeds.
+
+
+## Approved: Interactive Goal Selection Centre and automatic command recommendation — 14 December 2026
+**Status: Approved by explicit user instruction (“Save all of this so nothing is lost”).**
+
+The /goal workflow is to become an interactive **Goal Selection Centre**, using selectable buttons in the same visual style as the /c Command Centre.
+
+- Display the overall vision, major milestones, all retained goals and their evidence-based statuses.
+- Provide a selectable button for each goal, showing its ID, concise title and current status. The user can choose which goal to set as the priority going forward.
+- A goal selection is explicit authority to change the programme's working priority. Reassess the Task Line, task dependencies and ordering against the selected goal, the complete Goal Line and future-readiness rule. Add/revise necessary tasks and mark tasks that no longer serve the selected priority as superseded while preserving history.
+- Do not silently rewrite or remove goals, mark work complete without evidence, or implement deferred capabilities merely because a goal is selected. Preserve the user's Goal Line ownership and all existing approval boundaries.
+- After a goal selection and Task Line reassessment, automatically recommend the most useful next command based on the selected goal, ordered tasks, blockers and available evidence. This is a recommendation only; it must not execute the command or imply work has started.
+- The currently recorded priority remains G-03 / M2 until the user selects another goal.
+- The command recommendation function is part of the workflow, not a separately approved command named /nextcmd. Do not activate or advertise /nextcmd as a command unless the user separately approves it.
+- The current defined command choices include /task/priority to display the ordered task plan without execution, and /task/priority/continue as the proposed explicit instruction to start the highest-priority approved task and continue until a genuine blocker or required user input. Preserve the distinction between recommendation, review and execution.
+
+The visual button interface is a ChatGPT-rendered interaction convention; these conversational commands are not native Android command handlers and do not run in the background.
