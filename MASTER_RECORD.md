@@ -46,20 +46,22 @@ All three new repositories are intentionally **public**, as directed by the user
 
 Legacy repository `PeareMichael/myai-growing-mind` is preserved. A one-way snapshot was copied from commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` into the new source repository with explicit approval. The legacy repository, branch and history were not changed. Do not modify or delete the legacy repository without separate explicit approval.
 
-## 4. Product direction and device baseline
+## 4. Product direction, Goal Line and major milestones
 
-After records completion and the user's approval to begin the Source Code Map, the product goal remains the smallest practical working MyAi 2.0 on the Samsung Galaxy A14 5G, using the 4 GB RAM baseline.
+The overall vision is to build MyAi into a complete, independent, evolving AI system, with the Android app as its first home. The Goal Line is organised into three levels: overall vision, major milestones and individual goals. The authoritative ordered milestone and goal register is [GOALS.md](GOALS.md).
 
-Seven retained product milestones:
-1. Development readiness.
-2. Android shell.
-3. Memory foundation.
-4. Offline Brain.
-5. Orientation and structured Memory.
-6. Learning and Personality.
-7. Beta 1 integration and verification.
+The current major milestone sequence is:
+1. **M1 — Records and development foundation:** records foundation completed; Source Code Map is deferred supporting work, not a prerequisite gate.
+2. **M2 — Working, testable Android app:** current active milestone; deliver a coherent, installable and genuinely testable app for the Samsung Galaxy A14 5G (4 GB RAM baseline).
+3. **M3 — Core intelligence and conversation:** develop a genuine working Brain and end-to-end assistant conversation, evaluating offline feasibility.
+4. **M4 — Memory and learning:** develop controlled, traceable learning from experiences and feedback.
+5. **M5 — Human-like evolving Personality:** implement the approved design direction with bounded drives, emotional memory, consistency and safeguards.
+6. **M6 — Integrated MyAi system:** integrate Brain, Memory, Identity, Personality, Learning and supporting modules into one coherent system.
+7. **M7 — Security, privacy and resilience:** data protection, encryption, backup, recovery and secure controlled updates, under separate review and approval.
+8. **M8 — Secure connected operation:** future user-controlled direct report/update communication; current workflow remains ChatGPT-mediated.
+9. **M9 — MyAi development ecosystem:** parked exploration of a purpose-built development environment.
 
-Beta 1 acceptance requires evidence for offline conversation, persistence, memory, orientation, learning, recall, diagnostics, recovery and resource/performance requirements. A successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
+The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. The exact acceptance boundary between a Foundation test beta and full MyAi Beta 1 remains awaiting the user's decision. Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
 
 ## 5. Development and governance rules
 
