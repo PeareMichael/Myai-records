@@ -1,17 +1,38 @@
-# MyAi 2.0 — Architecture and Source-Code Design Checkpoint
+# MyAi 2.0 — Working Test Beta Goal Checkpoint
 Date: 14 December 2026
 
-## Active main goal
-**Complete MyAi 2.0 Architecture and Source-Code Design.**
-
-This is now the active main goal, ahead of the Source Code Map. The user explicitly requested this goal and a checklist so work can resume after an interruption.
+## Current primary goal
+**Build a working, installable and testable MyAi 2.0 beta app.** The user explicitly changed the immediate priority. The former architecture-design and Source Code Map sequence is no longer a prerequisite gate before implementation.
 
 ## Main-goal sequence
-1. Complete MyAi 2.0 Records Foundation — complete.
-2. Complete MyAi 2.0 Architecture and Source-Code Design — current.
-3. Develop the MyAi 2.0 Source Code Map.
-4. Get the MyAi 2.0 app testable.
-5. Resume MyAi 2.0 development.
+1. MyAi 2.0 Records Foundation — complete.
+2. **Current:** Build a working, installable and testable MyAi 2.0 beta app.
+3. After a working beta exists: continue necessary architecture refinement and update/create the live Source Code Map.
+4. Continue broader development and retained product milestones.
+
+## Immediate execution plan
+- Inspect live source repository, branch, current files, tests, Gradle configuration and CI.
+- Establish the smallest coherent test-beta scope from existing functionality.
+- Fix build blockers and critical runtime defects; preserve existing data and behaviour.
+- Add only necessary missing integration/wiring/UI.
+- Build and run available automated checks; prepare an installable test artifact.
+- Prepare a manual test checklist for the Samsung Galaxy A14 5G (4 GB RAM baseline).
+- Clearly distinguish CI/build success from physical-device test evidence.
+
+## Scope and boundaries
+- Source-code inspection, edits, builds and beta preparation are authorised within this new goal.
+- Full architecture paperwork and the Source Code Map are not prerequisites; retain their approved decisions and useful work as guidance.
+- Resolve only design questions that materially block safe implementation or a testable beta.
+- Do not add speculative features or undertake unnecessary database migration.
+- ChatGPT remains the primary workspace; GitHub is the approved external exception.
+- The older Goal Model remains archived and must not be used. Pocket Dude remains paused unless explicitly resumed.
+
+---
+
+## Historical architecture-design checkpoint (preserved)
+
+The following material records prior approved decisions and design work. It remains useful context but no longer defines the active goal or blocks beta implementation.
+
 
 ## Agreed decisions
 - One native Android application with one central MyAi Core.
