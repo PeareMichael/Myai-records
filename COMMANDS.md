@@ -28,11 +28,16 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/chatgpt update` — work on the approved ChatGPT workspace/system update.
 - `/stop update` — stop that update workflow.
 
+## Command menu — independent controls
+- `/task` — choose/review the ready task from the Task Line. It is a standalone command.
+- `/sfd` — activate Source-First Development rules. It is a standalone development-mode command.
+- `/l3` — activate Xperia L3 GitHub-only operating rules. It is a standalone device/workflow configuration.
+- These are separate menu commands/configurations, not one combined command. They can be applied together during a workflow: select the task with `/task`, apply source-first execution with `/sfd`, and apply the L3 GitHub-only restrictions with `/l3`. Keep each command independently visible and selectable in the /c Command Centre. Do not register or display a combined `/task/sfd/l3` command.
+
 ## Workstream aliases
 - `/coord` — COORD, Coordination.
 - `/sfd` — SFD, Source-First Development.
 - `/l3` — Xperia L3 GitHub-only operating mode. Restrict work to authorised GitHub-accessible MyAi repositories/resources; do not rely on local phone files or require routine manual file transfers. Save durable work to GitHub, read back and verify changes, retain required build outputs in GitHub Releases/repository rather than relying on expiring artifacts, and identify tasks requiring physical-device action or testing by the user. This is a conversational workflow command, not a native phone command or background process.
-- `/task/sfd/l3` — execute the highest-priority ready and approved Task Line item that requires Android source-code work, using SFD (Source-First Development) under the `/l3` GitHub-only rules. Inspect the task and live source first; work directly through authorised GitHub tools; preserve existing behaviour/data and approval boundaries; commit durable changes to the correct GitHub repository; read back and verify changes; use GitHub Actions for builds/tests where available and retain required release outputs in GitHub. Continue through routine source-work steps until a genuine blocker, required user decision/permission, or physical-device action is reached. If no eligible source-code task is ready, report why and do not silently substitute unrelated work. Never claim physical-device testing or successful build/release without evidence.
 - `/arc` — ARC, Architecture and Integration.
 - `/tst` — TST, Testing and Verification.
 - `/adm` — ADM, Development Administration.
