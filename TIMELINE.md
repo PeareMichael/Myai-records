@@ -114,3 +114,14 @@ The user requested that encryption and recovery be added to the future main goal
 
 ## 14 December 2026 — Primary goal changed to working test beta app
 The user explicitly set the new primary goal: get a working, installable and testable MyAi 2.0 beta app. This changes the immediate priority from completing the full Architecture and Source-Code Design and then the Source Code Map before implementation. Those tasks are no longer prerequisite gates; preserve their approved decisions and useful work, and complete only what is necessary to deliver the beta. Source inspection, implementation, builds and test preparation are now in scope. Target device remains Samsung Galaxy A14 5G (4 GB RAM). The intended result is a reproducible build, installable test artifact, usable minimum feature set and manual test checklist. Build/CI success must not be described as physical-device verification.
+
+
+### Goal Line reorganised with major milestones — 14 December 2026
+- User approved reorganising the Goal Line into the most effective programme order and making major milestones a formal part of the Goal Line.
+- Established the overall vision: build MyAi into a complete, independent, evolving AI system, with the Android app as its first home.
+- Added a three-level Goal Line structure: overall vision, major milestones and individual goals.
+- Set the major milestone sequence: M1 Records and development foundation; M2 Working, testable Android app; M3 Core intelligence and conversation; M4 Memory and learning; M5 Human-like evolving Personality; M6 Integrated MyAi system; M7 Security, privacy and resilience; M8 Secure connected operation; M9 MyAi development ecosystem.
+- Retained existing Goal IDs and repositioned G-02 Source Code Map as deferred supporting work rather than a prerequisite. G-04 remains the broad post-foundation development goal.
+- Added G-10 Core Intelligence, G-11 Learning System and G-12 Integrated MyAi Operating System.
+- Aligned the Task Line with the new goal/milestone structure and added future tasks for Learning and full-system integration.
+- G-03 / M2 remains the active goal. The user's beta acceptance choice in T-002 remains open; no beta scope was assumed.
