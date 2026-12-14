@@ -13,27 +13,35 @@ This repository, `PeareMichael/Myai-records`, is the authoritative home for curr
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-## 2. Current main goal — architecture and source-code design
+## 2. Current primary goal — working test beta app
 
-**Current main goal: Complete MyAi 2.0 Architecture and Source-Code Design.** The Records Foundation is complete. The active design goal must be completed and reviewed before beginning the Source Code Map or making application source changes.
+**Current primary goal: Build a working, installable and testable MyAi 2.0 beta app.** The user explicitly changed the priority on 14 December 2026. The Records Foundation is complete. The immediate focus is now practical application progress rather than completing the full architecture paperwork first.
 
-Current scope:
-1. Complete the central Core and seven Core-component specifications.
-2. Complete functional module contracts, interfaces, dependencies and failure handling.
-3. Complete communication, event, data provenance and classification rules.
-4. Complete local storage, privacy, security, backup and recovery design.
-5. Complete diagnostics/Data Report and controlled Update File design.
-6. Complete the Android source-code blueprint and compare it with live source and target-device constraints.
-7. Record open decisions and obtain the user's approval of the complete architecture/source blueprint.
+Primary outcome:
+- A reproducible Android debug/beta build that installs and launches.
+- A usable, coherent minimum feature set based on the existing source and approved product direction.
+- Core existing functionality preserved, with critical defects fixed.
+- Offline/local behaviour and data persistence working to the extent included in this test beta.
+- Diagnostics that truthfully report app/module status and failures.
+- A clear manual test checklist and a beta artifact the user can install and test.
+- Honest separation of build/CI verification from actual physical-device verification.
 
-The next goal is the fresh live-repository Source Code Map. Do not begin that map or implementation until this architecture-design goal is complete and the user approves proceeding. The historical Records Foundation completion requirements and its stop boundary are retained as historical governance, not as the current active goal. See [CHECKPOINTS/2026-12-14-architecture-design.md](CHECKPOINTS/2026-12-14-architecture-design.md) and [ARCHITECTURE_DESIGN.md](ARCHITECTURE_DESIGN.md).
+Execution approach:
+1. Inspect the live source repository, branch, build configuration, current CI and available tests.
+2. Establish the smallest realistic beta scope from what already exists; do not invent unfinished features or overbuild.
+3. Fix build blockers and critical runtime issues; reuse suitable code and preserve existing data formats.
+4. Implement only the minimum missing wiring/UI needed for a coherent test app.
+5. Build, run automated checks and prepare a test APK/artifact.
+6. Provide installation and manual test instructions for the Samsung Galaxy A14 5G (4 GB RAM baseline), then incorporate test findings.
+
+The former full Architecture and Source-Code Design goal and Source Code Map are no longer prerequisites. Preserve approved architecture decisions and existing design work as guidance. Resolve only the design questions that materially block safe implementation or a testable beta. Continue the remaining architecture refinement and fresh source mapping after a working beta exists or when a concrete blocker requires it. See [ARCHITECTURE_DESIGN.md](ARCHITECTURE_DESIGN.md) and the latest project checkpoint.
 
 ## 3. GitHub repository roles
 
 All three new repositories are intentionally **public**, as directed by the user.
 
 - `PeareMichael/Myai-records` — authoritative project records, decisions, timeline, workstreams, commands, inventory and checkpoints.
-- `PeareMichael/MyAi-source-code` — Android source, architecture documentation and tests. Source snapshot migration has already been approved and completed; source work is now paused pending records completion and the user's further direction.
+- `PeareMichael/MyAi-source-code` — Android source, architecture documentation and tests; active implementation/build/test work is now authorised within the working-beta goal.
 - `PeareMichael/MyAi-2.0-beta` — tested beta releases, APKs, release notes and beta documentation. No APK has been published there.
 
 Legacy repository `PeareMichael/myai-growing-mind` is preserved. A one-way snapshot was copied from commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` into the new source repository with explicit approval. The legacy repository, branch and history were not changed. Do not modify or delete the legacy repository without separate explicit approval.
@@ -121,13 +129,12 @@ Every substantive record change must be followed by an independent fetch/read-ba
 
 ## 11. Main-goal sequence
 
-1. **Complete:** Complete the MyAi 2.0 Records Foundation (14 December 2026).
-2. **Current:** Complete MyAi 2.0 Architecture and Source-Code Design. This is the active goal established by the user on 14 December 2026. Its checklist and current checkpoint are in [CHECKPOINTS/2026-12-14-architecture-design.md](CHECKPOINTS/2026-12-14-architecture-design.md).
-3. **Next:** Develop the MyAi 2.0 Source Code Map, using the agreed architecture as its design target and inspecting the live source repository.
-4. **After goal 3:** Get the MyAi 2.0 app testable.
-5. **After goal 4:** Resume MyAi 2.0 development.
+1. **Complete:** Complete the MyAi 2.0 Records Foundation.
+2. **Current primary goal:** Build a working, installable and testable MyAi 2.0 beta app.
+3. **After a working beta:** Continue necessary architecture refinement and create/update the live Source Code Map where useful for continued development.
+4. **Then:** Continue broader MyAi 2.0 development and the retained product milestones.
 
-The architecture/source-design goal must be completed before the Source Code Map. No source implementation is authorised as part of the current design goal. All other previously retained goals and the seven product milestones remain retained unless the user changes them. The separately deferred future main goal for Human-like Personality Development is recorded below; it does not alter the active sequence.
+The user explicitly changed the priority to a working test beta app on 14 December 2026. The former architecture/source-design completion and Source Code Map are no longer gates before implementation. Retain their decisions and useful work; complete only what is needed for the beta. The seven product milestones and deferred future main goals remain retained unless explicitly changed.
 
 ## 12. Future direction — independent MyAi Development Environment (parked idea)
 
