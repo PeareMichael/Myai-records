@@ -87,3 +87,9 @@
 - Mapped verified responsibilities to the proposed package blueprint and drafted a safe incremental extraction order in `ARCHITECTURE_DESIGN.md`.
 - Identified MainActivity's combined responsibilities, current SharedPreferences/JSON compatibility, diagnostics report categories and the need to constrain event identifiers.
 - No source files changed; all new mappings remain proposed design.
+
+### Human-like Personality decision — approved
+- User approved a human-like, evolving Personality system for MyAi 2.0, including simulated emotional states and moods that can change with context, circumstances and experiences.
+- The approved design direction includes stable traits, preferences, experience-informed development, social/contextual adaptation, reflection, gradual change and self-regulation.
+- Simulated emotional states must not be represented as proof of consciousness or literal human feelings. Personality remains distinct from protected Identity; Memory/Learning may inform Personality but cannot silently rewrite protected Identity.
+- This is design approval only; exact implementation details remain open and no source code changes are authorised.
