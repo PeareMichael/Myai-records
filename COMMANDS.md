@@ -9,7 +9,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/status` — concise current status.
 - `/goal` — show all programme goals and evidence-based progress, distinguishing completed, in-progress, pending, blocked and unverified work.
 - `/task` — list all incomplete tasks, including discussed/planned but unimplemented and failed work, with evidence-based percentages, status, associated goal and remaining work.
-- `/priority` — identify the next active programme goal, assess outstanding tasks, dependencies and blockers, rank work by contribution to that goal, separate essential from optional work, and recommend the single best next task. Reassess priorities when progress or blockers change; do not change goals, discard approved tasks or bypass approval boundaries.
+- `/priority` — first use `/goal` to identify the next active programme goal and its success criteria, then use `/task` as the authoritative inventory of all outstanding work, including discussed/planned but unimplemented, failed, blocked, awaiting approval and unverified tasks. Rank those tasks by contribution to the next goal, dependencies and blockers; separate essential from optional work; recommend the single best next task. Do not create a separate task inventory, omit tasks found by `/task`, change goals, discard approved tasks or bypass approval boundaries. Reassess priorities when progress or blockers change.
 - `/report` — progress report with current task, completed work, blockers and next action.
 - `/resume` — recover the latest authoritative checkpoint and continue directly.
 - `/test` — run or prepare manual testing and report evidence.
