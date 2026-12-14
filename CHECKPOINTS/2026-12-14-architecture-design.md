@@ -1,0 +1,73 @@
+# MyAi 2.0 — Architecture and Source-Code Design Checkpoint
+Date: 14 December 2026
+
+## Active main goal
+**Complete MyAi 2.0 Architecture and Source-Code Design.**
+
+This is now the active main goal, ahead of the Source Code Map. The user explicitly requested this goal and a checklist so work can resume after an interruption.
+
+## Main-goal sequence
+1. Complete MyAi 2.0 Records Foundation — complete.
+2. Complete MyAi 2.0 Architecture and Source-Code Design — current.
+3. Develop the MyAi 2.0 Source Code Map.
+4. Get the MyAi 2.0 app testable.
+5. Resume MyAi 2.0 development.
+
+## Agreed decisions
+- One native Android application with one central MyAi Core.
+- Core coordinates the system; it does not contain all module intelligence.
+- Functional modules have separate source boundaries, defined contracts/interfaces and independent tests, and should be replaceable/upgradable without redesigning unrelated modules.
+- Identity is a separate protected module governed by Core-controlled access. Other modules cannot silently rewrite fundamental Identity rules.
+- Offline-first: core operation and local data must not depend on internet or cloud access.
+- Current technical/Data Report and Update File exchange remains ChatGPT-mediated. MyAi produces a report; user transfers it to ChatGPT; ChatGPT analyses it and prepares a controlled update; user imports the update.
+- Future goal: secure direct cloud/internet communication so MyAi can send reports and receive proposed updates. This is not current implementation scope.
+- Design a transport boundary now so a future secure online method can be added without making MyAi dependent on ChatGPT, a particular cloud provider or internet access.
+- Updates require compatibility/version checks, validation, preview, explicit user approval, history and rollback. No arbitrary executable code in data Update Files.
+- Keep the Core small and stable, with clear module boundaries and contracts.
+
+## Proposed architecture — still to be detailed
+Application layer: Android UI, navigation and user interaction.
+Core components proposed:
+1. System Manager
+2. Module Manager
+3. Communication Manager
+4. Security Manager
+5. Configuration Manager
+6. Diagnostics Manager
+7. Update Manager
+
+Functional modules: Brain, Memory, Identity, Personality, Learning and Mindmap.
+Foundation services: local storage/database, data models, diagnostics and secure data exchange.
+Integration boundary: model adapters and pluggable communication transports.
+
+The seven Core components are an accepted design direction for detailed design, but exact responsibilities, interfaces, ownership and dependency rules still need to be finalised.
+
+## Completion checklist
+- [ ] Define the overall application layers and their responsibilities.
+- [ ] Finalise the central Core's role, boundaries and authority.
+- [ ] Specify the seven Core components: responsibilities, inputs/outputs, dependencies and failure handling.
+- [ ] Define the standard module contract: lifecycle, versioning, capabilities, health, errors and compatibility.
+- [ ] Define module registration, startup/shutdown, replacement and dependency handling.
+- [ ] Define communication patterns and data-flow rules between Core and modules.
+- [ ] Define Identity protection and the separation between Identity and Personality.
+- [ ] Define local data ownership, storage boundaries, privacy and access rules.
+- [ ] Define diagnostics and technical/Data Report structure for ChatGPT-assisted analysis.
+- [ ] Define Update File structure and the validate-preview-approve-apply-history-rollback workflow.
+- [ ] Define the future cloud transport boundary while keeping offline operation complete and cloud optional.
+- [ ] Define portability and future development-environment considerations without starting that parked software project.
+- [ ] Produce the source-code blueprint: packages/modules, interfaces, data models, dependencies and test layout.
+- [ ] Review the blueprint against the existing project requirements and target device (Samsung Galaxy A14 5G, 4 GB RAM).
+- [ ] Record unresolved decisions and obtain user approval for the completed architecture/source blueprint.
+- [ ] Only after this goal is complete, begin Goal 3: fresh live-repository Source Code Map.
+
+## Current continuation point
+The user approved a single central Core and accepted the recommendation for a separate protected Identity module. The user also approved keeping technical reports and Update Files ChatGPT-mediated for now, with secure direct cloud communication as a future goal. The assistant recommended seven Core components: System Manager, Module Manager, Communication Manager, Security Manager, Configuration Manager, Diagnostics Manager and Update Manager.
+
+**Next task:** Detail the seven Core components and their interfaces. Continue design only; do not edit application source code or start the Source Code Map yet.
+
+## Project boundaries
+- ChatGPT remains the primary development workspace; GitHub is the approved external exception.
+- The independent MyAi Development Environment remains a parked future idea, not current work.
+- The older Goal Model remains archived and must not be used.
+- Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
+- Prefer fastest practical progress; avoid unnecessary administration.
