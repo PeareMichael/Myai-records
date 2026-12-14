@@ -40,6 +40,22 @@ The current scope is to be reviewed before further source implementation. The di
 | T-009 | Resolve only architecture boundaries that materially affect safe beta implementation: protected Identity, Brain permissions, Memory ownership and module communication. | G-03 | Pending | Reuse approved architecture decisions; identify genuine open blockers and obtain user approval for new decisions. Do not make full architecture paperwork a prerequisite. |
 | T-010 | Establish the beta release and evidence process across the source and beta repositories. | G-03 | Pending | Publish only a verified candidate; include APK, source commit, build/test evidence, installation steps and known limitations. Keep CI and physical-device evidence separate. |
 
+
+
+## G-13 / M10 — ChatGPT capability, understanding and training
+
+These tasks improve the ChatGPT-based development partnership. They do not retrain the underlying GPT model and do not displace G-03 unless the user selects G-13 through the Goal Selection Centre.
+
+| ID | Task | Goal | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-020 | Create a practical ChatGPT capability and limitations guide for the MyAi workspace. | G-13 | Approved; pending | Explain supported capabilities, available tools, connected-service dependencies, file/GitHub access, code/build/test support, user actions required and hard limits. Verify against current capabilities and date the guide. |
+| T-021 | Define an action-transparency protocol for ChatGPT responses. | G-13 | Approved; pending | For meaningful work, report intended action, actual tool/function use, systems/files affected, changes made, approval points, verification and uncertainty. Distinguish read, draft, write, build, test, device verification and release. |
+| T-022 | Establish a repeatable ChatGPT performance review and improvement cycle. | G-13 | Approved; pending | Review representative tasks against user instructions; record errors, omissions, wasted steps and continuity issues; propose improvements, obtain approval where needed, update instructions and retest. |
+| T-023 | Create a teach-and-train workflow for MyAi-specific ChatGPT collaboration. | G-13 | Approved; pending | Explain commands and workflows practically; turn explicit feedback and approved decisions into durable instructions, checklists and test cases. Never claim to retrain the underlying GPT model. |
+| T-024 | Add and verify a ChatGPT review command/workflow. | G-13 | Approved; pending | /chatgpt review explains how a specified task was handled, actual tools/functions used, changes, omissions, approval boundaries, verification and limitations; identifies improvements and recommends the next command. |
+
+G-13 is approved but does not automatically become the active development priority. Revisit it when selected through the Goal Selection Centre or when the user explicitly asks for a ChatGPT review. Lightweight transparency practices may be applied immediately without falsely marking G-13 complete or displacing G-03.
+
 ## Future capability tasks — retain, do not treat as current blockers
 
 | ID | Task | Related goal | Status |
