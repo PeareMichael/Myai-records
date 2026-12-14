@@ -7,15 +7,14 @@ Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RE
 `PeareMichael/Myai-records` is the authoritative project-records repository. ChatGPT is the primary workspace. GitHub is the approved external exception for durable records, source hosting and approved release hosting.
 
 ## Current goal and sequence
-1. Current: Complete the MyAi 2.0 Records Foundation.
-2. Next: Develop the MyAi 2.0 Source Code Map.
-3. Then: Get the MyAi 2.0 app testable.
-4. Then: Resume MyAi 2.0 development.
+1. Complete: MyAi 2.0 Records Foundation.
+2. **Current primary goal: Build a working, installable and testable MyAi 2.0 beta app.**
+3. After a working beta exists: continue necessary architecture refinement and source mapping, then broader development.
 
-All other retained goals and the seven product milestones remain in place unless the user changes them. The older Goal Model is archived separately and must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
+The user explicitly changed the immediate priority on 14 December 2026. Full architecture completion and the Source Code Map are no longer prerequisites to implementation. Preserve approved decisions and useful design work, but do only what is needed to deliver a practical beta. The older Goal Model is archived separately and must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 
-## Stop boundary
-During Goal 1, work only on records consolidation, reconciliation and verification. Do not edit source code, change CI, build APKs or publish releases. When Goal 1 is complete, report and wait for the user's direction. Do not assume permission to start Goal 2. Continue respecting explicit sequencing and approval boundaries.
+## Current work boundary
+Source inspection, application implementation, focused builds, automated checks and beta test preparation are now in scope. Prioritise the smallest coherent working app, preserve existing behaviour/data, avoid speculative features and verify every change. Target device: Samsung Galaxy A14 5G (4 GB RAM). A successful CI build is not proof of physical-device testing.
 
 ## Repository roles
 - `Myai-records`: authoritative records.
