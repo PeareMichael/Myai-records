@@ -39,7 +39,7 @@ All three repositories are intended to be **public**.
 - `PeareMichael/MyAi-source-code` — Android application source, architecture documentation and tests.
 - `PeareMichael/MyAi-2.0-beta` — tested beta releases, APKs, release notes and beta documentation.
 
-The existing `PeareMichael/myai-growing-mind` repository is historical/current-source material to inspect before any migration. Do not alter, delete or migrate it without explicit approval. The three new repositories must not be populated with unverified or duplicate content.
+The existing `PeareMichael/myai-growing-mind` repository is preserved as the untouched legacy source and historical reference. The user approved a one-way snapshot copy of the verified source commit into `MyAi-source-code`; the legacy repository, branches and history remain unchanged. Do not delete, rewrite or otherwise alter the legacy repository without separate explicit approval.
 
 ## 4. Product direction and device baseline
 
@@ -116,4 +116,10 @@ The historical recovery checkpoint also recorded memory model/repository tests a
 
 The legacy repository was inspected read-only on branch `myai-2.0-v0.2-foundation`. Latest observed HEAD: `7f6fdd90682a407c6e685e9c2b74bb1b871a817b`, message `fix: bound and clarify crash diagnostics export`. GitHub Actions run #42 (`49375641344`) passed unit tests, debug APK build and artifact upload for that exact commit. The `myai-2.0-debug` artifact was present and not expired at inspection. This is CI evidence only; physical-device installation/testing remains unverified.
 
-The inspected source already contains Memory data/repository, Memory rules/UI, diagnostics/event logging and a TextToSpeech controller. The speech extraction and Memory screen extraction are already present, despite stale next-step statements in the legacy README/architecture document. No dedicated SpeechController or DiagnosticsReportBuilder test files were found. The legacy repository remains untouched. See [SOURCE_INVENTORY.md](SOURCE_INVENTORY.md) for the read-only file/test inventory and review notes.
+The inspected source already contains Memory data/repository, Memory rules/UI, diagnostics/event logging and a TextToSpeech controller. The speech extraction and Memory screen extraction are already present, despite stale next-step statements in the legacy README/architecture document. No dedicated SpeechController or DiagnosticsReportBuilder test files were found. The legacy repository remains untouched. The approved snapshot migration to `PeareMichael/MyAi-source-code` is complete; see [SOURCE_INVENTORY.md](SOURCE_INVENTORY.md) for the read-only inventory and [SOURCE_IMPORT.md](https://github.com/PeareMichael/MyAi-source-code/blob/main/docs/SOURCE_IMPORT.md) for migration provenance. The destination build is undergoing its first CI verification; do not treat the imported snapshot as destination-build verified until that run completes.
+
+## 12. Source snapshot migration — 14 December 2026
+
+The user explicitly approved copying the verified legacy source snapshot. The source tree at `PeareMichael/myai-growing-mind` commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` was copied into `PeareMichael/MyAi-source-code` on `main`. The destination README was preserved and the original legacy README was retained as `docs/LEGACY_README.md`. The import comprises 22 legacy files plus `docs/SOURCE_IMPORT.md`; the destination tree also retains its original README. No binary files were present. A basic scan found no obvious credential/private-key patterns; this is not a full security audit.
+
+Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. CI workflow was adapted to run on destination `main`; first destination Actions runs are in progress at checkpoint update time. The legacy repository remains unchanged. No APK was published to the beta repository.
