@@ -184,3 +184,16 @@ Add these three mechanisms to the human-like evolving Personality architecture:
 - **Personality consistency:** preserve a recognisable character over time; personality changes should be gradual, explainable and experience-informed rather than erratic. Temporary moods may change more quickly without replacing baseline traits.
 
 These mechanisms are part of the approved design direction, not a claim of consciousness or literal human feelings. Exact drive definitions, emotional-memory representation/retention, update rules, controls and safeguards remain to be designed. Architecture/design approval only; no application source-code implementation is authorised by this decision.
+
+
+## Future main goal — Data Protection, Encryption and Recovery
+**Status: Approved as a future main goal; deferred, not active.**
+
+The user requested that encryption and recovery be pursued as a future main goal, while doing only what is necessary during the current stage. The future goal covers:
+- Appropriate encryption for private local data and private backups/exports.
+- Protected key storage and lifecycle, including loss, reset/uninstall, rotation and recovery considerations.
+- Optional user-controlled encrypted backup and safe recovery, with no silent cloud upload.
+- Compatibility-preserving migration, integrity checks and rollback safeguards.
+- Performance, usability and recovery verification on the target device.
+
+For the active architecture-design goal, limit work to necessary groundwork: define data-protection boundaries and preserve suitable repository/security interfaces for later secure storage and key management. The specific encryption scheme, key-recovery model and backup implementation remain open proposals. Do not encrypt or migrate existing user data now without a separately reviewed design and explicit approval. This future goal does not alter the current main-goal sequence and must be scheduled with the user before activation.
