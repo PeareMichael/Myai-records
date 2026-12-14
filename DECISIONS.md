@@ -6,19 +6,21 @@
 - GitHub is the approved external exception for durable records, source hosting and approved release hosting.
 - Do not move development to other external platforms without user approval.
 
-## Main-goal sequence
-1. Complete the MyAi 2.0 Records Foundation — current goal.
-2. Develop the MyAi 2.0 Source Code Map.
-3. Get the MyAi 2.0 app testable.
-4. Resume MyAi 2.0 development.
+## Main-goal sequence — current
+1. Complete the MyAi 2.0 Records Foundation — complete.
+2. Complete MyAi 2.0 Architecture and Source-Code Design — current.
+3. Develop the MyAi 2.0 Source Code Map — next, after Goal 2 approval.
+4. Get the MyAi 2.0 app testable.
+5. Resume MyAi 2.0 development.
 
 All other existing goals remain retained unless the user explicitly changes them. The seven product milestones are retained in `MASTER_RECORD.md`.
 
-## Sequencing and approval
-- No source-code work, CI changes, builds or APK publication during the Records Foundation goal.
-- After records completion, report and wait for user direction before starting the Source Code Map.
-- Goal 3 follows Goal 2; Goal 4 follows Goal 3.
+## Sequencing and approval — current
+- Complete and obtain user approval for the architecture/source-code design before beginning the Source Code Map.
+- Do not edit application source code as part of the current design-only goal.
+- The Source Code Map follows completion and approval of the architecture goal; app-testability follows the Source Code Map; development resumes after app-testability.
 - `/continue` never overrides an explicit stop boundary or required user approval.
+- Historical Records Foundation stop instructions remain part of the timeline but are no longer the current active-goal boundary.
 
 ## Repository roles
 - `PeareMichael/Myai-records`: authoritative project records.
