@@ -19,6 +19,7 @@ Major milestones:
 7. M7 — Security, privacy and resilience (G-06, G-07).
 8. M8 — Secure connected operation (G-08).
 9. M9 — MyAi development ecosystem (G-09, parked).
+10. M10 — ChatGPT capability, understanding and training (G-13, approved supporting goal).
 
 G-02 Source Code Map is deferred supporting work, not a prerequisite gate. G-03 remains the current active goal. The exact beta acceptance boundary is still awaiting the user's decision in T-002.
 
