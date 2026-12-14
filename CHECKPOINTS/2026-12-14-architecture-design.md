@@ -110,3 +110,21 @@ Completed a substantial proposed-design draft in `ARCHITECTURE_DESIGN.md`, based
 These are proposals, not additional approved decisions. The user-approved one-app/one-Core/six-module package strategy remains in force. No source-code files were changed. The live source still uses SharedPreferences/JSON; no storage migration is authorised.
 
 **Next:** review the open security, Identity approval, Data Report and update-signing decisions; then complete the source-code blueprint and compare each proposed package/class against live files. Goal 3 (Source Code Map) remains blocked until Goal 2 is completed and approved.
+
+
+## Source-code blueprint mapping progress — 14 December 2026
+
+Fetched and inspected the live source files in `PeareMichael/MyAi-source-code` on `main`: `MainActivity.kt`, Memory model/repository/rules, Diagnostics logger/report builder, SpeechController, Gradle settings and current codebase architecture document.
+
+Added a proposed package/class map, existing-file destination mapping, incremental extraction order and source-derived risks to `ARCHITECTURE_DESIGN.md`.
+
+Key evidence:
+- MainActivity currently combines Activity lifecycle, Compose UI/navigation, Orientation preferences, diagnostics export/crash capture and speech wiring.
+- Memory persistence is SharedPreferences + JSON. The existing repository preserves unknown JSON fields and must remain compatible.
+- Memory rules are pure/testable; Diagnostics and Speech already have separate classes.
+- Diagnostics report currently includes technical device/build information and bounded crash stack frames, but excludes Memory text and Orientation answers.
+- Event logger accepts caller-provided event names; future contracts should enforce a fixed catalogue or strict validation.
+
+The blueprint is now mapped to existing files at package/responsibility level. Exact typed Kotlin signatures and final class contracts remain to be completed. No source code was changed.
+
+**Current user-input blocker:** approve the proposed protected Identity boundary before finalising identity/security contracts. Recommended rule: foundational Identity fields (origin/provenance, core principles and protected rules) cannot be changed by Learning, Personality or Brain; any change requires an explicit user-reviewed proposal and approval. Ordinary evolving behaviour/preferences belong to Personality, not protected Identity.
