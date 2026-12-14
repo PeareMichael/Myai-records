@@ -152,3 +152,7 @@ The user has explicitly directed that **all MyAi 2.0 decisions already made and 
 Decision status must be explicit: proposed, approved, rejected, superseded, deferred/parked or open. Assistant proposals are not approved until the user agrees. Approved decisions must be reflected in the decision register and relevant plan/checklist/architecture records; material changes must be added to the timeline. Preserve historical decisions and explain supersession rather than silently deleting them. Fetch every substantive write back and verify it.
 
 The latest active goal sequence and architecture checkpoint govern current work. Older conflicting wording in historical records must be reconciled, not treated as a new instruction. Never store credentials or secrets in public records.
+
+
+## 14. Approved Android source-code modularity strategy — 14 December 2026
+The user explicitly approved this Goal 2 design: keep one native Android application initially, with one central Core, six independent functional module packages, shared contracts and gradual package-level separation first. Consider separate Gradle modules later only when there is a concrete benefit. This is an architecture decision, not implementation permission. Preserve existing behaviour and suitable code; do not introduce unnecessary build complexity or data migration. The proposed package blueprint and its rationale, scope, constraints and remaining open decisions are recorded in [ARCHITECTURE_DESIGN.md](ARCHITECTURE_DESIGN.md). The SQLite/Room suggestion remains unapproved and is only a proposal.
