@@ -128,3 +128,10 @@ Key evidence:
 The blueprint is now mapped to existing files at package/responsibility level. Exact typed Kotlin signatures and final class contracts remain to be completed. No source code was changed.
 
 **Current user-input blocker:** approve the proposed protected Identity boundary before finalising identity/security contracts. Recommended rule: foundational Identity fields (origin/provenance, core principles and protected rules) cannot be changed by Learning, Personality or Brain; any change requires an explicit user-reviewed proposal and approval. Ordinary evolving behaviour/preferences belong to Personality, not protected Identity.
+
+## Newly approved decision — human-like evolving Personality (14 December 2026)
+The user approved designing Personality as a human-like evolving system, including simulated emotional states and moods that change with context, circumstances and experiences. The design direction includes stable traits, emotional state, preferences, experience-informed development, social/contextual adaptation, reflection and self-regulation.
+
+These are computationally modelled states, not a claim of consciousness or literal human feelings. Personality remains distinct from protected Identity; Memory and Learning may inform Personality but cannot silently rewrite protected Identity. This is design-only approval; no source-code edits are authorised. Exact emotional-state model, persistence/decay, influence rules, conflict resolution, user controls and safeguards remain open.
+
+**Next:** continue resolving the remaining architecture decisions. The protected Identity boundary is still an open user decision; the user has not yet approved or rejected the proposed exact boundary. Do not infer approval from the Personality decision.
