@@ -65,3 +65,19 @@ The current scope is to be reviewed before further source implementation. The di
 - A task is complete only when its stated acceptance evidence has been checked. A GitHub commit alone is not proof that the resulting behaviour works.
 - Preserve task IDs when updating status. Add new tasks here rather than creating parallel lists in checkpoints or chat.
 - Record approved decisions in DECISIONS.md and update the relevant goal/task records. A task asking for a decision remains open until the user explicitly decides.
+
+
+## Next-goal execution and future-readiness rule
+
+The Task Line must concentrate on the **next active goal** in the Goal Line. Do not create a broad parallel task programme for every future goal.
+
+Before choosing or implementing a task, consider later goals and the finished-app end reference. Establish an early foundation only when it has a clear practical benefit, such as avoiding redesign, reducing duplicated work, preserving performance on the target device, or making a later capability materially easier to add.
+
+For each task:
+- Identify the next goal and milestone it directly advances.
+- Note any future goal it deliberately prepares for, and why that preparation is useful.
+- Keep future preparation proportionate; do not implement future features prematurely.
+- Prefer the smallest useful foundation that preserves a sensible route to later capabilities.
+- Reassess the next goal after it is achieved, then derive the next focused Task Line from the current Goal Line.
+
+This rule governs task selection and sequencing; it does not change the user's ownership of the Goal Line or approve implementation of deferred capabilities.
