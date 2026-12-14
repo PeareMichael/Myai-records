@@ -1,7 +1,7 @@
 # MYAI 2.0 — RECOVERY GUIDE
 
 ## Start-up instructions
-Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RECORD.md`, `DECISIONS.md`, `LIBRARY_RECONCILIATION.md`, `WORKSTREAMS.md`, `COMMANDS.md`, `TIMELINE.md`, `SOURCE_INVENTORY.md` and the latest checkpoint in `CHECKPOINTS/`.
+Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RECORD.md`, `TASKS.md`, `DECISIONS.md`, `LIBRARY_RECONCILIATION.md`, `WORKSTREAMS.md`, `COMMANDS.md`, `TIMELINE.md`, `SOURCE_INVENTORY.md` and the latest checkpoint in `CHECKPOINTS/`.
 
 ## Authority
 `PeareMichael/Myai-records` is the authoritative project-records repository. ChatGPT is the primary workspace. GitHub is the approved external exception for durable records, source hosting and approved release hosting.
@@ -18,7 +18,7 @@ Source inspection, application implementation, focused builds, automated checks 
 
 ## Repository roles
 - `Myai-records`: authoritative records.
-- `MyAi-source-code`: Android source, architecture documentation and tests; source work paused.
+- `MyAi-source-code`: Android source, architecture documentation and tests; source inspection and implementation are authorised within the current working-beta goal, subject to the current review and approval boundaries.
 - `MyAi-2.0-beta`: tested beta releases and documentation; no APK published there.
 - `myai-growing-mind`: preserved legacy repository; do not modify without explicit approval.
 
