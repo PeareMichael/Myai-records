@@ -41,3 +41,5 @@
 - User specified the main-goal sequence: (1) Complete the MyAi 2.0 Records Foundation; (2) Develop the MyAi 2.0 Source Code Map; (3) **Get the MyAi 2.0 app testable**.
 - Goal 3 follows completion of goal 2. All other retained goals remain in place.
 - This update does not change the current records-only scope or lift the source-work stop boundary.
+
+- User added **Goal 4: Resume MyAi 2.0 development**, following Goal 3 (get the app testable). The current Records Foundation priority and source-work stop boundary remain unchanged.
