@@ -1,12 +1,12 @@
 # MYAI 2.0 — PERMANENT TASK REGISTER
 
-Last reviewed: 14 December 2026
+Last reviewed: 14 December 2026 — Goal Line milestones aligned
 
-This is the assistant-maintained execution roadmap for the user-owned Goal Line in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes the Goal Line, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
+This is the assistant-maintained execution roadmap for the user-owned Goal Line and major milestone roadmap in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes a goal or milestone, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs and milestone IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
 
 ## Current goal being advanced
 
-**G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line.
+**M2 / G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line and major milestones.
 
 The current scope is to be reviewed before further source implementation. The distinction between a Foundation test beta and the fully functioning MyAi Beta 1 is an open decision until the user explicitly approves it.
 
@@ -30,8 +30,8 @@ The current scope is to be reviewed before further source implementation. The di
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-007 | Evaluate a practical offline Brain approach for the Galaxy A14 5G 4 GB RAM baseline. | G-03 | Pending | Compare feasible local runtime/model sizes, RAM/storage use, response speed, licensing/packaging constraints and integration effort; recommend a realistic option with evidence. |
-| T-008 | Specify the minimum end-to-end assistant conversation flow. | G-03 | Pending | Define text input, Brain response, controlled Memory retrieval/persistence and speech output; distinguish implemented wiring from design-only items. |
+| T-007 | Evaluate a practical offline Brain approach for the Galaxy A14 5G 4 GB RAM baseline. | G-03, G-10 | Pending | Compare feasible local runtime/model sizes, RAM/storage use, response speed, licensing/packaging constraints and integration effort; recommend a realistic option with evidence. |
+| T-008 | Specify the minimum end-to-end assistant conversation flow. | G-03, G-10 | Pending | Define text input, Brain response, controlled Memory retrieval/persistence and speech output; distinguish implemented wiring from design-only items. |
 
 ## Priority 4 — Essential architecture and beta release controls
 
@@ -40,21 +40,23 @@ The current scope is to be reviewed before further source implementation. The di
 | T-009 | Resolve only architecture boundaries that materially affect safe beta implementation: protected Identity, Brain permissions, Memory ownership and module communication. | G-03 | Pending | Reuse approved architecture decisions; identify genuine open blockers and obtain user approval for new decisions. Do not make full architecture paperwork a prerequisite. |
 | T-010 | Establish the beta release and evidence process across the source and beta repositories. | G-03 | Pending | Publish only a verified candidate; include APK, source commit, build/test evidence, installation steps and known limitations. Keep CI and physical-device evidence separate. |
 
-## Deferred tasks — retain, do not treat as current blockers
+## Future capability tasks — retain, do not treat as current blockers
 
 | ID | Task | Related goal | Status |
 |---|---|---|---|
 | T-011 | Complete a fresh live Source Code Map and broader architecture refinement when a working beta exists or a concrete blocker requires it. | G-02 | Deferred |
 | T-012 | Gradually modularise the app where justified by concrete integration or maintenance needs. | G-04 | Deferred |
-| T-013 | Implement the approved human-like evolving Personality direction, including bounded internal drives, emotional memory and personality consistency, with safeguards and evaluation. | G-05 | Deferred; design direction approved, implementation not yet authorised |
-| T-014 | Design and implement data protection, encryption, backup and recovery under a separately reviewed and approved plan. | G-06 | Deferred; no current data encryption or migration authorised |
-| T-015 | Design a secure controlled patch/update manager. | G-07 | Deferred; plan only |
-| T-016 | Enable secure direct report/update communication through a cloud or internet service, replacing manual transfer only after review and approval. | G-08 | Deferred |
-| T-017 | Explore a purpose-built MyAi Development Environment. | G-09 | Parked |
+| T-013 | Implement the approved human-like evolving Personality direction, including bounded internal drives, emotional memory and personality consistency, with safeguards and evaluation. | G-05 / M5 | Deferred; design direction approved, implementation not yet authorised |
+| T-014 | Design and implement data protection, encryption, backup and recovery under a separately reviewed and approved plan. | G-06 / M7 | Deferred; no current data encryption or migration authorised |
+| T-015 | Design a secure controlled patch/update manager. | G-07 / M7 | Deferred; plan only |
+| T-016 | Enable secure direct report/update communication through a cloud or internet service, replacing manual transfer only after review and approval. | G-08 / M8 | Deferred |
+| T-017 | Explore a purpose-built MyAi Development Environment. | G-09 / M9 | Parked |
+| T-018 | Design and implement the controlled Learning System, including permitted inputs, provenance, user controls, feedback handling and safeguards against unsupported or unauthorised learning. | G-11 / M4 | Deferred | Define the learning model and acceptance tests when M4 is scheduled; learning must not silently rewrite protected Identity or convert Imagination into Fact. |
+| T-019 | Integrate Brain, Memory, Identity, Personality, Learning and supporting modules into one coherent MyAi operating system. | G-12 / M6 | Deferred | Define module contracts, permissions, lifecycle, continuity and end-to-end acceptance evidence when M6 is scheduled.
 
 ## Task-line rules
 
-- This register is subordinate to the user-owned [GOALS.md](GOALS.md) Goal Line. Every task must support a current goal or be explicitly marked deferred/parked against a future goal.
+- This register is subordinate to the user-owned [GOALS.md](GOALS.md) Goal Line. Every task must support a current goal and its major milestone, or be explicitly marked deferred/parked against a future goal.
 - When the Goal Line changes, re-map affected tasks and revise priorities, dependencies and acceptance criteria before continuing. Mark tasks that no longer serve a goal as superseded; do not silently delete history.
 
 - `/task` reads this register and reports every incomplete, blocked, deferred, awaiting-decision and unverified task relevant to the requested scope.
