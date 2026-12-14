@@ -65,3 +65,11 @@
 - Approved decisions must be entered in the decision register and reflected in relevant plans, checklists and architecture documents; material decisions must appear in the timeline.
 - Superseded decisions remain in the historical record. Substantive GitHub writes must be fetched back and verified.
 - Added `DECISION_GOVERNANCE.md` as the operating procedure.
+
+
+### Android source-code modularity strategy approved — 14 December 2026
+- User explicitly approved keeping one native Android application initially, with one central Core, six independent functional module packages, shared contracts and gradual package-level separation first.
+- Separate Gradle modules may be considered later when they provide a concrete benefit; they are not part of the initial approach.
+- This is a Goal 2 architecture decision only and does not authorise implementation/source edits before the architecture-design goal is completed and the user approves the next stage.
+- Existing suitable code and behaviour should be preserved. The proposed SQLite/Room storage technology remains open and unapproved.
+- Detailed decision and remaining open design items recorded in `ARCHITECTURE_DESIGN.md`.
