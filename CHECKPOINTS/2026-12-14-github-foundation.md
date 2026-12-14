@@ -23,7 +23,7 @@ Interpretation: source-code work is paused. The active work is limited to comple
 ## Current authoritative records
 
 - `README.md` — index and record rules.
-- `MASTER_RECORD.md` — identity, priorities, repositories, product direction, governance and key constraints.
+- `MASTER_RECORD.md` — identity, current main goal, repositories, product direction, governance and key constraints.
 - `DECISIONS.md` — approved decisions, four-goal sequence and stop boundaries.
 - `RECOVERY.md` — fresh-chat recovery instructions and current sequence.
 - `LIBRARY_RECONCILIATION.md` — preserved Library source inventory, stale historical claims and reconciled durable product requirements.
@@ -33,7 +33,7 @@ Interpretation: source-code work is paused. The active work is limited to comple
 - `SOURCE_INVENTORY.md` — source inspection, migration and CI evidence.
 - This checkpoint — current detailed state and exact continuation boundary.
 
-## Library reconciliation completed
+## Library reconciliation — completed
 
 The Library folder `/MyAi 2.0/` and its nested Backups folder were listed. The principal root records were read: Master Record V2, current working Master Record version 14, Resumption Point Update, Maps Register v0.1, GitHub Source Inspection Addendum, GitHub Recovery Checkpoint, SFD Checkpoint and GitHub Respo Fix note.
 
@@ -50,19 +50,19 @@ The user approved a one-way copy of legacy snapshot commit `7f6fdd90682a407c6e68
 
 Destination CI run #1 (`49385985995`) and run #2 (`49386007505`) both reached terminal success, including tests, debug APK build and artifact upload. Artifact IDs and SHA-256 values are in `MASTER_RECORD.md` and `SOURCE_INVENTORY.md`. No APK was published to beta. No physical-device testing is established.
 
-## Records-first task
+## Records-first task progress
 
-1. Verify all records are internally consistent and do not contain stale statements contradicted by later events.
-2. Ensure the decision register and recovery guide exist and are accurate.
-3. Fetch every current authoritative file back and verify the saved contents.
-4. Test recovery by reconstructing the current state from the records repository alone.
-5. If all checks pass, report records foundation complete and wait for the user's instruction before any source-code work.
+- [x] Core record set exists and is indexed from README.
+- [x] Main-goal sequence and user approval boundary are recorded consistently.
+- [x] Preserved Library sources have been reconciled; stale technical claims are labelled.
+- [x] Recovery guide points to all current authority records.
+- [x] All ten current authoritative files were fetched back after the latest changes.
+- [x] Recovery test: using the records repository alone, the project identity, authority, current goal, next three goals, retained product milestones, source-work stop boundary, repository roles and exact next-stage condition were reconstructed.
+- [ ] Final consistency/link review and explicit completion report.
 
-## Current stop boundary
+No source repository writes, code edits, CI changes, new builds or APK publication were performed during this records-only continuation. No blocker currently prevents the final records review.
 
-No source repository writes, code edits, CI changes, new builds or APK publication during this phase. `/continue` continues records work only.
-
-## Main-goal sequence — current
+## Current main-goal sequence
 
 1. Current: Complete the MyAi 2.0 Records Foundation.
 2. Next: Develop the MyAi 2.0 Source Code Map.
