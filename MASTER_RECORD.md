@@ -116,3 +116,13 @@ The older Library Master Record V2, recovery checkpoints and backups remain pres
 Historical legacy checkpoint details (not current live-state claims): branch `myai-2.0-v0.2-foundation`; older commit `c43f894b79888ba3d00508025e0bd732195a51d1`; older Actions run #36. The later inspected legacy HEAD and run are recorded in [SOURCE_INVENTORY.md](SOURCE_INVENTORY.md).
 
 Every substantive record change must be followed by an independent fetch/read-back check. A commit SHA alone does not prove content correctness.
+
+
+## 11. Main-goal sequence
+
+The current and next main goals are ordered as follows:
+1. **Current:** Complete the MyAi 2.0 Records Foundation.
+2. **Next:** Develop the MyAi 2.0 Source Code Map.
+3. **After goal 2:** Get the MyAi 2.0 app testable.
+
+The app-testable goal follows completion of the Source Code Map. It is the next product-delivery goal in the sequence; it does not authorise source-code work before the Records Foundation is complete. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
