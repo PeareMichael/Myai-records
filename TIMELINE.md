@@ -103,3 +103,6 @@ Add these three mechanisms to the human-like evolving Personality architecture:
 - **Personality consistency:** preserve a recognisable character over time; personality changes should be gradual, explainable and experience-informed rather than erratic. Temporary moods may change more quickly without replacing baseline traits.
 
 These mechanisms are part of the approved design direction, not a claim of consciousness or literal human feelings. Exact drive definitions, emotional-memory representation/retention, update rules, controls and safeguards remain to be designed. Architecture/design approval only; no application source-code implementation is authorised by this decision.
+
+### Future main goal added — Human-like Personality Development
+The user directed that the additional human-like Personality mechanisms be pursued as a future main goal, not merely treated as immediate architecture tasks. A deferred goal has been recorded covering internal drives, emotional memory, personality consistency and evaluation/safeguards. Current main-goal sequencing and the active architecture-design scope remain unchanged; this future goal is not active and does not authorise implementation.
