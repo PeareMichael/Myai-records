@@ -91,3 +91,22 @@ See `DECISION_GOVERNANCE.md`. The detailed architecture content drafted in conve
 The user explicitly approved: one native Android application initially; one central Core; six independent functional module packages; shared contracts; gradual package-level separation first; separate Gradle modules considered later only where concretely beneficial. Preserve existing suitable code and behaviour, avoid premature build complexity and unnecessary data migrations. This approval is design-only and does not authorise source implementation before Goal 2 is complete and the user approves proceeding.
 
 The proposed package blueprint is recorded in `ARCHITECTURE_DESIGN.md`. Exact interfaces and package/class mapping remain open. SQLite/Room remains an unapproved proposal. Continue Goal 2 by resolving remaining interfaces, storage/security decisions and the full blueprint; do not begin the Source Code Map or source edits yet.
+
+
+## Architecture design expansion — 14 December 2026
+
+Completed a substantial proposed-design draft in `ARCHITECTURE_DESIGN.md`, based on the live source repository inspection:
+- Core manager authority boundaries and startup/shutdown sequence.
+- Module manifest, lifecycle, health, compatibility and error contracts.
+- Dependency and communication rules.
+- Specialist interface proposals for Brain, Memory, Identity, Personality, Learning and Mindmap.
+- Message/event/persistent-record envelopes and provenance.
+- Compatibility-first local storage/security design.
+- Privacy-safe Data Report workflow.
+- Declarative, signed, non-executable Update File workflow.
+- Future provider-independent transport boundary.
+- Architecture verification/acceptance requirements and open user decisions.
+
+These are proposals, not additional approved decisions. The user-approved one-app/one-Core/six-module package strategy remains in force. No source-code files were changed. The live source still uses SharedPreferences/JSON; no storage migration is authorised.
+
+**Next:** review the open security, Identity approval, Data Report and update-signing decisions; then complete the source-code blueprint and compare each proposed package/class against live files. Goal 3 (Source Code Map) remains blocked until Goal 2 is completed and approved.
