@@ -56,3 +56,12 @@
 - Updated sequence: (1) Records Foundation — complete; (2) Architecture and Source-Code Design — current; (3) Source Code Map; (4) Get the app testable; (5) Resume development.
 - Created a detailed completion checklist and checkpoint at `CHECKPOINTS/2026-12-14-architecture-design.md`.
 - Current continuation point: specify the seven proposed Core components and their interfaces. Design only; no application source edits yet.
+
+
+### Decision-record governance approved — 14 December 2026
+- User instructed that all MyAi 2.0 decisions, including earlier decisions and all future decisions, must be preserved and reflected in the plan so nothing is lost.
+- Approved a formal decision-status system: proposed, approved, rejected, superseded, deferred/parked and open.
+- Assistant recommendations must remain proposals until explicitly accepted by the user.
+- Approved decisions must be entered in the decision register and reflected in relevant plans, checklists and architecture documents; material decisions must appear in the timeline.
+- Superseded decisions remain in the historical record. Substantive GitHub writes must be fetched back and verified.
+- Added `DECISION_GOVERNANCE.md` as the operating procedure.
