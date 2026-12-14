@@ -158,10 +158,14 @@ This improves the MyAi-specific workflow. It does not retrain OpenAI's underlyin
 ## Approved: SFD L3 — GitHub-only development mode — 14 December 2026
 **Status: Approved by explicit user instruction ("Ok save").**
 
-- **Command:** `/sfd l3`.
+- **Command:** `/l3` as the standalone Xperia L3 GitHub-only mode; `/task/sfd/l3` as the composed task-execution command.
 - **Purpose:** Use the Xperia L3 as the command and supervision device for a dedicated Source-First Development workflow, without treating the phone as the development workstation.
 - **GitHub-only scope:** Work only with the authorised, connected GitHub repositories and resources. Do not rely on files stored locally on the L3 or other phone-local access.
 - **No routine file transfers:** The workflow must not require the user to download, upload, copy or move project files between the phone, ChatGPT and another computer. Read and write supported source and record files directly through GitHub tools.
 - **Durable work:** Commit approved source-code and record changes to the correct GitHub repository; read changes back and verify them. Retain important build outputs and release candidates in the appropriate GitHub repository or GitHub Release; do not rely solely on temporary/expiring CI artifacts.
 - **Transparency and limits:** Report repository permissions or tool limitations honestly. Distinguish CI/build evidence from physical-device verification. If a task requires installation, interaction or testing on a physical phone, provide the user with the required test steps and record that it awaits their device action; do not claim remote device testing.
 - **Boundaries:** Preserve existing repository roles, approval requirements, data and behaviour. This mode does not authorise destructive changes, unapproved releases, or changes to the legacy repository. It is a conversational workflow convention, not a native Android command handler or background process.
+
+
+### Command composition clarification — approved 14 December 2026
+The user clarified the intended command sequence: `/task/sfd/l3`. This means select the highest-priority ready, approved Task Line item that requires Android source-code work, execute it through SFD (Source-First Development), and apply the Xperia L3 GitHub-only restrictions defined by `/l3`. The standalone `/l3` command activates the same GitHub-only operating mode. This clarification supersedes the earlier spelling `/sfd l3`; it does not change the approved no-manual-file-transfer, GitHub durability, verification, physical-device-testing or approval-boundary rules. Continue routine work until a genuine blocker, required user decision/permission or physical-device action is reached; if no eligible source-code task is ready, report that rather than substituting unrelated work.
