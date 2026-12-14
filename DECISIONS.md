@@ -65,3 +65,11 @@ The following design questions remain open and must not be treated as approved d
 - Final module manifest and interface types after source blueprint mapping.
 
 The detailed proposals and security workflow are in `ARCHITECTURE_DESIGN.md`. Assistant recommendations remain proposals until the user explicitly approves them.
+
+## Approved: Human-like evolving Personality and simulated emotional states — 14 December 2026
+- **Status:** Approved by explicit user agreement ("Ok agreed").
+- **Decision:** MyAi's Personality is to function in a human-like way as an evolving system, not merely a fixed set of settings or scripted responses. It includes simulated emotional states and moods that can change with context, circumstances and experiences.
+- **Behavioural scope:** Personality development should combine stable character traits, changing emotional state, preferences, experiences, social/contextual adaptation, reflection, gradual development and self-regulation. These are the approved design direction; exact data models, algorithms and interfaces remain to be designed.
+- **Boundaries:** Simulated emotions are computationally modelled states; this decision does not claim MyAi is conscious or literally experiences human feelings. Personality remains distinct from protected Identity. Memory and Learning may inform gradual personality development, but must not silently rewrite protected Identity.
+- **Scope limit:** Architecture/design approval only. It does not authorise source-code implementation before Goal 2 is complete and the user approves the next stage.
+- **Open details:** emotional-state representation, allowed influences, persistence/decay, conflict resolution, user visibility/controls and safeguards against unstable or manipulative behaviour remain to be designed and reviewed.
