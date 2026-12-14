@@ -32,7 +32,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/task` — choose/review the ready task from the Task Line. It is a standalone command.
 - `/sfd` — activate Source-First Development rules. It is a standalone development-mode command.
 - `/l3` — activate Xperia L3 GitHub-only operating rules. It is a standalone device/workflow configuration.
-- These are separate menu commands/configurations, not one combined command. They can be applied together during a workflow: select the task with `/task`, apply source-first execution with `/sfd`, and apply the L3 GitHub-only restrictions with `/l3`. Keep each command independently visible and selectable in the /c Command Centre. Do not register or display a combined `/task/sfd/l3` command.
+- These are separate menu commands/configurations. They can be applied together during a workflow: select the task with `/task`, apply source-first execution with `/sfd`, and apply the L3 GitHub-only restrictions with `/l3`. Keep each command independently visible and selectable in the /c Command Centre. Do not create a concatenated slash-command entry.
 
 ## Workstream aliases
 - `/coord` — COORD, Coordination.
