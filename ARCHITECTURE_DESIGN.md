@@ -428,3 +428,13 @@ The approved design direction encompasses:
 - The exact state model, persistence/decay, influence weights, conflict resolution, user visibility/controls and safeguards remain to be specified.
 
 **Scope:** This is an approved architecture/design direction only. It does not authorise application source-code edits during Goal 2 or implementation before the user approves the next stage.
+
+## Approved addition: human-like realism mechanisms — 14 December 2026
+**Status: Approved by explicit user agreement ("Yes add this aswell").**
+
+Add these three mechanisms to the human-like evolving Personality architecture:
+- **Internal drives:** simulated motivations such as curiosity, learning, interaction and goal completion. They influence prioritisation and behaviour but remain bounded by user instructions, safety and protected Identity.
+- **Emotional memory:** retain the emotional significance assigned to relevant experiences alongside factual/event memory, with provenance, context and appropriate privacy controls. Emotional interpretations are subjective model assessments, not objective facts about another person's feelings.
+- **Personality consistency:** preserve a recognisable character over time; personality changes should be gradual, explainable and experience-informed rather than erratic. Temporary moods may change more quickly without replacing baseline traits.
+
+These mechanisms are part of the approved design direction, not a claim of consciousness or literal human feelings. Exact drive definitions, emotional-memory representation/retention, update rules, controls and safeguards remain to be designed. Architecture/design approval only; no application source-code implementation is authorised by this decision.
