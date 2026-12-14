@@ -5,6 +5,8 @@ This repository is the intended authoritative home for MyAi 2.0 project records.
 ## Start here
 
 - [Master Record](MASTER_RECORD.md) — project identity, current priorities and governing decisions.
+- [Recovery Guide](RECOVERY.md) — instructions for restoring project state in a fresh ChatGPT session.
+- [Decisions Register](DECISIONS.md) — approved decisions and sequencing.
 - [Workstreams](WORKSTREAMS.md) — responsibilities and boundaries for each workstream.
 - [Commands](COMMANDS.md) — approved workflow command register.
 - [Timeline](TIMELINE.md) — dated decisions and significant changes.
