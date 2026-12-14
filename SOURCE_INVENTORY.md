@@ -66,3 +66,12 @@ Do not modify the legacy repository as part of this inventory. Record correction
 This inventory is read-only. The legacy repository remains untouched. The designated new `MyAi-source-code` repository currently contains its purpose README only; no application source has been migrated. A migration method, source history strategy and any change to repository authority require explicit user approval before execution.
 
 Suggested next review: inspect the speech controller lifecycle and diagnostics/privacy behaviour, then propose the smallest next source task. Dedicated speech tests and splitting the remaining Home/Orientation/Diagnostics UI from `MainActivity` are candidate follow-up work, not yet approved changes.
+
+## Focused speech and diagnostics review
+
+- `MainActivity` creates `SpeechController` once in `onCreate`, passes its state/callbacks into Compose, and calls `shutdown()` from `onDestroy`.
+- `SpeechController` posts utterance start/done/error state changes to the main thread and logs event identifiers only. It uses `Locale.getDefault()`; no locale change was made because the prior handover explicitly required preserving the existing locale choice until the requirement is confirmed.
+- The controller does not expose a separate user-triggered stop action, and no dedicated controller tests exist. The current app UI exposes speak but not stop. This is a review observation, not a confirmed defect or permission to change behaviour.
+- The controller does not inspect the return value from `TextToSpeech.setLanguage` or the result of `speak`; unsupported-language and engine-request failure handling are potential test/review gaps.
+- Diagnostics report generation is explicitly user-triggered. The builder includes device/app resource metadata, memory record count, recent event names and a bounded crash summary; it excludes memory text and orientation answers. Crash exception messages are omitted and stack frames are limited to 24 at capture.
+- No dedicated diagnostics report tests were found in the inspected test tree. Existing passing CI proves current tests/build only, not the untested speech/diagnostics runtime paths.
