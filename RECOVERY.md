@@ -1,7 +1,7 @@
 # MYAI 2.0 — RECOVERY GUIDE
 
 ## Start-up instructions
-Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RECORD.md`, `TASKS.md`, `DECISIONS.md`, `LIBRARY_RECONCILIATION.md`, `WORKSTREAMS.md`, `COMMANDS.md`, `TIMELINE.md`, `SOURCE_INVENTORY.md` and the latest checkpoint in `CHECKPOINTS/`.
+Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RECORD.md`, `GOALS.md`, `TASKS.md`, `DECISIONS.md`, `LIBRARY_RECONCILIATION.md`, `WORKSTREAMS.md`, `COMMANDS.md`, `TIMELINE.md`, `SOURCE_INVENTORY.md` and the latest checkpoint in `CHECKPOINTS/`.
 
 ## Authority
 `PeareMichael/Myai-records` is the authoritative project-records repository. ChatGPT is the primary workspace. GitHub is the approved external exception for durable records, source hosting and approved release hosting.
