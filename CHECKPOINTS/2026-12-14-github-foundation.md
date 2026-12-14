@@ -62,6 +62,6 @@ This confirms the connector can write and read back content in the records repos
 - Added [SOURCE_INVENTORY.md](../SOURCE_INVENTORY.md) with the inspected paths, test inventory, documentation drift and review observations. The master record and README now link it.
 - The legacy repository was read only and remains untouched. The approved snapshot migration is complete in `MyAi-source-code`; see `docs/SOURCE_IMPORT.md` there for provenance.
 
-## Current next action
+## Current status and next actions
 
-Prepare the migration approach for review and ask the user to approve or decline copying the verified legacy source into `MyAi-source-code`. Preserve the legacy repository and branch either way. Do not perform migration until approval is explicit.
+The user approved and the assistant completed the source snapshot copy into `MyAi-source-code`. Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. The legacy repository remains untouched. Destination CI runs #1 and #2 are in progress; check their final outcomes, investigate any failure, and update this checkpoint with evidence. Then reconcile remaining Library records and test recovery from the GitHub records repository.
