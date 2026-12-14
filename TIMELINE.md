@@ -32,3 +32,5 @@
 
 - Destination Android CI run #1 completed unit tests, debug APK build and artifact upload successfully. Artifact `myai-2.0-debug` (ID `16804179918`, 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`) is available and not expired. Overall run was in post-job cleanup at inspection.
 - Destination Android CI run #2 unit tests passed; debug APK build remained in progress. No beta publication or physical-device test.
+
+- Destination CI run #2 also completed unit tests, debug APK build and artifact upload; artifact `myai-2.0-debug` (ID `16807305721`, 9,107,944 bytes, SHA-256 `1228ff5dc3d8dbecaedc8d8701c512e66c0463e6f6545097daf3b90485e281e0`) is available. Run #2 remained in post-job cleanup at inspection; run #1 has confirmed overall success.
