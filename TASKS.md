@@ -2,11 +2,11 @@
 
 Last reviewed: 14 December 2026
 
-This is the single authoritative task line for MyAi 2.0. Tasks are linked to programme goals and must remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here. Statuses describe task progress, not approval of any proposed design.
+This is the assistant-maintained execution roadmap for the user-owned Goal Line in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes the Goal Line, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
 
-## Active programme goal
+## Current goal being advanced
 
-**Goal 2 — Build a working, installable and testable MyAi 2.0 beta app.**
+**G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line.
 
 The current scope is to be reviewed before further source implementation. The distinction between a Foundation test beta and the fully functioning MyAi Beta 1 is an open decision until the user explicitly approves it.
 
@@ -14,45 +14,48 @@ The current scope is to be reviewed before further source implementation. The di
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-001 | Reconcile current programme records so Master Record, Recovery, Source Inventory, Library Reconciliation, Timeline and latest checkpoint agree with the active working-beta priority. Preserve historical decisions and label superseded instructions; do not erase history. | Goal 2 | Pending | Update conflicting current-state wording, retain dated history, fetch every changed record back and verify consistency. |
-| T-002 | Decide and record the acceptance-level distinction between a **Foundation test beta** (installable foundation with verified Orientation, Memory, Diagnostics and Speech) and **MyAi Beta 1** (a functioning assistant with genuine offline AI conversation and the agreed broader capabilities). | Goal 2 | Awaiting user decision | Obtain explicit user agreement or revised direction; then update Decision Register, Master Record and acceptance checklist. |
-| T-003 | Define the minimum acceptance scope and release criteria for the next testable beta, based on existing implementation and the user's decision in T-002. | Goal 2 | Blocked by T-002 | Produce a concise, testable feature checklist; distinguish implemented, incomplete and future capabilities. |
+| T-001 | Reconcile current programme records so Master Record, Recovery, Source Inventory, Library Reconciliation, Timeline and latest checkpoint agree with the active working-beta priority. Preserve historical decisions and label superseded instructions; do not erase history. | G-03 | Pending | Update conflicting current-state wording, retain dated history, fetch every changed record back and verify consistency. |
+| T-002 | Decide and record the acceptance-level distinction between a **Foundation test beta** (installable foundation with verified Orientation, Memory, Diagnostics and Speech) and **MyAi Beta 1** (a functioning assistant with genuine offline AI conversation and the agreed broader capabilities). | G-03 | Awaiting user decision | Obtain explicit user agreement or revised direction; then update Decision Register, Master Record and acceptance checklist. |
+| T-003 | Define the minimum acceptance scope and release criteria for the next testable beta, based on existing implementation and the user's decision in T-002. | G-03 | Blocked by T-002 | Produce a concise, testable feature checklist; distinguish implemented, incomplete and future capabilities. |
 
 ## Priority 2 — Verify the existing Android foundation
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-004 | Prepare and carry out a manual physical-device smoke test on the Samsung Galaxy A14 5G (4 GB RAM). | Goal 2 | Pending | Install the identified APK; test install/launch, navigation, Orientation, Memory persistence and corruption handling, Speech, Diagnostics export and offline behaviour. Record device, APK/commit and results. |
-| T-005 | Review and fill the important automated-test gaps in Speech lifecycle/error handling, Diagnostics privacy and report accuracy, Orientation persistence, app lifecycle/recovery and end-to-end behaviour. | Goal 2 | Pending | Inspect existing tests first; add focused tests only for genuine gaps and record actual test results. |
-| T-006 | Review diagnostics edge cases, including malformed-memory reporting and crash-handler lifecycle/re-registration behaviour. | Goal 2 | Pending | Verify that diagnostics do not misrepresent corrupted data and that Activity recreation cannot create unsafe handler chains; add regression tests/fixes if needed. |
+| T-004 | Prepare and carry out a manual physical-device smoke test on the Samsung Galaxy A14 5G (4 GB RAM). | G-03 | Pending | Install the identified APK; test install/launch, navigation, Orientation, Memory persistence and corruption handling, Speech, Diagnostics export and offline behaviour. Record device, APK/commit and results. |
+| T-005 | Review and fill the important automated-test gaps in Speech lifecycle/error handling, Diagnostics privacy and report accuracy, Orientation persistence, app lifecycle/recovery and end-to-end behaviour. | G-03 | Pending | Inspect existing tests first; add focused tests only for genuine gaps and record actual test results. |
+| T-006 | Review diagnostics edge cases, including malformed-memory reporting and crash-handler lifecycle/re-registration behaviour. | G-03 | Pending | Verify that diagnostics do not misrepresent corrupted data and that Activity recreation cannot create unsafe handler chains; add regression tests/fixes if needed. |
 
 ## Priority 3 — Define the minimum working Brain
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-007 | Evaluate a practical offline Brain approach for the Galaxy A14 5G 4 GB RAM baseline. | Goal 2 | Pending | Compare feasible local runtime/model sizes, RAM/storage use, response speed, licensing/packaging constraints and integration effort; recommend a realistic option with evidence. |
-| T-008 | Specify the minimum end-to-end assistant conversation flow. | Goal 2 | Pending | Define text input, Brain response, controlled Memory retrieval/persistence and speech output; distinguish implemented wiring from design-only items. |
+| T-007 | Evaluate a practical offline Brain approach for the Galaxy A14 5G 4 GB RAM baseline. | G-03 | Pending | Compare feasible local runtime/model sizes, RAM/storage use, response speed, licensing/packaging constraints and integration effort; recommend a realistic option with evidence. |
+| T-008 | Specify the minimum end-to-end assistant conversation flow. | G-03 | Pending | Define text input, Brain response, controlled Memory retrieval/persistence and speech output; distinguish implemented wiring from design-only items. |
 
 ## Priority 4 — Essential architecture and beta release controls
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-009 | Resolve only architecture boundaries that materially affect safe beta implementation: protected Identity, Brain permissions, Memory ownership and module communication. | Goal 2 | Pending | Reuse approved architecture decisions; identify genuine open blockers and obtain user approval for new decisions. Do not make full architecture paperwork a prerequisite. |
-| T-010 | Establish the beta release and evidence process across the source and beta repositories. | Goal 2 | Pending | Publish only a verified candidate; include APK, source commit, build/test evidence, installation steps and known limitations. Keep CI and physical-device evidence separate. |
+| T-009 | Resolve only architecture boundaries that materially affect safe beta implementation: protected Identity, Brain permissions, Memory ownership and module communication. | G-03 | Pending | Reuse approved architecture decisions; identify genuine open blockers and obtain user approval for new decisions. Do not make full architecture paperwork a prerequisite. |
+| T-010 | Establish the beta release and evidence process across the source and beta repositories. | G-03 | Pending | Publish only a verified candidate; include APK, source commit, build/test evidence, installation steps and known limitations. Keep CI and physical-device evidence separate. |
 
 ## Deferred tasks — retain, do not treat as current blockers
 
 | ID | Task | Related goal | Status |
 |---|---|---|---|
-| T-011 | Complete a fresh live Source Code Map and broader architecture refinement when a working beta exists or a concrete blocker requires it. | Post-beta architecture / source mapping | Deferred |
-| T-012 | Gradually modularise the app where justified by concrete integration or maintenance needs. | Broader MyAi 2.0 development | Deferred |
-| T-013 | Implement the approved human-like evolving Personality direction, including bounded internal drives, emotional memory and personality consistency, with safeguards and evaluation. | Future Personality goal | Deferred; design direction approved, implementation not yet authorised |
-| T-014 | Design and implement data protection, encryption, backup and recovery under a separately reviewed and approved plan. | Future Data Protection goal | Deferred; no current data encryption or migration authorised |
-| T-015 | Design a secure controlled patch/update manager. | Future secure-update goal | Deferred; plan only |
-| T-016 | Enable secure direct report/update communication through a cloud or internet service, replacing manual transfer only after review and approval. | Future connectivity goal | Deferred |
-| T-017 | Explore a purpose-built MyAi Development Environment. | Future development-environment idea | Parked |
+| T-011 | Complete a fresh live Source Code Map and broader architecture refinement when a working beta exists or a concrete blocker requires it. | G-02 | Deferred |
+| T-012 | Gradually modularise the app where justified by concrete integration or maintenance needs. | G-04 | Deferred |
+| T-013 | Implement the approved human-like evolving Personality direction, including bounded internal drives, emotional memory and personality consistency, with safeguards and evaluation. | G-05 | Deferred; design direction approved, implementation not yet authorised |
+| T-014 | Design and implement data protection, encryption, backup and recovery under a separately reviewed and approved plan. | G-06 | Deferred; no current data encryption or migration authorised |
+| T-015 | Design a secure controlled patch/update manager. | G-07 | Deferred; plan only |
+| T-016 | Enable secure direct report/update communication through a cloud or internet service, replacing manual transfer only after review and approval. | G-08 | Deferred |
+| T-017 | Explore a purpose-built MyAi Development Environment. | G-09 | Parked |
 
 ## Task-line rules
+
+- This register is subordinate to the user-owned [GOALS.md](GOALS.md) Goal Line. Every task must support a current goal or be explicitly marked deferred/parked against a future goal.
+- When the Goal Line changes, re-map affected tasks and revise priorities, dependencies and acceptance criteria before continuing. Mark tasks that no longer serve a goal as superseded; do not silently delete history.
 
 - `/task` reads this register and reports every incomplete, blocked, deferred, awaiting-decision and unverified task relevant to the requested scope.
 - `/goal` reads the authoritative goal records and reports progress with evidence; it does not infer completion from task descriptions.
