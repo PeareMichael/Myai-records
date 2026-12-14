@@ -154,3 +154,14 @@ The user approved adding a programme goal to review ChatGPT and improve the Chat
 Scope: maintain an accurate capability/limitations guide; explain what ChatGPT actually does when carrying out meaningful requests; distinguish intended, attempted, completed and verified work; transparently identify actual tools/functions and affected files/systems; explain approval boundaries; review performance and improve project-specific instructions, command workflows and test procedures using explicit feedback and approved decisions.
 
 This improves the MyAi-specific workflow. It does not retrain OpenAI's underlying GPT model, change model weights, expose hidden chain-of-thought or private system internals, or guarantee future behaviour. G-13 is approved but not automatically active; G-03 remains active until the user selects another goal. Supporting tasks T-020 to T-024 are recorded in TASKS.md.
+
+## Approved: SFD L3 — GitHub-only development mode — 14 December 2026
+**Status: Approved by explicit user instruction ("Ok save").**
+
+- **Command:** `/sfd l3`.
+- **Purpose:** Use the Xperia L3 as the command and supervision device for a dedicated Source-First Development workflow, without treating the phone as the development workstation.
+- **GitHub-only scope:** Work only with the authorised, connected GitHub repositories and resources. Do not rely on files stored locally on the L3 or other phone-local access.
+- **No routine file transfers:** The workflow must not require the user to download, upload, copy or move project files between the phone, ChatGPT and another computer. Read and write supported source and record files directly through GitHub tools.
+- **Durable work:** Commit approved source-code and record changes to the correct GitHub repository; read changes back and verify them. Retain important build outputs and release candidates in the appropriate GitHub repository or GitHub Release; do not rely solely on temporary/expiring CI artifacts.
+- **Transparency and limits:** Report repository permissions or tool limitations honestly. Distinguish CI/build evidence from physical-device verification. If a task requires installation, interaction or testing on a physical phone, provide the user with the required test steps and record that it awaits their device action; do not claim remote device testing.
+- **Boundaries:** Preserve existing repository roles, approval requirements, data and behaviour. This mode does not authorise destructive changes, unapproved releases, or changes to the legacy repository. It is a conversational workflow convention, not a native Android command handler or background process.
