@@ -53,3 +53,15 @@ All other existing goals remain retained unless the user explicitly changes them
 - **Proposed package blueprint:** application entry point; presentation; seven Core manager packages; six functional module packages (Brain, Memory, Identity, Personality, Learning, Mindmap); data/repository/migration layer; model and transport integrations; common contracts/errors/utilities. Exact package/class mapping remains subject to the complete blueprint review.
 - **Open design items:** final component interfaces, detailed package/class responsibilities, storage/security design, and complete architecture approval remain open. The earlier SQLite/Room recommendation is still a proposal, not an approved technology choice.
 - **Authority:** This decision is part of the Goal 2 architecture baseline and must be reflected in the Master Record, decision register, timeline, architecture plan and checkpoint.
+
+
+## Open architecture design questions — proposed, not approved
+The following design questions remain open and must not be treated as approved decisions:
+- Exact protected Identity fields and approval requirements for Identity changes.
+- Encryption-at-rest scope and protected key recovery model.
+- Trusted signing-key ownership, provisioning, rotation and recovery for Update Files.
+- Additional Data Report categories, if any, beyond privacy-safe technical diagnostics.
+- Data migration policy and whether/when Room/SQLite is justified.
+- Final module manifest and interface types after source blueprint mapping.
+
+The detailed proposals and security workflow are in `ARCHITECTURE_DESIGN.md`. Assistant recommendations remain proposals until the user explicitly approves them.
