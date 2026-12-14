@@ -22,7 +22,7 @@
 - Latest branch workflow run #42 (`49375641344`) completed successfully for that exact HEAD; Android unit tests, debug APK build and artifact upload all passed. Artifact `myai-2.0-debug` was present and not expired at inspection. No physical-device testing is established.
 - Verified that SpeechController and MemoryPage extraction already exist in the legacy branch; stale README/architecture next-step statements were identified. No dedicated SpeechController or DiagnosticsReportBuilder test files were found.
 - Created `SOURCE_INVENTORY.md` with the read-only inventory, CI evidence, test inventory and review observations. Updated README link and master record; all three updated files were fetched back with exact content matches.
-- Legacy repository remains untouched. Source migration is not authorised yet; new source-code repository still contains only its purpose README.
+- At the time of the initial inventory, source migration was not yet authorised and the new source repository contained only its purpose README. This state was superseded later on 14 December when the user approved the snapshot migration documented below.
 
 - User explicitly approved a one-way copy of the verified Android source snapshot from legacy commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` into `PeareMichael/MyAi-source-code`. The legacy repository, branch and history were not changed.
 - Copied all 22 legacy text/source files into the new source repository, preserving its existing README and retaining the legacy README as `docs/LEGACY_README.md`; added `docs/SOURCE_IMPORT.md` with provenance. The destination tree contains 24 files including its original README.
