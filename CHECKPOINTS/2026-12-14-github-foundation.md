@@ -73,3 +73,10 @@ The user approved and the assistant completed the source snapshot copy into `MyA
 - Run #1 artifact `myai-2.0-debug`, artifact ID `16804179918`, size 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`, not expired at inspection.
 - Source repository CI run #2, ID `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`: unit tests completed successfully; debug APK build was still in progress at the latest check. [Run #2](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386007505).
 - The destination repository has therefore produced a verified build artifact in run #1. Do not treat run #2 as complete until its build, upload and final status are checked. CI does not prove physical-device behaviour. No artifact has been published to the beta repository.
+
+
+## Second destination CI run — 14 December 2026
+
+- Run #2, ID `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`: unit tests, debug APK build and artifact upload steps all completed successfully. At the latest check, the overall job remained in post-job cleanup, so its final conclusion was still pending. [Run #2](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386007505).
+- Artifact `myai-2.0-debug`, ID `16807305721`, size 9,107,944 bytes, SHA-256 `1228ff5dc3d8dbecaedc8d8701c512e66c0463e6f6545097daf3b90485e281e0`, not expired at inspection.
+- Both destination CI runs have now completed the test, build and upload steps successfully; run #1 has a confirmed overall `success` conclusion. Run #2 awaits final cleanup conclusion. Neither run constitutes physical-device verification. No APK was published to the beta repository.
