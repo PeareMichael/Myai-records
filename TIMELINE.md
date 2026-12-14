@@ -29,3 +29,6 @@
 - Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. Key source/test files were fetched back and their blob SHAs matched the legacy source tree. Full destination tree was inspected and is not truncated.
 - Adapted the copied Android CI workflow to target `main` for push and pull-request events. Two initial push-triggered Android build runs were observed in progress: #1 for `ab780f06cfa321d40178aabe03edd47090d99709`, and #2 for `448915b97b1d68179071df280d0bd1915eb008b0`. Await final results before declaring destination CI passed.
 - No APK was copied or published to the beta repository. No physical-device testing is established.
+
+- Destination Android CI run #1 completed unit tests, debug APK build and artifact upload successfully. Artifact `myai-2.0-debug` (ID `16804179918`, 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`) is available and not expired. Overall run was in post-job cleanup at inspection.
+- Destination Android CI run #2 unit tests passed; debug APK build remained in progress. No beta publication or physical-device test.
