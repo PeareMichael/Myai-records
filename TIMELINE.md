@@ -49,3 +49,10 @@
 - User wants the eventual final plan to consider a purpose-built **MyAi Development Environment** as the future development workspace, allowing the development workflow to migrate away from ChatGPT-centred development without rebuilding MyAi from scratch.
 - This is a parked future idea only. It is not an active stage, does not change the four-goal sequence, does not authorise starting Goal 2, and does not mean building the development software now.
 - At the appropriate planning stage, consider portable module boundaries/interfaces, documented APIs, versioned interchange formats, Data Reports, controlled Update Files, and keeping the Android app independent of ChatGPT.
+
+### Main-goal update — Architecture and Source-Code Design — 14 December 2026
+- User set a new active main goal: **Complete MyAi 2.0 Architecture and Source-Code Design**, covering the work currently underway.
+- This goal comes after the completed Records Foundation and before the Source Code Map.
+- Updated sequence: (1) Records Foundation — complete; (2) Architecture and Source-Code Design — current; (3) Source Code Map; (4) Get the app testable; (5) Resume development.
+- Created a detailed completion checklist and checkpoint at `CHECKPOINTS/2026-12-14-architecture-design.md`.
+- Current continuation point: specify the seven proposed Core components and their interfaces. Design only; no application source edits yet.
