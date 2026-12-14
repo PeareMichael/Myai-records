@@ -127,3 +127,19 @@ Every substantive record change must be followed by an independent fetch/read-ba
 4. **After goal 3:** Resume MyAi 2.0 development.
 
 The app-testable goal follows completion of the Source Code Map. Goal 4 follows Goal 3. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
+
+## 12. Future direction — independent MyAi Development Environment (parked idea)
+
+The user wants to explore creating dedicated software as the eventual final workspace for developing and managing MyAi 2.0. This is a future-plan idea only, not an active project stage or an instruction to begin building that software.
+
+The intended long-term outcome is to make MyAi's application architecture and development workflow portable, so development can eventually migrate from ChatGPT/GitHub-centred workflows into a purpose-built MyAi Development Environment without requiring a complete rebuild.
+
+When this idea is brought into the final plan at the appropriate stage, consider:
+- Keeping the MyAi Android application separate from the software used to develop it.
+- Defining clear module boundaries and documented interfaces.
+- Using portable, versioned data/configuration formats and documented APIs.
+- Designing Data Reports and controlled Update Files as documented interchange formats.
+- Keeping ChatGPT optional rather than a runtime dependency of the Android app.
+- Making source, build, test, diagnostics and update-management workflows transferable.
+
+This is deliberately deferred. It does not change the current main-goal sequence, authorise Goal 2 work, or make the future development software part of the current Source Code Map task. The user will decide when it belongs in the final plan and when work should begin.
