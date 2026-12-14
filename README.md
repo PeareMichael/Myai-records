@@ -1,6 +1,6 @@
 # MyAi 2.0 — Project Records
 
-This repository is the intended authoritative home for MyAi 2.0 project records.
+This repository is the authoritative home for current MyAi 2.0 project records.
 
 ## Start here
 
