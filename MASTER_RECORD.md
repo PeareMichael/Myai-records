@@ -124,5 +124,6 @@ The current and next main goals are ordered as follows:
 1. **Current:** Complete the MyAi 2.0 Records Foundation.
 2. **Next:** Develop the MyAi 2.0 Source Code Map.
 3. **After goal 2:** Get the MyAi 2.0 app testable.
+4. **After goal 3:** Resume MyAi 2.0 development.
 
 The app-testable goal follows completion of the Source Code Map. It is the next product-delivery goal in the sequence; it does not authorise source-code work before the Records Foundation is complete. All other previously retained goals and the seven product milestones remain retained unless the user changes them.
