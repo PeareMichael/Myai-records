@@ -31,6 +31,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 ## Workstream aliases
 - `/coord` — COORD, Coordination.
 - `/sfd` — SFD, Source-First Development.
+- `/sfd l3` — SFD dedicated Xperia L3 mode: perform development using only authorised GitHub-accessible MyAi repositories and resources; do not rely on local phone files or require routine manual file transfers. Save durable work to GitHub, read back and verify changes, retain required build outputs in GitHub Releases/repository rather than relying on expiring artifacts, and clearly identify any task requiring physical-device action or testing by the user. This is a conversational workflow mode, not a native phone command or background process.
 - `/arc` — ARC, Architecture and Integration.
 - `/tst` — TST, Testing and Verification.
 - `/adm` — ADM, Development Administration.
