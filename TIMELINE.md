@@ -35,3 +35,9 @@
 - After the user observed source work had started before the records were complete, they explicitly instructed: “STOP WHEN RECORDS ARE DONE THEN WE CAN DOE SOURCE CODE”.
 - The assistant confirmed source-code work was stopped. The active task is now records consolidation, correction, completeness and recovery verification only.
 - Do not resume source-code work merely because `/continue` is invoked. Finish the records foundation, report completion, and wait for the user's direction before source work.
+
+
+### Main-goal sequence update — 14 December 2026
+- User specified the main-goal sequence: (1) Complete the MyAi 2.0 Records Foundation; (2) Develop the MyAi 2.0 Source Code Map; (3) **Get the MyAi 2.0 app testable**.
+- Goal 3 follows completion of goal 2. All other retained goals remain in place.
+- This update does not change the current records-only scope or lift the source-work stop boundary.
