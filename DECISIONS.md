@@ -126,6 +126,6 @@ The user approved reorganising the Goal Line into the most effective programme o
 - The Goal Line now has three levels: overall vision, major milestones and individual goals.
 - The major milestone sequence is: M1 Records and development foundation; M2 Working, testable Android app; M3 Core intelligence and conversation; M4 Memory and learning; M5 Human-like evolving Personality; M6 Integrated MyAi system; M7 Security, privacy and resilience; M8 Secure connected operation; M9 MyAi development ecosystem.
 - The existing Goal IDs are retained. G-02 Source Code Map is repositioned as deferred supporting work, not a prerequisite gate. G-04 remains the broad continuation goal after the testable foundation.
-- Two additional outcomes are added: G-10 Core Intelligence / genuine Brain and conversation; G-11 controlled Learning System; and G-12 Integrated MyAi Operating System.
+- Three additional outcomes are added: G-10 Core Intelligence / genuine Brain and conversation; G-11 controlled Learning System; and G-12 Integrated MyAi Operating System.
 - This is approval of the programme goals and sequencing, not approval to prematurely implement future capabilities. The active goal remains G-03 / M2, and the existing T-002 beta-scope decision remains open.
 - Major milestone completion must be evidence-based. The Task Line must be aligned to these milestones and maintained as development proceeds.
