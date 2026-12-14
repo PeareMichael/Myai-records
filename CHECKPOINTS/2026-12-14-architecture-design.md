@@ -71,3 +71,17 @@ The user approved a single central Core and accepted the recommendation for a se
 - The older Goal Model remains archived and must not be used.
 - Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 - Prefer fastest practical progress; avoid unnecessary administration.
+
+
+## Decision-record governance — approved 14 December 2026
+The user has directed that all MyAi 2.0 decisions already made and all future decisions must be saved and reflected in the project plan so nothing is lost.
+
+Mandatory handling:
+- Label every decision proposed, approved, rejected, superseded, deferred/parked or open.
+- Do not treat assistant recommendations as approved until the user explicitly agrees.
+- Save approved decisions in `DECISIONS.md`, update affected plans/checklists/architecture documents, and add material changes to `TIMELINE.md`.
+- Preserve superseded decisions as history.
+- Fetch and verify every substantive GitHub write.
+- Reconcile existing approved decisions without changing their status by assumption.
+
+See `DECISION_GOVERNANCE.md`. The detailed architecture content drafted in conversation remains proposed unless the user explicitly approves it.
