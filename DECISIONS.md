@@ -32,3 +32,11 @@ All other existing goals remain retained unless the user explicitly changes them
 - Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 - Preserve Fact, Experience and Imagination as distinct memory classes; never silently convert Imagination into Fact.
 - Never store credentials or secrets in project records.
+
+
+## Decision capture and record governance — approved 14 December 2026
+- User instructed that **all MyAi 2.0 decisions, including decisions already made and all future decisions, must be saved and reflected in the plan so nothing is lost**.
+- Approved governance: distinguish proposed, approved, rejected, superseded, deferred/parked and open decisions. Assistant recommendations remain proposals until the user explicitly agrees.
+- When a decision is approved, update this register and every relevant plan/checklist/architecture record, add a dated timeline entry for material changes, preserve superseded history, and fetch the writes back to verify them.
+- Reconcile existing approved decisions into the authoritative records; do not silently change their status.
+- Detailed procedure: `DECISION_GOVERNANCE.md`.
