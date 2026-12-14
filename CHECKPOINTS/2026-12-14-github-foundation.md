@@ -65,3 +65,11 @@ This confirms the connector can write and read back content in the records repos
 ## Current status and next actions
 
 The user approved and the assistant completed the source snapshot copy into `MyAi-source-code`. Destination import commit: `49a4a8626b540d825036612be5730eb150c2f06a`. The legacy repository remains untouched. Destination CI runs #1 and #2 are in progress; check their final outcomes, investigate any failure, and update this checkpoint with evidence. Then reconcile remaining Library records and test recovery from the GitHub records repository.
+
+
+## Destination CI evidence — 14 December 2026
+
+- Source repository CI run #1, ID `49385985995`, commit `ab780f06cfa321d40178aabe03edd47090d99709`: Android unit tests, debug APK build and artifact upload steps all completed successfully. At the latest check, the job was still in its post-job cleanup stage, so the overall run had not yet reported a terminal conclusion. [Run #1](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49385985995).
+- Run #1 artifact `myai-2.0-debug`, artifact ID `16804179918`, size 9,107,941 bytes, SHA-256 `c87aa54714dcfbd4fc97293fa18608fa9f4a762d277245bc4095588d66c00b4e`, not expired at inspection.
+- Source repository CI run #2, ID `49386007505`, commit `448915b97b1d68179071df280d0bd1915eb008b0`: unit tests completed successfully; debug APK build was still in progress at the latest check. [Run #2](https://github.com/PeareMichael/MyAi-source-code/actions/runs/49386007505).
+- The destination repository has therefore produced a verified build artifact in run #1. Do not treat run #2 as complete until its build, upload and final status are checked. CI does not prove physical-device behaviour. No artifact has been published to the beta repository.
