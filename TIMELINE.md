@@ -106,3 +106,7 @@ These mechanisms are part of the approved design direction, not a claim of consc
 
 ### Future main goal added — Human-like Personality Development
 The user directed that the additional human-like Personality mechanisms be pursued as a future main goal, not merely treated as immediate architecture tasks. A deferred goal has been recorded covering internal drives, emotional memory, personality consistency and evaluation/safeguards. Current main-goal sequencing and the active architecture-design scope remain unchanged; this future goal is not active and does not authorise implementation.
+
+
+### Future main goal added — Data Protection, Encryption and Recovery
+The user requested that encryption and recovery be added to the future main goals, and clarified that only what is necessary should be done during the current stage. A deferred future goal now covers private-data encryption, protected key lifecycle and recovery, optional user-controlled encrypted backups, safe migration/rollback and target-device verification. Current architecture work is limited to necessary groundwork: establish data-protection boundaries and preserve interfaces for later secure storage/key management. No specific encryption/key-recovery design is approved, and no current data migration or encryption implementation is authorised. Active goal sequencing remains unchanged.
