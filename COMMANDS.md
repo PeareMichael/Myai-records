@@ -138,3 +138,19 @@ This section groups the L3 operating mode, recovery command, progress report and
 - Never present a command recommendation as text alone when a functioning button can be rendered. If the interface cannot render a button, state the exact command plainly and briefly explain that a one-tap button is unavailable in that response.
 - The button must match the displayed command exactly and must not execute it directly, bypass approval, or imply background execution. Multiple alternatives require separate matching buttons; prefer one best recommendation.
 - This rule supplements and takes precedence over narrower command-suggestion guidance wherever they differ. It does not require a button when no command is being suggested.
+
+## Roadmap command — `/r`
+
+- `/r` — open the interactive **MYAI Development Roadmap Centre**, styled consistently with the `/c` Command Centre. Present selectable section buttons for:
+  1. **Overall Vision** — show the authoritative long-term vision.
+  2. **Major Milestones** — show the milestone sequence and status.
+  3. **Goals** — show all programme goals with IDs, evidence-based status, priority/sequence and milestone links. Do not infer completion or change the active goal.
+  4. **Tasks** — show the practical Task Line, including status, dependencies, blockers and unverified/awaiting-user work.
+  5. **Roadmap Suggestions** — show outstanding suggestions grouped into Needs your decision, Future attention, Ready to add to the active Roadmap, and Completed or closed. Fetch `ROADMAP_SUGGESTIONS.md` and cross-check linked goals/tasks.
+  6. **Notifications** — open the persistent Roadmap message board described below.
+- The Roadmap Centre is a navigation and review interface. Selecting a section displays it; it does not select a new active goal, reorder tasks, approve suggestions or start implementation. Those actions require the appropriate separate command or explicit user instruction.
+- Each section should have a clear Back to Roadmap button. Use current authoritative records rather than stale conversation summaries.
+- **Notifications message board:** maintain `NOTIFICATIONS.md` as the durable message register. Provide actions to View messages, Leave a message, Mark as read and Archive. When the user chooses Leave a message, ask for the message and optional section/reference; then save it with the next unique N-ID, date, author, exact message text, related section/reference (if supplied) and status.
+- New messages are saved only after the user has supplied or approved the exact message content. The assistant may also leave a clearly attributed message when the user explicitly asks. Read/archive changes must also be saved and read-back verified. Preserve message history; archive rather than delete. Show unread count and distinguish unread, read and archived.
+- Notifications are an in-project message board, not push notifications, email, live alerts, background monitoring or delivery to another person. Do not claim a message has been seen by anyone else.
+- `/r` must be included automatically in the complete `/c` Command Directory. The command is a conversational workflow convention, not a native Android command handler.
