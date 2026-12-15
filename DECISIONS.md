@@ -374,3 +374,13 @@ These are future design directions to be refined when the relevant goals are sch
 - Recommendations are advisory, not automatic approval or execution. Preserve all existing user approval, permission, safety, talk-first and physical-device boundaries.
 - Add /recommend as an advisory command to compare practical options and identify the best choice. It must not itself authorise or execute the recommendation.
 - Whenever a command is recommended, provide a matching one-tap button where supported, consistent with the existing universal button rule.
+
+## Decision — full-speed source-first MYAI 2.0 application build (15 December 2026)
+
+**Approved direction:** The primary deliverable is the complete MYAI 2.0 application source code, developed directly in the active GitHub source repository so the user can work on it. The integrated minimal-feature G-16 app is a verified stepping stone, not the final product. Continue from it into the full application without creating a disposable prototype or restarting the work.
+
+**Execution:** Build incrementally in integrated, maintainable modules; reuse existing source; run automated checks and CI after meaningful changes; do not use emulator testing. Keep physical-device verification separate and user-performed. Source code is the normal deliverable. After each major change, ask “Would you like a debug APK to test this change?” and build/provide one only after an explicit yes.
+
+**Scope reference:** Follow the finished-app end reference in GOALS.md: Brain, Memory, evolving Personality, Orientation/Identity, Body/UI, Speech, Diagnostics/recovery, and controlled update capability. Keep security-sensitive design approvals and existing dependencies intact. Do not claim completion without feature-level and integrated evidence.
+
+**Roadmap placement:** Recorded as T-038, sequenced after G-16, without replacing the active G-03 goal or the approved G-16 next-goal position.
