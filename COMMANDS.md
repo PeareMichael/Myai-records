@@ -34,6 +34,23 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/sfd` — activate Source-First Development rules. It is a standalone development-mode command.
 - `/l3` — activate Xperia L3 GitHub-only operating rules. It is a standalone device/workflow configuration.
 - These are separate menu commands/configurations and must remain independently visible and selectable in the /c Command Centre. They can also be applied together using the optional multi-command shortcut `/task/sfd/l3`. `/priority` must account for all currently active configurations when reassessing the one existing Task Line; in particular, active `/l3` rules constrain task execution method and priority, not the user's overall goals.
+- `/task` and `/sfd` are separate menu commands/configurations and must remain independently visible and selectable in the /c Command Centre. The L3 controls and combined workflows are grouped in the dedicated L3 section below. `/priority` must account for all currently active configurations; active `/l3` rules constrain task execution method and priority, not the user's overall goals.
+
+## Workstream aliases
+- `/coord` — COORD, Coordination.
+- `/sfd` — SFD, Source-First Development.
+- `/arc` — ARC, Architecture and Integration.
+- `/tst` — TST, Testing and Verification.
+- `/adm` — ADM, Development Administration.
+- `/sys` — SYS, In-app System Administration.
+
+
+## L3 — Xperia L3 command section
+
+This section groups the L3 operating mode, recovery command, progress report and multi-command shortcuts. Keep these visible together in the /c Command Centre.
+- `/l3` — activate Xperia L3 GitHub-only operating mode. Restrict work to authorised GitHub-accessible MyAi repositories/resources; do not rely on local phone files or require routine manual file transfers. Save durable work to GitHub, read back and verify changes, retain required build outputs in GitHub Releases/repository rather than relying on expiring artifacts, and identify tasks requiring physical-device action or testing by the user. This is a conversational workflow command, not a native phone command or background process.
+- `/l3-auto` — recover and restart the L3 workflow after it stops or is interrupted. Resume from the latest verified checkpoint, then continue the approved `/priority/task/sfd/l3` cycle; diagnose and safely retry routine errors, defer non-essential choices, and ask only for genuinely essential user input/approval. This is a user-invoked recovery command, not an automatic watchdog: ChatGPT cannot type into its own input, restart itself after a response, or run continuously in the background.
+- `/l3-progress` — display a compact visual progress report for the current L3-enabled chat session and the separate L3 goal. Show session completion from explicitly tracked session work items, completed/remaining/blocked items and next action; show overall L3 goal completion as verified acceptance checks out of five, with percentage and evidence. Read the L3 progress ledger. Do not execute work, reprioritise the MyAi Task Line or change G-03. If no session tasks have been established, report session progress as not yet measurable rather than inventing a denominator. If a check lacks evidence, mark it unverified and award no completion credit.
 - `/priority/task/sfd/l3` — optional priority-aware L3 multi-command shortcut: first reassess and order the existing Task Line against the active goal, dependencies, blockers and L3 constraints; then select the highest-priority ready, approved source-code task; execute it using Source-First Development; and enforce Xperia L3 GitHub-only rules (authorised GitHub resources, no routine file transfers, durable GitHub saving and read-back verification). Preserve task IDs, goals and history. Retain blocked, unverified, approval-dependent and physical-device tasks visibly; do not delete or silently skip them. **Resilient, continuous continuation and non-essential input policy:** keep executing the multi-command workflow through the available approved work, repeating the priority → task selection → SFD execution → L3 GitHub-only verification cycle. Do not stop the whole workflow merely because one task encounters a blocker. For each error, unexpected result or blocker, diagnose it, try a sensible safe fix and verify it; if that fails, try a reasonable alternative route or workaround and verify again. When user input appears necessary, first assess whether it is genuinely essential:
 - If the question concerns an optional, cosmetic, low-impact or non-essential choice, do not interrupt the user. Choose the safest reasonable default consistent with existing approved decisions, or defer/skip that optional item, record it as deferred with the reason, and continue.
 - If a task is blocked by missing information that can safely be avoided, park that task and continue with other independent, ready, approved tasks. Never silently delete or mark the parked task complete.
@@ -41,15 +58,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - Never bypass explicit approval boundaries, invent user consent, alter protected data, or make risky assumptions merely to keep moving.
 - Continue with other independent ready tasks only when doing so will not bypass a dependency or compromise the blocked task. Reassess the Task Line as work completes and select the next highest-priority ready task.
 - Continue for as long as useful approved work remains in the current invocation. This is not background execution: do not claim to keep working after the response or between messages. If all remaining work is blocked, requires essential user input, or exceeds available capabilities, report what was tried, what remains, and the specific reason you must pause. Never claim success or verification without evidence. This shortcut combines `/priority`, `/task`, `/sfd` and `/l3` for this workflow only; all four commands remain independently selectable.
-
-## Workstream aliases
-- `/coord` — COORD, Coordination.
-- `/sfd` — SFD, Source-First Development.
-- `/l3` — Xperia L3 GitHub-only operating mode. Restrict work to authorised GitHub-accessible MyAi repositories/resources; do not rely on local phone files or require routine manual file transfers. Save durable work to GitHub, read back and verify changes, retain required build outputs in GitHub Releases/repository rather than relying on expiring artifacts, and identify tasks requiring physical-device action or testing by the user. This is a conversational workflow command, not a native phone command or background process.
-- `/arc` — ARC, Architecture and Integration.
-- `/tst` — TST, Testing and Verification.
-- `/adm` — ADM, Development Administration.
-- `/sys` — SYS, In-app System Administration.
+- `/l3-auto/priority/task/sfd/l3` — recovery-first L3 multi-command: recover the latest verified checkpoint, then run `/priority/task/sfd/l3` using its resilient continuation and non-essential input policy. Continue approved work through the current invocation; pause only for essential user input/approval, a genuine blocker, or a capability limit. This is still user-invoked and does not create background execution or self-typing.
 
 ## Execution rules
 - Keep tasks focused and split larger tasks into manageable steps.
@@ -75,6 +84,3 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - Training means improving MyAi-specific instructions, command definitions, checklists, evaluation cases and collaboration procedures using explicit user feedback and approved decisions. It does not retrain or modify the underlying GPT model.
 - For substantial work, provide a concise action summary: what was planned, what was actually done, what changed, what was verified and what remains. Keep routine/simple answers concise.
 
-- `/l3-auto` — recover and restart the L3 workflow after it stops or is interrupted. Resume from the latest verified checkpoint, then continue the approved `/priority/task/sfd/l3` cycle; diagnose and safely retry routine errors, defer non-essential choices, and ask only for genuinely essential user input/approval. This is a user-invoked recovery command, not an automatic watchdog: ChatGPT cannot type into its own input, restart itself after a response, or run continuously in the background. Keep it independently selectable in `/c`.
-
-- `/l3-progress` — display a compact visual progress report for the current L3-enabled chat session and the separate L3 goal. Show session completion from explicitly tracked session work items, completed/remaining/blocked items and next action; show overall L3 goal completion as verified acceptance checks out of five, with percentage and evidence. Read the L3 progress ledger. Do not execute work, reprioritise the MyAi Task Line or change G-03. If no session tasks have been established, report session progress as not yet measurable rather than inventing a denominator. If a check lacks evidence, mark it unverified and award no completion credit.
