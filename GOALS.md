@@ -177,3 +177,7 @@ Use **Roadmap** as the short reference. When the user says “add to roadmap”,
 ### Dedicated suggestions register
 
 ROADMAP_SUGGESTIONS.md is the separate register for suggestions that need consideration or future attention. It is not an approved goal list and does not change goal priority. The request “roadmap suggestions” means retrieve it, cross-check linked work, and group items by decision needed, future attention, ready for approval, and completed/closed.
+
+### Interactive Roadmap Centre
+
+The `/r` command opens a selectable Roadmap Centre with sections for Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications. It is a navigation/review surface and does not change goal priority, task order, approval status or execution state. The Notifications section uses the persistent `NOTIFICATIONS.md` message board, with unique message IDs, authors, dates, optional links to Roadmap sections, unread/read/archived states, and explicit save/read-back verification. See `COMMANDS.md` and `DECISIONS.md` for the approved behaviour.
