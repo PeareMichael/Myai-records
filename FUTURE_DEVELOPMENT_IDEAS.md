@@ -82,3 +82,82 @@ These ideas were added to the MYAI Development Roadmap for later design review. 
 6. **Mood remains deferred:** Mood is not part of current development or G-16. Any later Mood subsystem requires a fresh design review and explicit approval.
 
 Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-032–T-034 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or delay G-03.
+
+## MYAI Project Maintenance System — codebase and build health
+
+**Suggestion RS-009 — recorded 15 December 2026**
+
+**Purpose:** Establish a repeatable, evidence-led maintenance system for the MYAI source repository and Android build so the project remains clean, understandable, secure, reproducible and easy to develop. This is a development-support capability, not a replacement for SFD, TST, ARC or ADM ownership.
+
+### Proposed maintenance areas
+
+1. **Source-code health**
+   - Detect unused imports, unreachable/dead code, obsolete classes/functions, duplicate logic, stale TODO/FIXME markers and abandoned experimental files.
+   - Identify overly complex or oversized files/functions, inconsistent patterns, risky coupling and avoidable technical debt.
+   - Check naming, package structure, formatting, lint/static-analysis findings and documentation/source drift.
+   - Trace references and runtime/reflection/manifest/DI/resource usage before labelling code as unused. Static search alone is not sufficient evidence for deletion.
+
+2. **Safe code-cleanup and removal**
+   - Provide a dedicated cleanup workflow that first scans and produces a proposed removal list with evidence, dependencies, affected files and risk.
+   - Separate safe mechanical cleanup (such as confirmed unused imports) from behaviour-affecting removal (classes, methods, resources, dependencies or feature code).
+   - Require a preview/dry-run and explicit approval before destructive or behaviour-affecting deletion. Never silently remove code because a tool reports it as unused.
+   - Make focused changes on the authorised branch, preserve a recoverable Git history, inspect the diff, run relevant regression tests/build checks and verify the result.
+   - Keep uncertain, dynamically referenced or externally consumed code rather than guessing. Record deferred cleanup with its reason.
+
+3. **Build-system health and maintenance**
+   - Check Gradle wrapper, Android Gradle Plugin, Kotlin/JDK compatibility, plugin and dependency declarations, repositories and build configuration.
+   - Detect dependency updates, obsolete/transitive dependencies, known vulnerability advisories where supported, version conflicts and unnecessary libraries.
+   - Review build warnings, deprecations, configuration errors, task failures, build reproducibility and avoidable build-time growth.
+   - Maintain debug/release build configuration, signing/secrets boundaries, versionCode/versionName, manifest/resources, packaging and APK size.
+   - Keep generated outputs, caches, temporary files and build artefacts out of source control unless intentionally required; use Gradle's supported clean tasks rather than ad-hoc deletion.
+   - Keep build-tool upgrades controlled and compatible; do not upgrade everything automatically.
+
+4. **Repeatable verification pipeline**
+   - Define a standard maintenance check sequence: repository/branch/working-tree check → source formatting/lint/static analysis → focused unit tests → full permitted unit-test suite → debug build → APK/package checks → dependency/security review → diff and report.
+   - Distinguish checks that ran and passed, failed, warned, were skipped or could not be run. Never describe a successful build as proof of runtime or physical-device correctness.
+   - Preserve the user's instruction that emulator startup/instrumentation tests remain skipped unless explicitly changed. Physical-device checks remain separate.
+   - Run the smallest relevant checks after a focused edit and the broader approved pipeline at suitable maintenance/release checkpoints.
+
+5. **Repository and project housekeeping**
+   - Review stale branches, temporary files, duplicate documentation, outdated instructions, obsolete assets and generated files.
+   - Check source/record consistency, dependency and module maps, test coverage links, release notes and known-issue lists.
+   - Track maintenance findings by severity, impact, evidence, owner and proposed action; avoid turning cosmetic warnings into blockers.
+   - Keep backups/recovery through Git history and approved repository practices; never delete legacy repositories, historical records or user data as routine cleanup.
+
+6. **Maintenance reporting and cadence**
+   - Provide a concise maintenance report with overall health, findings by severity, checks performed, changes proposed/made, build/test evidence, unresolved risks and next recommended action.
+   - Suggested cadence: quick checks on relevant code changes; broader checks before a candidate build/release; periodic dependency/security and technical-debt review. This is a user-invoked or CI-triggered process, not an assumed background monitor.
+
+### Proposed command interface (names are proposals, not active commands)
+
+- `/maint` — maintenance centre and current project-health summary.
+- `/maint/check` — run or inspect the standard non-destructive health checks.
+- `/maint/cleanup` — scan for unwanted code/files and produce a dry-run removal proposal; require approval before deletion.
+- `/maint/deps` — review dependency health, updates, conflicts and security advisories.
+- `/maint/build` — inspect build configuration, warnings, reproducibility and APK/package health.
+- `/maint/report` — produce the dated maintenance report and track findings.
+
+The command design should avoid implying that ChatGPT can run tools that are unavailable. Where CI or local Gradle execution is required, use the authorised GitHub Actions/source workflow and report its actual evidence. The user should be able to review a proposed cleanup before approving it.
+
+### Ownership and safeguards
+
+- **SFD:** source inspection, implementation and approved code cleanup.
+- **TST:** test strategy, regression evidence and independent verification.
+- **ARC:** module/dependency boundaries and material architecture decisions.
+- **ADM:** repository housekeeping policy, records, branch/release administration and durable maintenance history.
+- **SYS:** in-app diagnostics/maintenance functions if any are later exposed inside MYAI.
+- **COORD:** sequencing and cross-stream coordination.
+
+No command may bypass these owners, approval boundaries or the user's explicit stop/talk-first instruction. Preserve working behaviour, user data, historical records and the legacy repository. Every material cleanup must have a reviewable diff and verification evidence.
+
+### Suggested delivery stages
+
+1. Define a maintenance checklist, severity model, report format and safe cleanup policy.
+2. Establish the baseline checks using existing Gradle/GitHub Actions capabilities; avoid introducing unnecessary tools.
+3. Add the review-only scan and dry-run cleanup proposal.
+4. Add approval-gated cleanup with focused regression checks and rollback through Git.
+5. Add dependency/build health reporting and release-candidate maintenance checks.
+6. Only then consider a convenient command-centre interface and any safe CI automation.
+
+**Roadmap status:** Deferred / future attention. This proposal does not create an active task, change the current G-03 priority, approve new tools or dependencies, add active commands, or authorise code deletion. Review and promote it to a goal/task only when the user explicitly chooses to schedule it.
+
