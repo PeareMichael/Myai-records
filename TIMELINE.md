@@ -163,3 +163,12 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Session percentage must use explicitly tracked session work items; if no denominator exists, report not yet measurable.
 - The command is report-only. L3-G01 remains separate from the main programme Goal Line and Task Line and must not interfere with or slow active G-03 / M2.
 - Added the separate `L3_PROGRESS.md` ledger for goal evidence and session records.
+
+
+### `/architecture` Modular Architecture Builder command approved — 15 December 2026
+- User explicitly approved adding `/architecture` as a standalone MYAI 2.0 command.
+- The command assesses and maintains the practical modular architecture plan: central Core, functional module packages, responsibilities, shared contracts/interfaces, dependencies, incremental integration sequence and relevant tests.
+- It must reuse suitable existing code, preserve behaviour and begin with assessment/planning; invocation alone does not authorise source implementation.
+- Keep the scope practical for active G-03 working-beta delivery. Full architecture documentation and a fresh Source Code Map are not prerequisite gates; T-002 remains an open beta-scope decision.
+- Preserve the approved single-app/central-Core/six-module-package strategy. Material new design decisions, separate Gradle modules, migrations or new technologies require explicit approval.
+- Registered in `COMMANDS.md`; added supporting task T-028 to `TASKS.md`. The existing `/arc` workstream alias remains separate.
