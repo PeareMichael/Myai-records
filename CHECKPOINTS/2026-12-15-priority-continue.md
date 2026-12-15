@@ -6,8 +6,8 @@ Status: T-001 programme-record reconciliation completed; current-state record wr
 - Active goal: G-03 / M2 — deliver a working, installable and testable foundation beta for Samsung Galaxy A14 5G (4 GB RAM baseline).
 - Approved next goal: G-16 — build an integrated test app with basic, genuinely working versions of Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech and Diagnostics/Recovery. G-16 follows G-03; it does not replace it.
 - T-001 is complete subject to the read-back checks recorded in this checkpoint.
-- T-002 remains awaiting the user's decision on the G-03 acceptance boundary. Do not choose on the user's behalf.
-- T-003 remains blocked by T-002.
+- T-002 is completed: on 15 December 2026 the user approved **Foundation Test Beta** as the G-03 acceptance target. Scope is verified Orientation, Memory, Diagnostics and Speech in an installable, genuinely testable foundation beta. Genuine AI conversation/offline Brain is not required for G-03 acceptance.
+- T-003 is now ready: define the detailed, evidence-based acceptance checklist for the approved scope and distinguish implemented, incomplete and future capabilities.
 - T-005 is now completed — latest CI verified. Live `PeareMichael/MyAi-source-code` `main` HEAD `1e6123af7664489695d4ef978c90eef5e37c9ec3` contains `DiagnosticsReportFormatterTest.kt`, which verifies approved report fields, privacy disclosure and exclusion of memory/conversation-content fields. GitHub Actions run #32 (`49469203354`) completed successfully: Android unit tests, debug APK build and artifact upload passed. Physical TTS and device/end-to-end checks remain under T-004; no physical-device test is claimed.
 - T-027 Quick Test/Data Report integration remains pending.
 - T-004 physical-device smoke test on the Samsung Galaxy A14 5G remains pending user/device action.
@@ -29,14 +29,14 @@ Updated current-state guidance in:
 Older dated instructions stating that only records work was permitted, source work must stop until the Records Foundation was complete, or that the full Source Code Map must precede the testable app remain preserved as history. They are superseded by the user's explicit 14 December 2026 decision to make the working test beta G-03 / M2 the active goal. Source inspection, focused implementation, builds, automated tests and beta preparation are in scope within G-03 and its approval boundaries.
 
 ## Current approval and action boundaries
-- The T-002 acceptance decision is still required before finalising G-03 acceptance criteria.
+- The T-002 acceptance decision has been received: Foundation Test Beta is approved. T-003 can now finalise the detailed acceptance criteria.
 - No source repository, Android app code, CI workflow, APK or release artifact was changed in this continuation.
 - No current source HEAD/build status or physical-device test is asserted.
 - Continue with independently useful approved G-03 work while respecting T-002; ask the user for the unresolved scope decision when it becomes the next required input.
 - ChatGPT cannot run background work between messages or after a chat closes.
 
 ## Next recommended action
-T-002 is now the next required user decision: ask whether G-03 should be accepted as a Foundation test beta (verified Orientation, Memory, Diagnostics and Speech) or whether the user expects the first beta to include genuine offline AI conversation and the broader MyAi Beta 1 capabilities. Do not choose on the user's behalf. After the decision, define acceptance checks in T-003. T-027 Quick Test/Data Report integration remains pending and can be scheduled within the approved G-03 scope.
+Proceed with T-003: define the Foundation Test Beta acceptance checklist for Orientation, Memory, Diagnostics and Speech, using live source evidence. Keep genuine AI conversation/offline Brain outside G-03 acceptance. T-027 Quick Test/Data Report integration remains pending within the approved G-03 scope.
 
 ## Read-back verification — passed 15 December 2026
 The following files were independently fetched from branch `main` after their final content writes. All required current-state checks passed:
