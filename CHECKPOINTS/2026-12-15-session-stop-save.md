@@ -1,6 +1,6 @@
 # MYAI 2.0 — SESSION CHECKPOINT
 Date: 15 December 2026
-Status: Saved at user's explicit stop instruction; no project source-code work or beta implementation performed in this session.
+Status: Session state saved at user's explicit stop instruction. No source-code changes or beta implementation were performed; programme-record checkpoint/task/recovery/master-record documentation was updated.
 
 ## User's latest instruction
 The user invoked `/task/priority/continue`, then instructed: **"Stop here and make a full save of all states changes and whatever else ive missed".**
@@ -37,7 +37,7 @@ This means stop execution after preserving the current state. Do not continue T-
    - RECOVERY.md also says source inspection/implementation are in scope.
    - Older historical Timeline and CHECKPOINTS/2026-12-14-github-foundation.md still contain the earlier records-only/source-stop instruction and an obsolete goal sequence. These are dated historical entries but need clear reconciliation so they cannot be mistaken for current instructions.
    - Other current documents need cross-checking for current goal sequence, task status, latest checkpoint pointer and dated historical wording.
-5. No GitHub file was changed, no commit was created, and no source repository was accessed for writes in this session. The only work was read-only inspection and this save.
+5. After the audit, the following programme-record writes were made: created this checkpoint; marked T-001 In progress in TASKS.md; updated RECOVERY.md to point to this checkpoint; updated MASTER_RECORD.md with the current checkpoint pointer and date. These are documentation-only changes. No source repository was written to and no app code, CI workflow, build or APK was changed.
 
 ## Exact repository evidence inspected
 Repository: `PeareMichael/myai-records`, branch `main`.
@@ -60,5 +60,14 @@ These SHAs identify the versions inspected before this checkpoint was created; r
 - After T-001 is fully reconciled and verified, the next L3-ready item is the remaining T-005 report-contract automated test work. T-004 remains dependent on user/device action.
 - This checkpoint does not authorise source-code implementation. The user must direct the next step after this save.
 
+## Conversation behaviour, user preferences and continuity — preserve across chats
+The user explicitly clarified on 15 December 2026 that the save must include not only project files and task status, but also how ChatGPT is behaving, important things the user says in conversation, interaction preferences, and the continuation-button workflow. Treat these as durable workflow requirements and carry them into future MyAi chats:
+- Preserve meaningful conversational state: explicit user instructions, corrections, decisions, preferences, constraints, current discussion topic, questions awaiting an answer, and the exact point where the conversation stopped. Do not save every trivial message; capture anything that would change how the next chat should behave or continue.
+- Preserve assistant-behaviour feedback as operational instructions. In particular, when the user says to wait/talk first, stop execution and discuss; do not interpret a general continue command as permission to override a newer explicit stop or talk-first instruction. Ask one direct question at a time when a decision is genuinely needed.
+- Be transparent about what was read, attempted, changed, committed, tested and verified. Never claim background work, physical-device testing, a successful build or a save unless supported by evidence. Diagnose errors and attempt safe fixes when execution is authorised; verify changes by fetching them back.
+- At every safe stopping point or interruption where ChatGPT can still render a response, show a prominent one-tap **CONTINUE** button when useful. The button must submit the exact full continuation command for the active workflow as a new message in this same conversation, so the user does not need to retype it. It must resume from the latest checkpoint, inspect current state, avoid duplicate side effects and continue only authorised unfinished work. Do not show a misleading button when the next step requires a user decision, approval, permission, missing information or physical-device action; explain the blocker instead. If work is complete, do not show a pointless button. This is a user-triggered new turn, not background execution or a guarantee against hard app/platform termination.
+- The continuation handoff must preserve the complete state bundle: project/goal/task and subtask; progress and evidence; active modes/device constraints; files/repositories/branches/commits; changes made and read-back status; failures and attempted fixes; pending decisions/approvals; user feedback and behaviour preferences; exact next safe action; and the exact command the button will submit.
+- The user wants this continuity behaviour applied broadly to meaningful MyAi workflows, not only the existing L3 multi-command. Keep the existing L3-specific button rule as a specialised case and generalise the principle without inventing unsupported platform pop-ups. In ChatGPT, the supported implementation is an in-message button rendered in the assistant response.
+
 ## Save verification
-This checkpoint must be fetched back from GitHub after creation. Any accompanying updates to TASKS.md, RECOVERY.md, MASTER_RECORD.md or TIMELINE.md must also be fetched back and checked. Report each saved file, commit and read-back result honestly.
+This checkpoint, TASKS.md, RECOVERY.md, MASTER_RECORD.md and COMMANDS.md must be fetched back after the final writes. Report each saved file, commit and read-back result honestly. L3_PROGRESS.md should also record this session closure without changing the independent L3-G01 score.
