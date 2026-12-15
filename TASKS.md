@@ -196,3 +196,12 @@ These tasks capture future design and verification work arising from the user's 
 | T-034 | Create independent and integration tests for Identity, Personality and Memory boundaries and continuity. | G-05 / M5; G-12 / M6 | Deferred — future verification | Test module behaviour independently and together, including permissions, continuity, regression, unwanted-change prevention, protected Identity and recovery. Define measurable acceptance criteria before implementation. |
 
 These tasks are future-readiness items only. They do not authorise current source changes, do not add Mood to G-16, and do not supersede existing task IDs or priorities.
+
+
+## Recurring supporting task — G-20 MYAI Project Maintenance
+
+G-20 is a standing recurring goal. T-037 is reopened only when the assistant identifies a meaningful maintenance trigger during active work or a relevant checkpoint. It does not run as a background monitor, does not interrupt the current priority without good reason, and does not require a fixed calendar schedule. Each cycle is closed with a dated report when the warranted checks and any separately approved fixes are complete; the task is reopened for the next justified cycle.
+
+| ID | Task | Goal | Status | Trigger and completion evidence |
+|---|---|---|---|---|
+| T-037 | Assess and carry out proportionate MYAI project maintenance when warranted. | G-20 | Recurring — dormant between justified cycles | Triggers include material source changes, repeated or unexplained build/test failures, dependency or security advisories, before candidate builds/releases, significant warnings/technical debt, or source/record drift. Inspect repository/branch state; review relevant source health, formatting/lint/static analysis where available, focused and permitted unit tests, debug build/package checks, dependencies/security, housekeeping and record consistency. Run only checks proportionate to the trigger; distinguish PASS/FAIL/WARN/SKIP and unavailable checks. Complete the cycle with a dated report recording evidence, findings/severity, actions, approvals, limitations and next trigger. Cleanup/deletion, behaviour changes, upgrades and material architecture changes require separate approval. Preserve the emulator-test skip instruction and separate physical-device evidence. Do not imply background monitoring. |
