@@ -20,6 +20,18 @@ Owns repository/workspace structure, durable records, release administration, ba
 ## SYS — In-app System Administration
 Owns the administration and diagnostics capabilities that belong inside the MyAi application, including operational status, recovery and user-facing system controls.
 
+## Direct workstream commands
+
+Use each workstream's own prefix as its command to continue work in that workstream:
+- `/COORD` — continue Coordination work.
+- `/SFD` — continue Source-First Development work.
+- `/ARC` — continue Architecture and Integration work.
+- `/TST` — continue Testing and Verification work.
+- `/ADM` — continue Development Administration work.
+- `/SYS` — continue In-app System Administration work.
+
+These direct commands retain the previous `/continue <workstream>` functionality. The general `/continue` command remains available for continuing the current overall task; it is not required as a prefix for specialist workstream commands.
+
 ## Coordination rules
 - Workstreams remain at the same organisational level.
 - COORD coordinates; it does not replace specialist ownership.
