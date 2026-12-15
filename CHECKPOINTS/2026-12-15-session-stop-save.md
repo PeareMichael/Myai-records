@@ -61,6 +61,7 @@ These SHAs identify the versions inspected before this checkpoint was created; r
 - This checkpoint does not authorise source-code implementation. The user must direct the next step after this save.
 
 ## Conversation behaviour, user preferences and continuity — preserve across chats
+- Exact preserved user instruction: “Wait we need to tlk firist” — stop execution and talk first.
 The user explicitly clarified on 15 December 2026 that the save must include not only project files and task status, but also how ChatGPT is behaving, important things the user says in conversation, interaction preferences, and the continuation-button workflow. Treat these as durable workflow requirements and carry them into future MyAi chats:
 - Preserve meaningful conversational state: explicit user instructions, corrections, decisions, preferences, constraints, current discussion topic, questions awaiting an answer, and the exact point where the conversation stopped. Do not save every trivial message; capture anything that would change how the next chat should behave or continue.
 - Preserve assistant-behaviour feedback as operational instructions. In particular, when the user says to wait/talk first, stop execution and discuss; do not interpret a general continue command as permission to override a newer explicit stop or talk-first instruction. Ask one direct question at a time when a decision is genuinely needed.
