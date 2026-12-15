@@ -297,3 +297,14 @@ Consolidate the two discussed five-step development paths into one coherent, non
 - G-19 — physical-phone message understanding and response with multi-turn context (new; extends G-10 and uses T-007/T-008 as foundations).
 
 G-03 remains the current active goal. This approval adds the goals but does not change the active priority, mark any goal complete, or authorise bypassing security/design approvals. G-02 remains supporting/deferred rather than a prerequisite gate. G-17 should establish the management foundation before G-18's controlled update workflow. G-19 requires genuine message-response capability and physical Samsung Galaxy A14 5G verification; a placeholder response is insufficient. Preserve all other goals and their history. The Goal Line and Task Line have been updated to reflect this consolidation.
+
+
+## Approved: defer Mood as a separate future feature — 15 December 2026
+**Status: Approved by explicit user agreement (“Ok”). This is the current scope decision and supersedes earlier plans to include a Mood baseline in G-16.**
+
+- Exclude Mood as a separate subsystem from the current implementation and the G-16 integrated minimal-feature test app.
+- Do not add Mood fields, providers, state transitions, triggers, intensity/decay rules, persistence, UI or simulated Mood behaviour to the current source code.
+- Keep the architecture open to adding Mood later as an optional, separate subsystem, subject to a fresh design review and explicit approval.
+- Keep current Personality work focused on stable character traits, preferences and approved bounded development. Do not use a Mood subsystem as a dependency for Personality.
+- Earlier approvals describing simulated moods/emotional states remain preserved as historical design direction, but are deferred and are not implementation scope now. This decision does not remove the future option; it changes timing and current G-16 acceptance scope.
+- Update G-16, T-029 and relevant architecture/acceptance documents to omit Mood. Do not change the current G-03 priority or claim any source code was changed by this decision.
