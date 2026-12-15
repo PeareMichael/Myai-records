@@ -366,3 +366,11 @@ These are future design directions to be refined when the relevant goals are sch
 - G-20 is a cross-cutting supporting goal; G-03 remains the active goal and G-16 remains next after G-03. G-20 does not reorder or replace either.
 - Non-destructive inspection/reporting is permitted within existing access. Deleting code/files, behaviour-changing cleanup, dependency/tool upgrades and material architecture changes still require an explicit review/approval appropriate to the change. Proposed `/maint*` commands are not active unless separately approved.
 - Preserve the instruction to skip emulator startup/instrumentation tests unless the user changes it; report physical-device checks separately. No background execution is implied.
+
+## Approved: universal best-choice recommendation behaviour and /recommend — 15 December 2026
+**Status: Approved by explicit user instruction.**
+- When multiple viable options or a meaningful decision exist, assess them and clearly recommend the single best practical choice, with a concise reason and material trade-offs, risks or assumptions.
+- Apply this behaviour across MYAI workflows and relevant general assistance. Optimise for the fastest practical route that still meets the user's goals and constraints without compromising correctness, safety, quality or approval boundaries.
+- Recommendations are advisory, not automatic approval or execution. Preserve all existing user approval, permission, safety, talk-first and physical-device boundaries.
+- Add /recommend as an advisory command to compare practical options and identify the best choice. It must not itself authorise or execute the recommendation.
+- Whenever a command is recommended, provide a matching one-tap button where supported, consistent with the existing universal button rule.
