@@ -73,3 +73,8 @@ G-03 / M2 remains the active goal: deliver the foundation test beta. G-16 is the
 
 ## Approved merged five-goal development sequence — 15 December 2026
 The consolidated sequence is G-02 Source Code Map (supporting/deferred), G-16 integrated minimal-feature test app (next after G-03), G-17 System Management Foundation, G-18 controlled Update File System, and G-19 physical-phone message understanding/response with multi-turn context (extends G-10). G-03 remains the active goal. Consult GOALS.md and TASKS.md for definitions and dependencies. Do not promote G-02 over the current focus or claim G-19 complete without physical Samsung Galaxy A14 5G evidence.
+
+
+## Latest verified continuation — 15 December 2026
+
+Read [CHECKPOINTS/2026-12-15-run191-continuation.md](CHECKPOINTS/2026-12-15-run191-continuation.md) before continuing. G-03 remains active; G-16 remains next after G-03. Run #184 produced the verified and user-downloaded APK, but Galaxy A14 physical-device acceptance remains outstanding. Orientation answer rules and Speech request/lifecycle policy helpers plus JVM tests have been added on the active source branch; consolidated CI run #191 is pending. Emulator instrumentation remains skipped by the user's explicit workflow preference. Continue by checking run #191, updating the records with its actual result, and providing the newest verified APK before asking the user to perform the physical-device test. Do not mark G-03 complete or begin G-16 before G-03 acceptance.
