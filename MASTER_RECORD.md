@@ -9,11 +9,11 @@ Project: **MyAi 2.0**.
 
 ChatGPT is the primary workspace for planning, coordination, records and development. GitHub is the approved external exception for durable records, source hosting and approved release hosting. Do not move development to other external platforms without the user's approval.
 
-This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [GOALS.md](GOALS.md) as the user's permanent high-level Goal Line and [TASKS.md](TASKS.md) as the assistant-maintained execution roadmap, and [CHECKPOINTS/2026-12-15-session-close.md](CHECKPOINTS/2026-12-15-session-stop-save.md) for the latest detailed state and conversation/assistant-behaviour handover.
+This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [GOALS.md](GOALS.md) as the user's permanent high-level Goal Line and [TASKS.md](TASKS.md) as the assistant-maintained execution roadmap, and [CHECKPOINTS/2026-12-15-priority-continue.md](CHECKPOINTS/2026-12-15-priority-continue.md) for the latest detailed state and conversation/assistant-behaviour handover.
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-Latest session checkpoint: [15 December 2026 stop/save](CHECKPOINTS/2026-12-15-session-stop-save.md). T-001 programme-record reconciliation is in progress; see TASKS.md and RECOVERY.md. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
+Latest session checkpoint: [15 December 2026 priority continuation](CHECKPOINTS/2026-12-15-priority-continue.md). T-001 programme-record reconciliation is complete and read-back verified; see TASKS.md and RECOVERY.md. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
 
 ## 2. Current primary goal — working test beta app
 
@@ -63,7 +63,7 @@ The current major milestone sequence is:
 8. **M8 — Secure connected operation:** future user-controlled direct report/update communication; current workflow remains ChatGPT-mediated.
 9. **M9 — MyAi development ecosystem:** parked exploration of a purpose-built development environment.
 
-The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. The exact acceptance boundary between a Foundation test beta and full MyAi Beta 1 remains awaiting the user's decision. Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
+The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. G-16 is the approved next programme goal after G-03: an integrated test app with basic working versions of all major features. The exact acceptance boundary for G-03 remains awaiting the user's decision in T-002. Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
 
 ## 5. Development and governance rules
 
@@ -250,3 +250,7 @@ The user clarified that the in-app Quick Test and existing Data Report must work
 The user approved G-16 as the next goal to complete after the current G-03 foundation-beta goal. G-16 is to build one installable test app containing basic, genuinely exercisable versions of every major feature: Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery. The purpose is to test the features together as an integrated system before developing each to its full intended capability.
 
 G-03 remains the active goal and must be completed first. G-16 is next in sequence; it does not cancel or replace G-03 or any existing goal. Each minimal feature requires a demonstrable behaviour and acceptance test; decorative/non-functional placeholders do not count. The integrated app is targeted at Samsung Galaxy A14 5G (4 GB RAM baseline). Automated tests, CI/build evidence and physical-device evidence must be reported separately. Define acceptance checks before implementation, reuse existing code, preserve behaviour and obtain separate approval for material architecture changes. Tasks T-029–T-031 track definition, implementation/integration and verification. No source-code change is authorised by this record alone.
+
+
+## 16. Current-state reconciliation — 15 December 2026
+T-001 reconciled the current programme authority across the Master Record, Recovery Guide, Source Inventory, Library Reconciliation, Timeline, Task Register and latest checkpoint. The earlier records-only/source-work stop instruction and old sequence placing the Source Code Map before the testable app are dated historical instructions superseded by the user's explicit 14 December 2026 change to G-03 / M2. Source inspection, focused implementation, builds, automated checks and beta preparation are in scope for G-03, subject to T-002 and the existing approval boundaries. G-03 remains active; G-16 is next after G-03. The current checkpoint is `CHECKPOINTS/2026-12-15-priority-continue.md`.
