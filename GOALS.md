@@ -99,6 +99,23 @@ The user has approved a full-speed, source-first build of the complete MYAI 2.0 
 
 This changes the delivery direction and quality target; it does not silently reorder G-03/G-16, waive dependencies, approve security-sensitive implementation details, or mark any feature complete.
 
+
+### Goal-specific execution rule — full speed until achieved
+
+**This rule applies specifically and exclusively to achieving the complete MYAI 2.0 application described in this section and its “Finished MyAi app — end reference”.**
+
+The user has explicitly instructed: **“Full speed everything until this goal is achieved.”**
+
+- Continue all achievable work toward this goal without unnecessary pauses, routine confirmation requests or avoidable planning.
+- Take the fastest practical route through implementation, integration, automated testing, diagnosis, safe fixes and verification. Continue independent work when an individual task is blocked.
+- Do not stop at G-16: G-16 is a checkpoint on the route. Continue into the complete application end reference until the whole goal is achieved.
+- Ask the user only when a genuine decision or approval is required, essential information/access is missing, a physical-device test is needed, or a hard technical or safety boundary is reached.
+- Preserve all goal dependencies and existing safeguards. No emulator testing. After each major change ask, “Would you like a debug APK to test this change?” Build or provide one only if the user explicitly agrees.
+- Do not bypass security-sensitive approvals, claim background execution, or mark work complete without evidence.
+- Measure completion against the complete end reference and integrated acceptance evidence, not merely a successful build, prototype or intermediate milestone.
+
+This is a standing execution rule for this goal; it does not automatically apply to unrelated MYAI goals or projects.
+
 ## Finished MyAi app — end reference
 
 The finished Android app is the product end reference for the current MyAi 2.0 programme. It should bring the following capabilities together as one coherent experience on the initial target device, Samsung Galaxy A14 5G (4 GB RAM baseline):
