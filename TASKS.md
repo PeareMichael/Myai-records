@@ -119,11 +119,11 @@ This is a separate, lightweight supporting workstream. It is not part of G-03's 
 
 | L3 check | Acceptance evidence | Status | Weight |
 |---|---|---|---:|
-| L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Unverified | 20% |
-| L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Unverified | 20% |
-| L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Unverified | 20% |
+| L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Verified | 20% |
+| L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Verified | 20% |
+| L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Verified | 20% |
 | L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Unverified | 20% |
-| L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Unverified | 20% |
+| L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Verified | 20% |
 
-**Headline progress:** 0/5 verified checks = 0%. Update only when evidence is recorded in `L3_PROGRESS.md`. This supporting register does not replace the single programme Task Line.
+**Headline progress:** 4/5 verified checks = 80%. L3-C04 remains unverified until required build/test outputs are retained and retrievable from a durable GitHub repository location or Release. See `L3_PROGRESS.md` for evidence. This supporting register does not replace the single programme Task Line.
 
