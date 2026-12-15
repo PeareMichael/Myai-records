@@ -69,5 +69,13 @@ The user explicitly clarified on 15 December 2026 that the save must include not
 - The continuation handoff must preserve the complete state bundle: project/goal/task and subtask; progress and evidence; active modes/device constraints; files/repositories/branches/commits; changes made and read-back status; failures and attempted fixes; pending decisions/approvals; user feedback and behaviour preferences; exact next safe action; and the exact command the button will submit.
 - The user wants this continuity behaviour applied broadly to meaningful MyAi workflows, not only the existing L3 multi-command. Keep the existing L3-specific button rule as a specialised case and generalise the principle without inventing unsupported platform pop-ups. In ChatGPT, the supported implementation is an in-message button rendered in the assistant response.
 
-## Save verification
-This checkpoint, TASKS.md, RECOVERY.md, MASTER_RECORD.md and COMMANDS.md must be fetched back after the final writes. Report each saved file, commit and read-back result honestly. L3_PROGRESS.md should also record this session closure without changing the independent L3-G01 score.
+## Save verification — completed
+All six changed files were fetched back from GitHub after the final writes. Read-back checks passed for the intended checkpoint/continuity sections and T-001 status. Exact latest blob SHAs:
+- This checkpoint: `d80b66b1dc4421902af3d953e3d63cf118ea8239`
+- TASKS.md: `2d0d2e7355be2f55ee2411a0d1a71d29802b2054`
+- RECOVERY.md: `be17270d20675b2614f1c71ee92c4c5c9cd04b55`
+- MASTER_RECORD.md: `b4568cea98cf16db39c645771694a6ae4967718b`
+- COMMANDS.md: `97ccf5ef511bd40ca1935b877ca952eb2403a4cc`
+- L3_PROGRESS.md: `49b88bc27f6e321278ac0a470671824c1c2f727f`
+The records-only documentation commits were: checkpoint `942d5849fd5c47d4fc5822589ef8bb2618aedf44` (subsequently expanded in `1cf02df94cbabee5ad3beb3b66bcd425b4299d41`); TASKS `824c9cdc091d3897aca23535c347da6d3618a9f0`; RECOVERY `2aab462446d0706136ac189f9203fa19a3fcb022`; MASTER_RECORD `977aecce77108d20e02a866379cd9804151a3218`; COMMANDS `c1fec2c56dea97bbbd26b5ec046b6898d1dc7d8e`; L3_PROGRESS `35553ce046dee0ff033d6f32a9c5b020a0624e80`.
+No source repository changes, app builds, CI runs or physical-device tests were performed in this session. L3-G01 score was not changed.
