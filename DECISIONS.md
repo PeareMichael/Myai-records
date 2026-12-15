@@ -332,3 +332,13 @@ Capture the following suggestions in FUTURE_DEVELOPMENT_IDEAS.md and the deferre
 - Keep Mood excluded from current work and G-16. Any future Mood subsystem remains optional and requires a fresh design review and explicit approval.
 
 These are future design directions to be refined when the relevant goals are scheduled. They do not change active G-03 priority, G-16 scope, or authorise current source changes.
+
+
+## Approved: dedicated Roadmap Suggestions Register — 15 December 2026
+**Status: Approved by explicit user instruction.**
+
+- Maintain a separate ROADMAP_SUGGESTIONS.md register for suggestions, ideas and potential improvements that need tracking or future attention.
+- The register is separate from approved goals and active tasks. Recording an idea does not approve implementation or promote it into the active work sequence.
+- Every entry receives a unique RS identifier, a status, rationale/context, logical Roadmap destination and next attention/action.
+- When the user asks for “roadmap suggestions” (or equivalent), retrieve the register, cross-check linked goals/tasks where needed, and show all outstanding items grouped into: **Needs your decision**, **Future attention**, **Ready to add to the active Roadmap**, and **Completed or closed**. Keep completed/closed items out of the outstanding groups while retaining their history.
+- Review the register when requested, during a roadmap review, or when a relevant milestone/goal is reached. Do not imply background monitoring.
