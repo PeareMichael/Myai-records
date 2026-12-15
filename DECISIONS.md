@@ -384,3 +384,10 @@ These are future design directions to be refined when the relevant goals are sch
 **Scope reference:** Follow the finished-app end reference in GOALS.md: Brain, Memory, evolving Personality, Orientation/Identity, Body/UI, Speech, Diagnostics/recovery, and controlled update capability. Keep security-sensitive design approvals and existing dependencies intact. Do not claim completion without feature-level and integrated evidence.
 
 **Roadmap placement:** Recorded as T-038, sequenced after G-16, without replacing the active G-03 goal or the approved G-16 next-goal position.
+
+
+## Decision — full-speed continuous execution until the complete app goal is achieved (15 December 2026)
+
+The user explicitly instructed: **“Full speed everything until this goal is achieved.”** This applies to the complete MYAI 2.0 application source-build objective recorded as T-038. Work must proceed continuously through all achievable steps, using the approved dependency sequence G-03 → G-16 → T-038. Do not pause for routine prompts or repeated approvals for ordinary in-scope implementation, builds, automated tests, safe fixes and verification. If blocked on one item, continue independent work where possible. Ask only when a genuine user decision/approval, physical-device action, essential input, access/permission or hard safety/technical boundary is required.
+
+Retained boundaries: no emulator testing; do not build or provide a debug APK unless the user explicitly agrees after being asked following a major change; no unapproved security-sensitive implementation; no secrets in records; distinguish CI from physical-device evidence; never claim unverified completion. Continue until the full application scope and integrated acceptance evidence are achieved, not merely until the integrated G-16 test app is complete.
