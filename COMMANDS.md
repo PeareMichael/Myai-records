@@ -167,3 +167,12 @@ This section groups the L3 operating mode, recovery command, progress report and
 - New messages are saved only after the user has supplied or approved the exact message content. The assistant may also leave a clearly attributed message when the user explicitly asks. Read/archive changes must also be saved and read-back verified. Preserve message history; archive rather than delete. Show unread count and distinguish unread, read and archived.
 - Notifications are an in-project message board, not push notifications, email, live alerts, background monitoring or delivery to another person. Do not claim a message has been seen by anyone else.
 - `/r` must be included automatically in the complete `/c` Command Directory. The command is a conversational workflow convention, not a native Android command handler.
+
+
+## Best-choice recommendation — approved 15 December 2026
+- **Universal behaviour:** when there are multiple viable options or a meaningful decision to make, assess the practical alternatives and proactively identify the single best choice. State the recommendation clearly, give a concise reason, and mention material trade-offs, risks or assumptions. Do not manufacture alternatives when the answer is straightforward.
+- Apply this across MYAI planning, development, troubleshooting, testing, command selection and relevant general assistance. Prefer the fastest practical route that meets the user's goals and constraints, without sacrificing correctness, safety, quality or approval boundaries.
+- Recommendations are advisory. Do not treat the recommendation itself as approval, change scope, activate a mode, or execute a command where user authorisation is required.
+- When a decision belongs to the user, explain what needs deciding and recommend the strongest option; wait for explicit approval before making the decision or carrying out gated work.
+- /recommend — assess the available practical choices for the current question/task and present the single best choice, why it is best, material trade-offs/risks and the next step. This command is advisory and does not itself approve or execute the recommendation.
+- Whenever recommending a command, show a matching one-tap button that submits that exact command as a new message, where supported. This supplements the existing universal one-tap command-button rule.
