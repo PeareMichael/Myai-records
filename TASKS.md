@@ -1,6 +1,6 @@
 # MYAI 2.0 — PERMANENT TASK REGISTER
 
-Last reviewed: 14 December 2026 — Goal Line milestones aligned
+Last reviewed: 15 December 2026 — T-001 records reconciliation completed; G-03/G-16 sequencing aligned
 
 This is the assistant-maintained execution roadmap for the user-owned Goal Line and major milestone roadmap in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes a goal or milestone, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs and milestone IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
 
@@ -8,9 +8,9 @@ This is the assistant-maintained execution roadmap for the user-owned Goal Line 
 
 **M2 / G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line and major milestones.
 
-The current G-03 scope remains the foundation test beta and its acceptance criteria must be recorded before implementation. The user has approved G-16 as the next programme goal after G-03: an integrated test app with basic working versions of every major feature. G-16 does not replace the current G-03 work.
+The current G-03 scope remains the foundation test beta and its acceptance criteria must be recorded before beta acceptance. The user has approved G-16 as the next programme goal after G-03: an integrated test app with basic working versions of every major feature. G-16 does not replace the current G-03 work. T-002 is the next required user decision; T-005 can continue within its approved scope while that decision is pending.
 
-## Priority 3 — Programme baseline and scope
+## Priority 1 — Programme baseline and scope
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
