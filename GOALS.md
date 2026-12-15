@@ -92,7 +92,6 @@ The finished Android app is the product end reference for the current MyAi 2.0 p
 - **Brain:** genuine AI conversation and useful responses.
 - **Memory:** remember, retrieve and manage information and experiences with clear provenance and user control.
 - **Personality:** a recognisable character that can develop over time within approved boundaries.
-- **Mood:** changing simulated emotional states that can respond to context without implying consciousness or literal human feelings.
 - **Orientation:** understand and follow its identity, purpose and operating boundaries.
 - **Body and interaction:** a usable app interface and interaction through supported input methods.
 - **Speech:** voice input and spoken output as supported, integrated interaction capabilities.
@@ -109,7 +108,6 @@ The minimum feature inventory must cover:
 - **Brain:** a basic demonstrable conversation/input-response path. It must be labelled honestly if it uses a temporary or constrained implementation rather than a capable offline AI model.
 - **Memory:** basic save, retrieve and user-controlled clear/manage behaviour.
 - **Personality:** a basic, consistent personality configuration that visibly influences responses or interaction.
-- **Mood:** a simple, bounded simulated mood state with observable, explainable transitions.
 - **Orientation / Identity:** basic identity, purpose and operating-boundary behaviour.
 - **Body and interaction:** a coherent usable app interface and basic navigation/input.
 - **Speech:** basic voice input and/or spoken output, with unsupported device conditions reported clearly.
