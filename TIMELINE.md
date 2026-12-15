@@ -221,3 +221,11 @@ The user instructed that all five discussed development areas be added as goals 
 - Keep the architecture extensible so Mood may be designed later as an optional separate subsystem, requiring a fresh review and explicit approval.
 - Current Personality work proceeds without a Mood subsystem. Earlier Mood-related approvals remain in historical records as deferred future design direction, not current implementation authority.
 - Updated DECISIONS.md, GOALS.md and TASKS.md to align G-16 and T-029. No application source code was changed.
+
+
+## 15 December 2026 — MYAI Development Roadmap named and future suggestions recorded
+
+- User approved **MYAI Development Roadmap** as the collective reference name for the Overall Vision, Major Milestones, Goals and Tasks; “Roadmap” is the short reference.
+- User established the rule that “add to roadmap” means assess and place the item at the logically correct level: vision, milestone, goal, task or future-development idea. Preserve priority, dependencies, approval boundaries and history; do not treat every addition as an active goal or implementation instruction.
+- Recorded future suggestions for clear Identity/Personality/Memory separation, user-controlled gradual Personality adaptation, evidence thresholds and provenance, hard boundaries, and independent plus integration testing.
+- Added deferred tasks T-032 to T-034 and expanded FUTURE_DEVELOPMENT_IDEAS.md. These are future design/verification work only; G-03 remains active and Mood remains excluded from G-16. No source code was changed.
