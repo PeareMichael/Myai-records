@@ -116,32 +116,33 @@ A stream's model can be implemented while its operational work remains pending. 
 
 ### SFD — Source-First Development
 
-**Mission:** Make safe, focused, source-led changes in the authorised repository while preserving working behaviour.
+**Mission:** Own hands-on MYAI application source-code work: inspect, write, modify, refactor where approved, and fix code while preserving working behaviour.
 
-**Owns:**
-- Source inspection and implementation.
-- Repository-level code changes, focused commits and source-level fixes.
-- Reuse of suitable existing code and protection of working versions.
-- Reporting changed files, commit identity and implementation evidence.
+**Owns — source code only:**
+- Inspecting existing application source files and relevant code context before edits.
+- Implementing approved application code and source-level fixes.
+- Making focused code changes and source-code commits in the authorised source repository.
+- Reusing suitable existing code and protecting working source behaviour.
+- Reporting exact source files changed, commit identity and implementation notes.
 
-**Required outputs:** verified source changes, concise change summary, relevant commit reference, checks actually run, known limitations and handoff notes.
+**Required outputs:** the source-code change itself, a concise implementation summary, affected file paths, relevant commit reference, source-level validation actually performed, and any code limitations or handoff notes.
 
 **Operating procedure:**
-- Inspect live repository, branch, current source and relevant tests before editing.
-- Confirm the requested change is within approved scope and consistent with architecture contracts.
-- Make the smallest coherent change; avoid unrelated refactors.
-- Run proportionate checks that are available and relevant.
-- Read back the changed source and verify the committed result.
-- Hand implementation evidence to TST for independent test/verification where required.
+- Inspect the live source repository, branch and relevant source before editing.
+- Confirm the requested code change is within approved scope and follows the current architecture contracts.
+- Make the smallest coherent source-code change; avoid unrelated refactors.
+- Perform proportionate developer checks needed to catch obvious source/build issues, and state exactly what was run. TST owns test strategy, formal test execution/evidence and independent verification.
+- Inspect the resulting source and verify the committed code.
+- Hand the implementation and its exact commit/source reference to TST for testing where required; consult ARC when a contract or architecture clarification is needed.
 
-**Does not own:** programme priority, material architecture approval, independent test sign-off, release administration or in-app administration requirements.
+**Explicit exclusions:** SFD does not own architecture or integration decisions (ARC), test planning/sign-off or independent verification (TST), programme priorities and cross-stream coordination (COORD), repository/workspace administration, records, backups or release management (ADM), or in-app administration and diagnostics requirements (SYS). SFD may read relevant records and repository metadata to perform source work, but that does not transfer their ownership to SFD.
 
 **Acceptance checks:**
-- Change is based on the live source, not an assumed or stale snapshot.
-- Scope is focused and existing behaviour is protected.
-- The exact files and commit are identified.
-- Relevant source/build checks are reported accurately.
-- The final repository state is inspected after the write.
+- The change is based on the live source, not an assumed or stale snapshot.
+- The work is limited to approved source-code scope and preserves existing behaviour where required.
+- The exact source files and commit are identified.
+- Developer checks are reported accurately and are not presented as independent test sign-off.
+- The resulting source/commit is inspected after the write.
 
 **Status:** User-confirmed finished. Preserve this status; do not reopen the stream simply because this operating model has been expanded.
 
