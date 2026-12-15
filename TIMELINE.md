@@ -203,3 +203,9 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Genuine AI conversation/offline Brain and broader assistant functionality are not required for G-03 acceptance; they remain subsequent development work and must not be represented as delivered.
 - T-002 is complete. T-003 is unblocked and is the next task: define concise, evidence-based acceptance checks and clearly distinguish implemented, incomplete and future capabilities.
 - G-03 remains active; approved G-16 remains next after G-03. This scope decision does not mark the beta or G-03 complete and does not waive physical-device verification.
+
+
+## 15 December 2026 — T-003 Foundation Test Beta acceptance checklist defined
+- Inspected the current `PeareMichael/MyAi-source-code` main-branch implementation and focused tests for Orientation persistence, Memory storage/export/delete, Speech TextToSpeech lifecycle, Diagnostics report formatting/privacy and the Compose navigation flow.
+- Created `BETA_ACCEPTANCE.md` with observable functional checks, separate CI and physical-device evidence requirements, and explicit exclusions (genuine AI/offline Brain and speech recognition are not part of G-03 acceptance).
+- T-003 is complete as a checklist-definition task. This does not mean the listed functional checks have passed. Physical Galaxy A14 5G installation, persistence/workflow checks, audible TTS and on-device report inspection remain pending under T-004.
