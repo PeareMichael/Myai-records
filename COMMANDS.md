@@ -48,7 +48,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 
 ## L3 workstream status and deactivation
 
-- **Current status (15 December 2026): DEACTIVATED by user instruction `/l3 deactive`.** Do not apply L3 coordination or initiate L3-specific execution/continuation while deactivated.
+- **Current status (15 December 2026): ACTIVE by explicit user instruction `/l3 active`.** Apply L3 parallel-development coordination to subsequent ChatGPT-side task selection. Do not take control of L3 or alter its independent task line, priorities, scope or workflow.
 - `/l3-deactivate` or `/l3 deactive` — deactivate the L3 supporting workstream and its coordination. Preserve all L3 records, completed evidence, historical progress and unfinished items; do not delete or falsely complete them. Reactivation requires an explicit user instruction.
 - `/l3-off` remains narrower: stop applying L3 device constraints when the user changes device context. It does not by itself deactivate the entire L3 supporting workstream.
 
