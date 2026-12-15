@@ -274,3 +274,13 @@ The user approved a new goal: build an installable MyAi 2.0 test app containing 
 **Status: Approved by explicit user confirmation.**
 
 Register `/focus` as a standalone workflow command. When invoked, concentrate all available work on the current active programme goal. Read the authoritative Goal Line and Task Line, select the highest-priority ready approved work, and split it into safe independent tasks. Use genuine parallel execution only when available and non-conflicting; otherwise sequence and coordinate work productively. When a task is waiting on CI/build/download/external dependency, continue another independent task that advances the same goal, then return and freshly verify the pending task. Do not drift into unrelated goals or implement future-goal scope prematurely. Preserve dependencies, task IDs, approval boundaries and verification. Do not claim background work, unsupported parallelism, or unverified completion. Continue until goal completion or a genuine user decision/input/permission, hard dependency or capability limit requires a pause. This is a conversational command, not background monitoring.
+
+
+## Approved `/focus` resilient continuation and one-tap restart — 15 December 2026
+**Status: Approved by explicit user instruction.**
+
+- When `/focus` is running, do not stop merely because one task is waiting, a routine subtask has finished, or a response is approaching its normal stopping point. Invoke the hidden internal continuation check `FOCUS_CONTINUE` before ending: refresh the active goal, Task Line, current CI/build state and available tools; then continue the highest-priority ready approved work that advances the same goal.
+- If useful approved work remains but the current response must end, display a prominent **CONTINUE FOCUS** button. It submits the exact command `/focus` as a new user message in the same conversation. On re-entry, recover the latest checkpoint, inspect live state and continue only remaining work; do not repeat completed edits, commits or other side effects.
+- Do not display the button to bypass an essential user decision, approval, permission, missing information, physical-device action or hard capability limit. State the exact blocker and wait. If the active goal is verified complete, report completion and do not invite a pointless restart.
+- `FOCUS_CONTINUE` is hidden workflow logic, not a visible command, autonomous background agent, automatic new turn or guarantee against a hard app/platform termination before a response is rendered. The button is user-triggered and can continue only when pressed.
+- Keep all existing focus boundaries: current goal only, approved scope only, honest evidence, no fabricated background work, preserve task IDs and verify material changes.
