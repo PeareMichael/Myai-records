@@ -55,11 +55,20 @@ The capability-status report distinguishes source integration from runtime verif
 - Brain source integration must not be presented as verified model inference.
 - Corrupt/unreadable data must be shown as unavailable/error, not as a valid empty store.
 
-## Concrete gap found for handoff
+## Memory-count issue — reconciled against current source
 
-The Diagnostics screen currently derives the visible Memory count using a JSON parse wrapped in `runCatching` with a fallback value of `0`. If the stored Memory JSON is malformed, the screen can therefore display “0 local records”, conflating unavailable/corrupt storage with a genuinely empty store. The Data Report's `memoryRecordCountSummary` correctly reports an unavailable state for malformed JSON.
+The original SYS inspection was read-only against the preserved legacy repository `PeareMichael/myai-growing-mind`, branch `myai-2.0-v0.2-foundation`, commit `7772c0d1fb83ad9210329ce86eafafbc273bdd16`. In that snapshot, the Diagnostics count could conflate malformed Memory JSON with an empty store. No write was made to that legacy repository.
 
-This is a concrete status-semantics inconsistency, not a reason to change source in this SYS pass. Add it to the existing in-progress G-03 interface/Diagnostics task T-032 for SFD implementation and TST verification under the normal handoff rules. Preserve the original stored data.
+A subsequent inspection of the separate current source repository found that the correction is already implemented:
+
+- Repository: `PeareMichael/MyAi-source-code`
+- Branch: `main`
+- Commit: `1e6123af7664489695d4ef978c90eef5e37c9ec3`
+- Implementation: `app/src/main/java/com/myai/app/core/diagnostics/MemoryDiagnostics.kt` returns “Unavailable — stored data is unreadable” when the stored JSON cannot be parsed.
+- Regression tests: `app/src/test/java/com/myai/app/core/diagnostics/MemoryDiagnosticsTest.kt` covers valid records, a genuinely empty store and malformed JSON.
+- CI: Android build run #32 / ID `49469203354` completed successfully for that exact commit. The Android unit-test step, debug APK build and artifact upload all passed.
+
+**Reconciliation:** The earlier SYS finding accurately described the inspected legacy snapshot, but it is not an outstanding source fix in the current `MyAi-source-code/main` branch. Do not conflate the two repositories or silently modify the preserved legacy branch. The Memory-count correction is implemented and CI-verified in current source. TST retains ownership of independent verification/sign-off; the broader T-032 logical-interface task remains in progress for its other requirements.
 
 ## G-03 administration acceptance boundaries
 
