@@ -59,3 +59,10 @@ No L3 session progress entries recorded yet.
 - L3-C01, C02 and C03 remain verified from authorised repository access, approved source changes and commit/read-back verification. L3-C05 remains verified because device-dependent T-004 work is explicitly pending user/device action and no remote device test is claimed.
 - T-005: run #11 passed for OrientationStore changes. Added event-log filtering for new and legacy entries, regression coverage for free-text/secret-like/overlong values, SpeechController error/blank-request handling, and a pure SpeechRequestPolicy with four unit tests. CI run #18 failed on a legacy event-log fixture; corrected its line breaks in commit 48eef8161129dadc80745ac8311846713342ad38. CI run #19 for that latest commit passed Android unit tests, debug APK build and artifact upload.
 - Current session work item: continue T-005 automated-test/privacy improvements; run #19 has verified the latest test/build changes. T-005 remains in progress for DiagnosticsReportBuilder privacy/report-accuracy coverage and assessment of Speech lifecycle coverage.
+
+
+### 15 December 2026 — T-005 legacy event-log test correction
+- Polled CI run #18 for commit 91424733c373c76ce07c14d81a59b1a17f8b6627: Android unit tests failed at AppEventLoggerTest legacy-log restore assertion (36 tests, 1 failure); APK build/upload were skipped.
+- Corrected the legacy event-log test fixture line breaks in commit 48eef8161129dadc80745ac8311846713342ad38. CI run #19 completed successfully: Android unit tests, debug APK build and APK artifact upload all passed.
+- Added diagnostic context to the legacy restore assertion in commit 7d51dbe4b9a5df7baf58ab6210efacccbc5b343b; CI run #20 is pending. This is a test-diagnostics-only change.
+- T-005 remains in progress pending follow-up CI and remaining DiagnosticsReportBuilder coverage. L3-C04 remains unverified because the APK is still held only as an expiring Actions artifact.
