@@ -172,3 +172,8 @@ The work includes:
 - **Future Development Ideas** — worthwhile possibilities retained for later assessment; these are not automatically approved goals or active tasks.
 
 Use **Roadmap** as the short reference. When the user says “add to roadmap”, assess the item and place it at the appropriate level (vision, milestone, goal, task or future idea). Preserve the current priority, dependencies, evidence standards and approval boundaries. Do not promote an idea or begin implementation without the required explicit approval. Reassess and update linked tasks when a goal or milestone changes.
+
+
+### Dedicated suggestions register
+
+ROADMAP_SUGGESTIONS.md is the separate register for suggestions that need consideration or future attention. It is not an approved goal list and does not change goal priority. The request “roadmap suggestions” means retrieve it, cross-check linked work, and group items by decision needed, future attention, ready for approval, and completed/closed.
