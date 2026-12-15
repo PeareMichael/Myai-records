@@ -238,3 +238,10 @@ The user instructed that all five discussed development areas be added as goals 
 - Added RS-001 to RS-008 for existing future suggestions, each with status, logical destination and next attention.
 - Defined the review output groups: Needs your decision; Future attention; Ready to add to the active Roadmap; Completed or closed.
 - Register review is on request, during roadmap reviews, or when relevant milestones/goals are reached; no background monitoring is implied.
+
+## 15 December 2026 — Interactive Roadmap Centre and Notifications approved
+
+- User requested a `/r` command that opens the MYAI Development Roadmap sections as selectable buttons, styled like the Command Centre, plus a Notifications section for leaving messages.
+- Approved sections: Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications.
+- Defined Notifications as a persistent in-project message board in `NOTIFICATIONS.md`, with unique IDs, author/date/content, optional Roadmap reference, unread/read/archived status, view/leave/mark-read/archive actions and read-back verification.
+- Added `/r` to `COMMANDS.md`; updated the decision and programme records. Section navigation does not change priority, approve suggestions or start work. This does not create push notifications or background delivery.
