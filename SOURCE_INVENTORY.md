@@ -1,7 +1,7 @@
 # MYAI 2.0 — SOURCE INVENTORY AND MIGRATION RECORD
 
-Last updated: 14 December 2026
-Purpose: preserve the read-only inspection findings and record the approved snapshot migration accurately. This is a project record, not an instruction to resume source development.
+Last updated: 15 December 2026
+Purpose: preserve the read-only inspection findings and record the approved snapshot migration accurately. Historical inspection findings remain tied to the exact commits identified below; they are not a substitute for inspecting the current live source branch before implementation.
 
 ## Legacy source inspected
 
@@ -69,6 +69,8 @@ Both destination Android Actions runs reached terminal success:
 
 These are automated CI artifacts only. Neither artifact was published to `MyAi-2.0-beta`. No physical-device installation or testing is established.
 
-## Current work boundary
+## Current work boundary — reconciled 15 December 2026
 
-The user has explicitly directed that records must be finished before source-code work resumes. This inventory is retained as historical project evidence only. Do not make source repository changes, run new builds, change CI or publish APKs during the records-first phase.
+The earlier records-first/source-work stop instruction was superseded by the user's explicit change on 14 December 2026 to make a working, installable and testable Android beta (G-03 / M2) the active goal. Source inspection, focused implementation, builds, automated checks and beta preparation are authorised within G-03, subject to the unresolved beta acceptance decision T-002 and all existing approval/safety boundaries. The older instruction is retained as historical context only and must not be treated as the current boundary.
+
+This inventory describes the legacy source snapshot and the original destination import/CI evidence only. It does not establish the current live source HEAD, current branch status, current CI result, or current APK availability. Before any source change, inspect the live `PeareMichael/MyAi-source-code` branch and current tests/build state. Do not modify the legacy repository. Do not claim physical-device testing without user/device evidence.
