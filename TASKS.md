@@ -99,3 +99,13 @@ For each task:
 - Reassess the next goal after it is achieved, then derive the next focused Task Line from the current Goal Line.
 
 This rule governs task selection and sequencing; it does not change the user's ownership of the Goal Line or approve implementation of deferred capabilities.
+
+## Active workflow configuration and L3-aware prioritisation — approved 15 December 2026
+
+- The Task Line remains the single authoritative execution roadmap; do not create a parallel L3 task list.
+- /priority must read the Goal Line and current Task Line, then account for all separately activated workflow configurations when reassessing priorities.
+- When /l3 is active, prioritise ready work that can be completed directly through authorised GitHub access without routine file transfers. Respect repository roles, write permissions, approval boundaries, read-back verification and durable-output requirements.
+- Keep physical-device installation, interaction and testing tasks visible, but classify them as awaiting user/device action when they cannot be performed through GitHub. Do not claim they are complete or silently discard them.
+- Retain tasks that are incompatible with the currently active L3 mode as deferred/awaiting a different mode or required user action, with their goal links and task IDs preserved. L3 changes the practical execution route and ordering, not the overall Goal Line or approved scope.
+- Reorder or revise existing tasks only where the active configuration materially changes readiness, dependencies or the fastest safe route. Preserve task history and acceptance evidence. /priority is review/reprioritisation only and must not execute tasks.
+- /task, /sfd and /l3 remain separate, independently selectable commands in /c; do not combine them into a long command.
