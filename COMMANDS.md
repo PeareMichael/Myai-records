@@ -127,3 +127,12 @@ This section groups the L3 operating mode, recovery command, progress report and
 - Whenever recommending a command, provide a one-tap button that submits that exact command as a new user message in the current conversation, where the interface supports buttons. The button must invoke only the command shown beside it; never use a generic or mismatched command. If multiple materially different routes are genuinely useful, explain them briefly and provide a separate button for each, but prefer one best recommendation to avoid clutter.
 - Buttons are user-triggered actions, not automatic execution or background work. A recommendation or button does not imply approval for a proposed new command, unapproved scope, destructive action, or any step requiring a separate decision/permission. Respect talk-first and stop instructions, blockers and device-action boundaries.
 - Apply this behaviour across MyAi workflows and relevant command recommendations, including /goal, /task, /priority, /status, /report and task completion/handover. Keep the command register and /c directory consistent when new commands are explicitly approved.
+
+
+## Permanent universal rule — one-tap command suggestions (15 December 2026)
+- **User instruction:** “Allways give me a button for command suggestions make this permanent rule”.
+- Whenever the assistant suggests, recommends or offers a command for the user to run, it must display a one-tap button beside the exact command. The button submits that exact command as a new user message in the current conversation.
+- This is a universal conversation rule, not limited to MYAI-related work. Apply it in all chats and workflows whenever a command is suggested.
+- Never present a command recommendation as text alone when a functioning button can be rendered. If the interface cannot render a button, state the exact command plainly and briefly explain that a one-tap button is unavailable in that response.
+- The button must match the displayed command exactly and must not execute it directly, bypass approval, or imply background execution. Multiple alternatives require separate matching buttons; prefer one best recommendation.
+- This rule supplements and takes precedence over narrower command-suggestion guidance wherever they differ. It does not require a button when no command is being suggested.
