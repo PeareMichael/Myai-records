@@ -284,3 +284,16 @@ Register `/focus` as a standalone workflow command. When invoked, concentrate al
 - Do not display the button to bypass an essential user decision, approval, permission, missing information, physical-device action or hard capability limit. State the exact blocker and wait. If the active goal is verified complete, report completion and do not invite a pointless restart.
 - `FOCUS_CONTINUE` is hidden workflow logic, not a visible command, autonomous background agent, automatic new turn or guarantee against a hard app/platform termination before a response is rendered. The button is user-triggered and can continue only when pressed.
 - Keep all existing focus boundaries: current goal only, approved scope only, honest evidence, no fabricated background work, preserve task IDs and verify material changes.
+
+
+## Approved merged development goals — 15 December 2026
+**Status: Approved by explicit user instruction (“Add all 5 as goals”; “Merge them”).**
+
+Consolidate the two discussed five-step development paths into one coherent, non-duplicative Goal Line. Reuse existing goals and task IDs wherever they already cover the outcome:
+- G-02 — Source Code Map (existing; T-011).
+- G-16 — integrated minimal-feature test app (existing; T-029–T-031; next after G-03).
+- G-17 — System Management Foundation (new).
+- G-18 — controlled Update File System (new).
+- G-19 — physical-phone message understanding and response with multi-turn context (new; extends G-10 and uses T-007/T-008 as foundations).
+
+G-03 remains the current active goal. This approval adds the goals but does not change the active priority, mark any goal complete, or authorise bypassing security/design approvals. G-02 remains supporting/deferred rather than a prerequisite gate. G-17 should establish the management foundation before G-18's controlled update workflow. G-19 requires genuine message-response capability and physical Samsung Galaxy A14 5G verification; a placeholder response is insufficient. Preserve all other goals and their history. The Goal Line and Task Line have been updated to reflect this consolidation.
