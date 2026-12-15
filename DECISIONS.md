@@ -269,3 +269,8 @@ The user approved a new goal: build an installable MyAi 2.0 test app containing 
 - Genuine AI conversation/offline Brain capability and broader assistant functionality are not required to accept this foundation beta. They remain future development work and must not be represented as already delivered.
 - After G-03 is completed against the approved criteria, proceed to the already approved G-16 integrated minimal-feature test app.
 - This scope decision does not mark G-03 complete, approve release without evidence, or waive physical-device verification.
+
+## Approved command: `/focus` — current-goal focused execution (15 December 2026)
+**Status: Approved by explicit user confirmation.**
+
+Register `/focus` as a standalone workflow command. When invoked, concentrate all available work on the current active programme goal. Read the authoritative Goal Line and Task Line, select the highest-priority ready approved work, and split it into safe independent tasks. Use genuine parallel execution only when available and non-conflicting; otherwise sequence and coordinate work productively. When a task is waiting on CI/build/download/external dependency, continue another independent task that advances the same goal, then return and freshly verify the pending task. Do not drift into unrelated goals or implement future-goal scope prematurely. Preserve dependencies, task IDs, approval boundaries and verification. Do not claim background work, unsupported parallelism, or unverified completion. Continue until goal completion or a genuine user decision/input/permission, hard dependency or capability limit requires a pause. This is a conversational command, not background monitoring.
