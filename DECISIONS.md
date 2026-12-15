@@ -215,3 +215,21 @@ The user requested a temporary objective to make the app quickly testable, targe
 - The 15-minute figure is a rapid-delivery target, not a guarantee of complete app validation or a claim that every feature can be tested in that time.
 - G-15 is temporary and supports G-03. It does not replace or cancel G-03, G-14 or any other goal. Preserve the outcome in the records when complete; do not silently erase the temporary goal.
 
+
+
+## Approved: Quick Test results integrated into the Data Report — 15 December 2026
+
+**Status: Approved by explicit user direction.**
+
+The in-app Quick Test and the existing Data Report/Diagnostics report must operate as one connected system, not as separate result destinations.
+
+- The Quick Test button triggers the automated runtime checks.
+- The test runner returns structured per-check results to the existing Data Report generation flow.
+- The Data Report includes a clearly identified Quick Test section: run timestamp, overall outcome, totals, and each check's name, PASS/FAIL/WARN/SKIP status, duration where available, and concise explanation/failure detail.
+- The same report retains its existing app/device/module diagnostics. The user should be able to review and export/share one combined Data Report containing both diagnostics and Quick Test results.
+- Keep report generation and test execution separate internally: the button starts the test run; the report builder formats the combined snapshot. Avoid duplicating report systems.
+- Preserve privacy and existing report boundaries: never include conversation text, Memory contents, credentials, contacts or location. Tests remain non-destructive and use isolated temporary data.
+- Clearly distinguish runtime Quick Test results from Gradle/JUnit, CI, instrumentation and physical-device results. Do not imply the in-app button ran those other test types.
+- If no Quick Test has run, the Data Report should say that no test results are available, rather than presenting stale results as current. If historical results are retained, identify their timestamp and do not confuse them with the latest run.
+
+This integration is part of the approved temporary G-15/T-027 behaviour. It does not approve the broader future Full Test, Individual Test, permanent developer panel or Test History interfaces in FUTURE_DEVELOPMENT_IDEAS.md.
