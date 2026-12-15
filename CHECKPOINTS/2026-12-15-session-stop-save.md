@@ -1,4 +1,7 @@
 # MYAI 2.0 — SESSION CHECKPOINT
+
+## Later update — L3 workstream deactivated (15 December 2026)
+The user issued `/l3 deactive`. L3 is no longer an active supporting workstream or coordination mode. Do not run L3-specific workflows unless the user explicitly reactivates it. Preserve its historical score of 4/5 (80%) and evidence; L3-C04 remains unverified. This later instruction supersedes the earlier checkpoint statement that L3 mode was active for that session.
 Date: 15 December 2026
 Status: Session state saved at user's explicit stop instruction. No source-code changes or beta implementation were performed; programme-record checkpoint/task/recovery/master-record documentation was updated.
 
