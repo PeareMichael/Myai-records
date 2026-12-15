@@ -82,6 +82,16 @@ These tasks improve the ChatGPT-based development partnership. They do not retra
 
 G-13 is approved but does not automatically become the active development priority. Revisit it when selected through the Goal Selection Centre or when the user explicitly asks for a ChatGPT review. Lightweight transparency practices may be applied immediately without falsely marking G-13 complete or displacing G-03.
 
+## Added tasks for the merged five-goal sequence
+
+These tasks operationalise the newly consolidated goals without duplicating existing work. Existing T-011 covers G-02; T-029 to T-031 cover G-16; T-007 and T-008 cover the underlying Brain/conversation evaluation and flow.
+
+| ID | Task | Goal | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-033 | Define and build the minimum System Management Foundation for MyAi. | G-17 | Approved; pending | Inspect and reuse current Diagnostics, settings, module status and lifecycle code. Define management responsibilities and contracts; implement only the minimum needed for coherent configuration/status and controlled operations. Include permissions, error handling and tests. Do not introduce new Gradle modules or unapproved technologies. |
+| T-034 | Design, implement and verify the controlled Update File System. | G-18 | Approved; pending | Define package format, version/compatibility metadata, integrity/authenticity validation, preview, explicit user approval, safe apply boundaries, result reporting and recovery/rollback strategy. Keep Data Report and Update File distinct but interoperable. Preserve the current ChatGPT-mediated user-controlled transfer workflow; no direct cloud channel is implied. Obtain approval for security-sensitive design decisions before implementation. |
+| T-035 | Integrate and physically verify end-to-end message understanding and response on the target phone. | G-19, G-10 | Approved; pending | Build on T-007/T-008 and the G-16 minimum Brain baseline. Verify user text input, relevant generated response and multi-turn context on the Samsung Galaxy A14 5G. Record model/runtime, RAM/storage/performance, offline or connectivity requirements, failure behaviour and exact device/build evidence. Do not count scripted or placeholder replies as genuine understanding; clearly label constrained prototypes. |
+
 ## Future capability tasks — retain, do not treat as current blockers
 
 | ID | Task | Related goal | Status |
