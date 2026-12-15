@@ -79,3 +79,15 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - The above evidence does not establish physical installation, actual audible TTS, full on-device workflows or final beta acceptance.
 - Current APK application ID: `com.myai.app`; version name `0.2.0`, version code `2`; min SDK 26, target SDK 35. CI artifact download: `https://api.github.com/repos/PeareMichael/MyAi-source-code/actions/artifacts/16847105768/zip` (GitHub may require sign-in).
 - Physical-device smoke testing remains pending under T-004 and requires the user to install the artifact on the Galaxy A14 5G and report the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
+
+
+## Latest candidate evidence — 15 December 2026
+
+- Live source branch: `PeareMichael/myai-growing-mind` / `myai-2.0-v0.2-foundation`.
+- Source commit: `d12de1919c3bf01c94eee6a3d0747841103b35b8`.
+- GitHub Actions run #184 (ID `49509004110`) completed successfully. Android unit tests passed; debug APK build and artifact upload passed. The Android emulator startup/instrumentation step was **skipped** by the user-approved workflow configuration, so emulator tests are not claimed as passed.
+- APK artifact: `myai-2.0-debug`, artifact ID `16864645221`, 9,155,398 bytes; artifact ZIP digest `sha256:c73ed531cd4b7737ad857f8e6611cad1eb46d881a8d4b30ffa209f1138cc1af8`; expires 15 March 2027.
+- APK file SHA-256 (downloaded and extracted): `77995b53548d0ab5a03b20cfcf30ef0a766e2f4f407fc59219b8335a4634b7ae`.
+- Source build configuration identifies this candidate as version `0.2.2`, versionCode `4`, application ID `com.myai.app`.
+- The user confirmed the APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the Samsung Galaxy A14 5G remain unverified and are the next required acceptance action.
+- Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49509004110.
