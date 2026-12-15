@@ -152,3 +152,14 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - /priority remains review/reprioritisation only; it recommends but does not execute work.
 - /task, /sfd and /l3 remain separate selectable commands in /c; no concatenated command is to be created.
 - Updated COMMANDS.md, TASKS.md and DECISIONS.md to make this permanent.
+
+
+## 15 December 2026 — Independent L3 goal and visual progress reporting approved
+
+- User approved **L3-G01 — Establish Xperia L3 as a reliable GitHub-only MyAi development control centre** as a separate supporting goal.
+- Defined five equally weighted, evidence-based acceptance checks: authorised repository access, safe approved GitHub changes, commit/read-back verification, GitHub access to retained build/test outputs, and accurate physical-device handoff handling.
+- Set initial goal progress to 0/5 (0%) pending verification; progress is not inferred from plans or command definitions.
+- Approved standalone `/l3-progress` to show visual progress for the current L3-enabled chat session and overall L3-G01 goal progress, including completed, remaining, blocked and unverified work.
+- Session percentage must use explicitly tracked session work items; if no denominator exists, report not yet measurable.
+- The command is report-only. L3-G01 remains separate from the main programme Goal Line and Task Line and must not interfere with or slow active G-03 / M2.
+- Added the separate `L3_PROGRESS.md` ledger for goal evidence and session records.
