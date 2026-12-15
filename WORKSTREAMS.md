@@ -127,13 +127,17 @@ A stream's model can be implemented while its operational work remains pending. 
 
 **Required outputs:** the source-code change itself, a concise implementation summary, affected file paths, relevant commit reference, source-level validation actually performed, and any code limitations or handoff notes.
 
-**Operating procedure:**
-- Inspect the live source repository, branch and relevant source before editing.
-- Confirm the requested code change is within approved scope and follows the current architecture contracts.
-- Make the smallest coherent source-code change; avoid unrelated refactors.
-- Perform proportionate developer checks needed to catch obvious source/build issues, and state exactly what was run. TST owns test strategy, formal test execution/evidence and independent verification.
-- Inspect the resulting source and verify the committed code.
-- Hand the implementation and its exact commit/source reference to TST for testing where required; consult ARC when a contract or architecture clarification is needed.
+**Operating procedure — evidence-led source cycle:**
+
+1. **Inspect:** Confirm the authoritative source repository, branch and current commit. Read the exact file, function/class and surrounding call sites involved. Trace the observed behaviour to its cause before editing; distinguish a confirmed defect from a hypothesis.
+2. **Plan:** State the smallest intended change, affected files, existing behaviour that must be preserved, relevant dependencies and a concrete acceptance check. Confirm the change is within approved scope and current ARC contracts. If the fix requires a new architecture/product decision, stop and hand that question to ARC/COORD or the user rather than deciding inside SFD.
+3. **Implement:** Make the smallest coherent change that addresses the identified cause. Keep commits focused; avoid unrelated cleanup, speculative refactors and broad rewrites. Preserve stored user data and backward compatibility unless a change is explicitly approved.
+4. **Protect behaviour:** Inspect adjacent call sites and affected paths. Add or update focused regression coverage where appropriate, including relevant empty, malformed, boundary and error states. Do not remove or weaken existing tests merely to make a change pass.
+5. **Developer-check:** Run the smallest relevant source-level checks (for example, the focused unit-test target, compile/build task or static check) and broaden only when the change warrants it. Record the exact commands/tasks and actual results. A developer check or successful build is not formal test sign-off; TST owns test strategy, formal evidence and independent verification. Emulator tests remain skipped under the user's instruction.
+6. **Verify and commit:** Re-read the final diff and affected source after the change. Confirm only intended files changed, the committed content matches the inspected result, and identify the exact repository, branch and commit. Never claim a test, build or runtime check that was not actually run.
+7. **Handoff:** Give TST the exact commit and focused acceptance/regression checks where independent verification is required. Report changed files, cause, implementation, developer checks, known limitations and any unresolved risks. Consult ARC for contract/integration questions; SYS for in-app diagnostics/administration requirements; ADM for repository/record/release administration; COORD for cross-stream sequencing.
+
+For a read-only inspection or a tiny change, combine steps where practical, but retain the evidence, ownership and verification safeguards.
 
 **Explicit exclusions:** SFD does not own architecture or integration decisions (ARC), test planning/sign-off or independent verification (TST), programme priorities and cross-stream coordination (COORD), repository/workspace administration, records, backups or release management (ADM), or in-app administration and diagnostics requirements (SYS). SFD may read relevant records and repository metadata to perform source work, but that does not transfer their ownership to SFD.
 
