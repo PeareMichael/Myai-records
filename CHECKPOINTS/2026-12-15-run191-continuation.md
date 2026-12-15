@@ -1,6 +1,6 @@
 # MYAI 2.0 — CONTINUATION CHECKPOINT
 Date: 15 December 2026
-Status: G-03 remains active. Current APK run #184 is verified and downloaded by the user. Focused Orientation and Speech policy improvements are committed; CI run #191 is pending.
+Status: G-03 remains active. APK run #184 is verified and downloaded by the user. Focused Orientation and Speech policy improvements are committed; run #191 has passed unit tests and is building the APK.
 
 ## Current goal and sequence
 - Active goal: G-03 / M2 — Foundation Test Beta for Samsung Galaxy A14 5G (4 GB RAM baseline).
@@ -36,7 +36,7 @@ Status: G-03 remains active. Current APK run #184 is verified and downloaded by 
 ## Current CI validation
 - Workflow run #191, ID `49512901768`, URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49512901768.
 - Run head commit: `7772c0d1fb83ad9210329ce86eafafbc273bdd16`.
-- Latest observed state: Android unit tests in progress; no conclusion or artifact yet.
+- Latest observed state: Android unit tests passed; emulator instrumentation skipped as requested; debug APK build is in progress; upload is pending. No final run conclusion or new artifact is claimed yet.
 - Runs #186–#190 were cancelled as subsequent commits superseded them; run #191 is the consolidated validation.
 - Do not make further source-branch commits while #191 is running unless a real failure requires a fix.
 
