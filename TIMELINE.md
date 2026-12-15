@@ -188,3 +188,10 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Clarified that the 14 December 2026 user decision to prioritise a working test beta supersedes older records-only/source-work stop instructions and older sequences that made the full Source Code Map a prerequisite. Those entries remain preserved as dated history and are not current execution instructions.
 - Updated Source Inventory to distinguish the historical imported source snapshot and CI evidence from current live source state. No current source HEAD, build or device result is asserted by this reconciliation.
 - No Android source code, CI workflow, APK or release artifact was changed. All substantive record writes were fetched back and checked for consistency.
+
+
+## 15 December 2026 — T-005 automated test coverage verified complete
+- Inspected live `PeareMichael/MyAi-source-code` `main`; HEAD for successful CI run #32 is `1e6123af7664489695d4ef978c90eef5e37c9ec3`.
+- Confirmed `DiagnosticsReportFormatterTest.kt` covers required report fields, privacy disclosure and exclusion of memory/conversation-content fields after the formatter was isolated from Android `Context`.
+- GitHub Actions run #32 (`49469203354`) completed successfully. Unit-test step, debug APK build and APK artifact upload all passed.
+- Marked T-005 complete on the basis of the identified remaining deterministic report-contract gap being covered and the full CI workflow passing. Physical TTS and physical-device/end-to-end checks remain separate under T-004; no device test is claimed.
