@@ -210,5 +210,22 @@ G-20 is a standing recurring goal. T-037 is reopened only when the assistant ide
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
-| T-038 | Carry the integrated G-16 foundation directly into a complete, source-first MYAI 2.0 application build. | G-16; G-04; G-10–G-12; G-17–G-19 | Approved — sequenced after G-16; not started | Build the full app as integrated, maintainable source rather than a throwaway prototype. Use the approved finished-app end reference in GOALS.md: Brain, Memory, Personality, Orientation/Identity, Body/UI, Speech, Diagnostics/recovery and controlled updates. Work in small buildable increments; reuse current source; preserve existing behaviour and data formats; add focused automated tests and CI verification. Distinguish constrained prototypes from genuine capability. Keep device checks separate and awaiting the user's physical-device action; do not use an emulator. Ask after each major change whether the user wants a debug APK; do not build one unless explicitly requested. Record per-feature acceptance evidence and do not mark the full app complete until integrated behaviour is verified. |
+| T-038 | Carry the integrated G-16 foundation directly into a complete, source-first MYAI 2.0 application build. | G-16; G-04; G-10–G-12; G-17–G-19 | Approved — full-speed continuous execution; sequenced after G-16; not started | Build the full app as integrated, maintainable source rather than a throwaway prototype. Use the approved finished-app end reference in GOALS.md: Brain, Memory, Personality, Orientation/Identity, Body/UI, Speech, Diagnostics/recovery and controlled updates. Work in small buildable increments; reuse current source; preserve existing behaviour and data formats; add focused automated tests and CI verification. Distinguish constrained prototypes from genuine capability. Keep device checks separate and awaiting the user's physical-device action; do not use an emulator. Ask after each major change whether the user wants a debug APK; do not build one unless explicitly requested. Record per-feature acceptance evidence and do not mark the full app complete until integrated behaviour is verified. |
 
+
+
+## Full-speed execution instruction — approved 15 December 2026
+
+The user has explicitly instructed: **“Full speed everything until this goal is achieved.”** Apply this to the complete MYAI 2.0 application source-build objective (T-038), while preserving the approved G-03 → G-16 → T-038 dependency sequence.
+
+Execution mode:
+- Continue through all achievable development work without waiting for routine user prompts or asking permission for ordinary in-scope source edits, builds, automated tests, fixes and verification.
+- Choose the fastest practical route; avoid unnecessary planning, paperwork, repeated confirmations and idle pauses.
+- After each meaningful increment, inspect the result, run proportionate automated verification, fix failures where safe, and continue.
+- If one task is blocked, continue other independent, useful work rather than stopping the entire programme.
+- Stop and ask only for a genuine user decision/approval, required physical-device action, missing essential information, access/permission, or hard technical/safety boundary.
+- Preserve existing explicit constraints: no emulator testing; no debug APK build/provision unless the user explicitly says yes after being asked following a major change; no secrets in records; no unapproved security-sensitive implementation; no false completion claims.
+- Keep the source repository as the working implementation target and records repository as the authoritative roadmap.
+- Continue until the full application scope and integrated acceptance evidence in GOALS.md / T-038 are achieved, not merely until G-16 or a successful CI build.
+
+This is an execution-priority instruction, not permission to bypass safety, security approvals or user-only physical-device testing.
