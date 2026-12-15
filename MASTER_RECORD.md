@@ -234,3 +234,8 @@ The user clarified that the appearance for G-14 is taken from the old MYAI versi
 ## 18. Temporary goal G-15 — one-tap automated Quick Test (15 December 2026)
 The user requested a temporary quick-test objective with an approximately 15-minute delivery target and a temporary button inside the Android app. The button should run safe automated runtime checks in one tap and show pass/fail/skip results, reducing reliance on manual testing. Reuse the existing diagnostics capability where practical. Do not expose private conversation content or perform destructive checks. The in-app button cannot run Gradle/JUnit build-time tests; GitHub Actions remains responsible for unit tests and APK builds. The 15-minute target is an aim, not a guarantee of complete validation. G-15 supports G-03 and does not replace G-03, G-14 or other goals. Task T-027 tracks implementation and verification.
 
+
+
+## Future development ideas register — 15 December 2026
+
+A dedicated `FUTURE_DEVELOPMENT_IDEAS.md` register has been created. It preserves the proposed reusable MYAI in-app automated test engine, five test groups (app health, module, integration, functionality/regression, performance/stability), Quick Test/Full Test/Individual Test/Test History interfaces, PASS/FAIL/SKIP reporting, privacy and non-destructive safeguards, and the distinction between runtime checks and GitHub Actions/Gradle/JUnit or instrumentation tests. These are future ideas, not automatic implementation approval or active Task Line items. The temporary G-15 objective remains separately governed by its existing scope and priority.
