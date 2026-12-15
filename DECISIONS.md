@@ -308,3 +308,27 @@ G-03 remains the current active goal. This approval adds the goals but does not 
 - Keep current Personality work focused on stable character traits, preferences and approved bounded development. Do not use a Mood subsystem as a dependency for Personality.
 - Earlier approvals describing simulated moods/emotional states remain preserved as historical design direction, but are deferred and are not implementation scope now. This decision does not remove the future option; it changes timing and current G-16 acceptance scope.
 - Update G-16, T-029 and relevant architecture/acceptance documents to omit Mood. Do not change the current G-03 priority or claim any source code was changed by this decision.
+
+
+## Approved: collective programme reference name — MYAI Development Roadmap (15 December 2026)
+**Status: Approved by explicit user agreement (“Ok that perfect”).**
+
+- Use **MYAI Development Roadmap** as the collective name for the complete programme structure: Overall Vision, Major Milestones, Goals and Tasks.
+- **Roadmap** is the accepted short reference in conversation and commands/instructions.
+- The Goal Line remains the user-owned statement of desired outcomes in GOALS.md; the Task Line remains the practical execution plan in TASKS.md. The collective Roadmap name does not merge their ownership or change their authority.
+- Whenever the user says **“add to roadmap”**, interpret this as permission to assess the new item and place it in the logically correct part of the MYAI Development Roadmap: vision, milestone, goal, task, or future-development ideas. Choose the correct level rather than automatically creating a goal or task.
+- Preserve existing priorities, dependencies, IDs, approval boundaries and history. Do not promote an idea to an active goal/task or begin implementation unless the user's wording explicitly authorises that step. If the item is a proposal, label it accordingly.
+- Reassess linked goals, milestones and tasks whenever an approved roadmap change affects them; update relevant authoritative records and verify every write by reading it back.
+
+## Future Personality and system-design suggestions captured for roadmap review — 15 December 2026
+**Status: Approved to record as future development ideas / deferred design tasks; not active implementation approval.**
+
+Capture the following suggestions in FUTURE_DEVELOPMENT_IDEAS.md and the deferred Task Line:
+- Maintain clear, explicit separation and contracts between protected Identity, evolving Personality and Memory.
+- Make lasting Personality adaptation gradual, explainable, user-visible and user-controllable, with a practical ability to review, correct or reverse changes.
+- Establish evidence thresholds and provenance before experiences or feedback can influence lasting Personality or Learning changes; distinguish observed facts, subjective interpretations and imagined material.
+- Enforce hard boundaries: Personality and Learning must not override user instructions, safety, or protected Identity; Memory retrieval should not silently mutate other systems.
+- Create independent module tests plus cross-module/integration and regression tests for Identity, Personality and Memory, including continuity, permissions, unwanted-change prevention and recovery.
+- Keep Mood excluded from current work and G-16. Any future Mood subsystem remains optional and requires a fresh design review and explicit approval.
+
+These are future design directions to be refined when the relevant goals are scheduled. They do not change active G-03 priority, G-16 scope, or authorise current source changes.
