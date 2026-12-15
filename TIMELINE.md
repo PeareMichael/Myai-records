@@ -180,3 +180,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - G-03 remains the current active goal and must be completed first; G-16 is the next goal in sequence. The intermediate prototype is for integrated testing, not a finished full-feature release.
 - Added T-029 (define feature baselines and acceptance checks), T-030 (implement/integrate the minimal-feature test app), and T-031 (automated and target-device verification).
 - No source-code changes or implementation approval are implied by adding the goal. Existing goals and historical records are preserved.
+
+
+## 15 December 2026 — T-001 programme-record reconciliation completed
+- Reconciled the current-state wording across MASTER_RECORD.md, RECOVERY.md, SOURCE_INVENTORY.md, LIBRARY_RECONCILIATION.md, TASKS.md and this Timeline; created a current checkpoint at `CHECKPOINTS/2026-12-15-priority-continue.md`.
+- Confirmed G-03 / M2 as the active goal and G-16 as the approved next goal after G-03. T-002 remains an open user decision; T-005 remains in progress; T-004 remains pending physical-device action.
+- Clarified that the 14 December 2026 user decision to prioritise a working test beta supersedes older records-only/source-work stop instructions and older sequences that made the full Source Code Map a prerequisite. Those entries remain preserved as dated history and are not current execution instructions.
+- Updated Source Inventory to distinguish the historical imported source snapshot and CI evidence from current live source state. No current source HEAD, build or device result is asserted by this reconciliation.
+- No Android source code, CI workflow, APK or release artifact was changed. All substantive record writes were fetched back and checked for consistency.
