@@ -55,3 +55,7 @@ G-13 — ChatGPT capability, understanding and training — is approved under ne
 This does not retrain OpenAI's underlying GPT model or change model weights, expose hidden chain-of-thought/private system internals, or enable background work. G-13 is not the active goal automatically: G-03 / M2 remains active until the user selects another goal.
 
 Supporting tasks T-020 to T-024 are in TASKS.md. /chatgpt review is the review workflow; see COMMANDS.md. On resume, verify these records and maintain transparent reporting of intended, attempted, completed and verified work.
+
+
+## Latest saved session state — 15 December 2026
+The latest session checkpoint is `CHECKPOINTS/2026-12-15-session-stop-save.md`. Read it before continuing. The user invoked `/task/priority/continue` and then explicitly stopped the session to save state. T-001 (programme-record reconciliation) is now In progress; the audit was read-only and identified conflicts between current working-beta authority and older dated records-only instructions. No source-code changes were made in that session. Do not continue execution until the user gives the next instruction. T-002 remains awaiting the user's beta-scope decision. T-005 remains in progress; T-004 remains pending physical-device action. L3 remains active for this saved session, with L3-G01 at 4/5 (80%) and L3-C04 unverified. See the checkpoint for exact inspected blob SHAs and details.
