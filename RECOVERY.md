@@ -67,9 +67,5 @@ On every resume, recover meaningful conversation state as well as project state.
 The user wants a one-tap CONTINUE handoff broadly across meaningful MyAi workflows. At safe stopping points, show an in-message button submitting the exact full continuation command for that workflow in the same conversation, provided authorised work remains and no essential user input is needed. On re-entry, recover this checkpoint, inspect current live state and avoid repeating completed side effects. Never use the button to bypass a decision, approval, permission or physical-device action. Explain blockers instead. This is a user-triggered new turn, not background execution or a native pop-up. See the latest checkpoint and COMMANDS.md for the full behaviour contract.
 
 
-## Latest session closure — 15 December 2026
-The user requested to stop and pick up from the current point next time. The latest checkpoint is `CHECKPOINTS/2026-12-15-session-close.md`. G-03 remains active, T-001 remains In progress and is the next task when execution is authorised. L3 is deactivated. Do not begin work merely because the user invokes `/resume`; restore state and discuss first unless the user explicitly authorises execution.
-
-
 ## Current goal sequence — 15 December 2026
 G-03 / M2 remains the active goal: deliver the foundation test beta. G-16 is the approved next goal after G-03: an integrated test app with basic working versions of all major features. See `GOALS.md` for the full Goal Line and `TASKS.md` for the task dependencies. The old Goal 2 Source Code Map and the earlier records-only/source-work stop boundary are superseded as prerequisites by the user's 14 December 2026 working-beta priority change. Source inspection and implementation are authorised within G-03 and its approval boundaries. Do not use the archived Goal Model.
