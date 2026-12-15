@@ -175,3 +175,15 @@ G-16 is approved as the next goal to complete once the current G-03 foundation b
 | T-030 | Build and integrate the minimal-feature test app. | G-16 | Pending — after T-029 and G-03 | Reuse existing modules and preserve behaviour. Implement only the agreed minimum missing functionality, integrate all feature baselines in the existing single app/central-Core architecture, then build and test the integrated app. No new Gradle modules, migrations, new technologies or material architecture changes without explicit approval. |
 | T-031 | Verify the integrated G-16 test app on the target device. | G-16 | Pending — after T-030 | Run automated tests and a physical Samsung Galaxy A14 5G smoke test; verify each minimal feature independently and in an end-to-end flow. Record APK/commit, PASS/FAIL/WARN/SKIP results, limitations, memory/performance observations and device evidence. Do not claim physical testing until the user performs it and reports results. |
 
+
+## Deferred roadmap tasks — Personality, Identity, Memory and Learning (recorded 15 December 2026)
+
+These tasks capture future design and verification work arising from the user's request to retain the latest recommendations in the MYAI Development Roadmap. They are **deferred**, are not current blockers, and must not interrupt G-03 or change G-16 scope. Refine their acceptance criteria when the linked goals are scheduled.
+
+| ID | Task | Goal / milestone | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-032 | Define and verify explicit boundaries and contracts between protected Identity, evolving Personality and Memory. | G-05 / M5; G-12 / M6 | Deferred — future design | Specify ownership, read/write permissions, data provenance, change authority and permitted interactions. Verify that Personality/Learning cannot silently rewrite protected Identity and Memory retrieval does not mutate other modules. |
+| T-033 | Design user-controlled, gradual and explainable Personality adaptation with evidence thresholds. | G-05 / M5; G-11 / M4 | Deferred — future design | Define what evidence is sufficient to influence lasting changes; distinguish Fact, Experience, subjective interpretation and Imagination; provide user visibility, review, correction and reversal controls. No adaptation algorithm or implementation is approved yet. |
+| T-034 | Create independent and integration tests for Identity, Personality and Memory boundaries and continuity. | G-05 / M5; G-12 / M6 | Deferred — future verification | Test module behaviour independently and together, including permissions, continuity, regression, unwanted-change prevention, protected Identity and recovery. Define measurable acceptance criteria before implementation. |
+
+These tasks are future-readiness items only. They do not authorise current source changes, do not add Mood to G-16, and do not supersede existing task IDs or priorities.
