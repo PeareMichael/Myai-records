@@ -4,7 +4,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 
 ## Global commands
 - `/remember` — recover relevant project context and current checkpoint.
-- `/c` — open the Command Centre, showing the current command shortcuts and work controls. Include `/goal` as a selectable command with the description “Show programme goals and progress.”
+- `/c` — open the complete MYAI Command Directory inside the Command Centre. Display every registered command from this file, not merely a shortlist of common shortcuts. Group commands into clear sections; show each exact command and its short description; include standalone commands, workstream aliases, device/workflow controls, L3 commands and all multi-command shortcuts. Clearly mark inactive/deactivated configurations (including the current deactivated L3 workstream) without hiding their commands. Keep the display readable and selectable where supported. `/goal` must be included as a selectable command with the description “Show programme goals and progress.” When new commands are approved and added to this register, include them automatically in the full `/c` directory. Do not invent commands or omit registered ones.
 - `/next` — perform the next focused task.
 - `/continue` — repeat the task cycle until a genuine blocker, required user input/approval or capability limit occurs.
 - `/status` — concise current status.
