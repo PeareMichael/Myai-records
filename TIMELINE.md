@@ -271,3 +271,11 @@ The user instructed that all five discussed development areas be added as goals 
 - Rendered the full `/c` directory in the current ChatGPT conversation with one-tap buttons for every distinct command form, including inactive L3 commands clearly labelled deactivated.
 - Each button label and its action argument use the same command string. This is a structural mapping verification; the assistant cannot simulate host-level UI taps, so client click round-trip is not independently verified.
 - Recorded implementation and limits in `CHECKPOINTS/2026-12-15-command-directory-implementation.md`; updated TASKS.md, MASTER_RECORD.md and RECOVERY.md and read them back.
+
+
+## 15 December 2026 — Recurring MYAI Project Maintenance approved
+
+- User instructed that the Project Maintenance System should be a recurring goal, carried out whenever the assistant judges it necessary/useful rather than as a one-off or fixed-calendar task.
+- Promoted RS-009 to approved supporting goal G-20 and recurring task T-037. Maintenance cycles are triggered by meaningful source/build/dependency/security/release/technical-debt/record-consistency conditions, and closed with dated evidence-based reports.
+- G-20 supports the programme without displacing active G-03 or next goal G-16. No background monitoring is implied; assessments happen during active work and relevant checkpoints.
+- Destructive cleanup, behaviour-changing edits, dependency/tool upgrades and material architecture changes remain approval-gated. Proposed `/maint*` commands remain inactive. Emulator startup/instrumentation tests remain skipped unless the user changes that instruction.
