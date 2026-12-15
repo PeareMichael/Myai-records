@@ -4,6 +4,14 @@ Last reviewed: 15 December 2026 — run #191 unit tests passed; debug APK build 
 
 This is the assistant-maintained execution roadmap for the user-owned Goal Line and major milestone roadmap in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes a goal or milestone, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs and milestone IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
 
+## G-13 — ChatGPT collaboration and command interface
+
+This approved workflow task is sequenced after operational completion of the six specialist workstreams. It does not alter G-03, G-16 or the active app-development priority.
+
+| ID | Task | Goal | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-035 | Complete the six specialist workstreams, then implement and verify the full MYAI command button directory in the ChatGPT collaboration interface. | G-13 | In progress — roadmap entry added; COORD operational baseline completed; ARC next | Complete operational work in the approved sequence: ARC, TST, ADM, SYS (SFD is user-confirmed finished; COORD baseline is recorded). Then reconcile the authoritative command register and `/c` Command Centre so every registered active, standalone, alias, workflow, multi-command and inactive/deactivated command is represented with its exact command, short description and matching one-tap button where supported. Preserve existing command behaviour and approval boundaries. Do not hide inactive commands; label their status. Verify the unique command count against the register, test that every displayed button submits the exact command shown, and read back all changed records. Record platform limits honestly: these are in-message conversational buttons, not native ChatGPT settings or persistent application controls. |
+
 ## Current goal being advanced
 
 **M2 / G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line and major milestones.
