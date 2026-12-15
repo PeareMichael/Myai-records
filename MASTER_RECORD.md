@@ -63,7 +63,7 @@ The current major milestone sequence is:
 8. **M8 — Secure connected operation:** future user-controlled direct report/update communication; current workflow remains ChatGPT-mediated.
 9. **M9 — MyAi development ecosystem:** parked exploration of a purpose-built development environment.
 
-The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. G-16 is the approved next programme goal after G-03: an integrated test app with basic working versions of all major features. The exact acceptance boundary for G-03 remains awaiting the user's decision in T-002. Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
+The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. G-16 is the approved next programme goal after G-03: an integrated test app with basic working versions of all major features. The G-03 acceptance boundary was approved on 15 December 2026: Foundation Test Beta (verified Orientation, Memory, Diagnostics and Speech); genuine AI conversation/offline Brain is not required for G-03 acceptance. T-003 now defines the detailed checklist. Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
 
 ## 5. Development and governance rules
 
