@@ -41,3 +41,11 @@
 - Buttons are conversational controls rendered in a ChatGPT response, not persistent native ChatGPT settings or Android controls.
 - They can start a new turn only when the user taps them and the interface renders them successfully.
 - They cannot execute while the conversation is idle, continue in the background, or recover a hard platform termination that occurs before the button is displayed.
+
+## Direct downloadable-file button rule — approved 15 December 2026
+
+- When a downloadable artifact is available through an accessible connector or file workflow, prefer retrieving the actual artifact and, where practical, extracting the required deliverable (for example, the APK from a GitHub Actions ZIP) so the user receives a direct file-download button rather than being sent to a repository or Actions page.
+- The button should open the exact verified file path or download URL for the extracted/downloadable deliverable. For a file created or materialized in the active session at a confirmed path, use that exact path; never guess, reconstruct, rename or reuse an unverified/stale path.
+- For APK delivery, verify that the extracted file is an APK (for example, confirm the .apk file exists and is a valid Android package) before presenting it as the APK. Do not present the ZIP archive as though it were the installable APK.
+- If direct retrieval/extraction is unavailable, fails, or the file link is temporary/expired, fall back to the best verified download page or explain the limitation. If using a GitHub Actions page, identify the exact run and artifact and explain where to select it; do not call that a direct download.
+- Prefer the direct downloadable-file button in future responses whenever a verified file is available. The button must open the actual file, not merely repeat a link to the page where the artifact was built.
