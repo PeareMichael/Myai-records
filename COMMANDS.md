@@ -4,6 +4,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 
 ## Global commands
 - `/remember` — recover relevant project context and current checkpoint.
+- `/c` — open the Command Centre, showing the current command shortcuts and work controls. Include `/goal` as a selectable command with the description “Show programme goals and progress.”
 - `/next` — perform the next focused task.
 - `/continue` — repeat the task cycle until a genuine blocker, required user input/approval or capability limit occurs.
 - `/status` — concise current status.
