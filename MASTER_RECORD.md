@@ -13,7 +13,7 @@ This repository, `PeareMichael/Myai-records`, is the authoritative home for curr
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-Latest session checkpoint: [15 December 2026 stop/save](CHECKPOINTS/2026-12-15-session-stop-save.md). T-001 programme-record reconciliation is in progress; see TASKS.md and RECOVERY.md.
+Latest session checkpoint: [15 December 2026 stop/save](CHECKPOINTS/2026-12-15-session-stop-save.md). T-001 programme-record reconciliation is in progress; see TASKS.md and RECOVERY.md. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
 
 ## 2. Current primary goal — working test beta app
 
