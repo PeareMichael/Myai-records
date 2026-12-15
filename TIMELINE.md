@@ -245,3 +245,12 @@ The user instructed that all five discussed development areas be added as goals 
 - Approved sections: Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications.
 - Defined Notifications as a persistent in-project message board in `NOTIFICATIONS.md`, with unique IDs, author/date/content, optional Roadmap reference, unread/read/archived status, view/leave/mark-read/archive actions and read-back verification.
 - Added `/r` to `COMMANDS.md`; updated the decision and programme records. Section navigation does not change priority, approve suggestions or start work. This does not create push notifications or background delivery.
+
+
+## 15 December 2026 — Specialist workstream operational baselines and administration reconciliation
+
+- ARC inspected the live `PeareMichael/MyAi-source-code` main branch at commit `1e6123af7664489695d4ef978c90eef5e37c9ec3` and recorded the current G-03 architecture baseline, boundaries, data flow, integration order and risks in `CHECKPOINTS/2026-12-15-arc-architecture-baseline.md`. No G-03 architecture blocker was identified; no source changes or new architecture decisions were made.
+- TST inspected live GitHub Actions run #191 (ID `49512901768`) for source commit `7772c0d1fb83ad9210329ce86eafafbc273bdd16`: unit tests, debug APK build and artifact upload passed; emulator startup/instrumentation was skipped as instructed. The evidence/requirement traceability and remaining physical-device gaps are recorded in `CHECKPOINTS/2026-12-15-tst-evidence-assessment.md`.
+- ADM reconciled stale run #191 status in TASKS.md, updated BETA_ACCEPTANCE.md and RECOVERY.md, and corrected COMMANDS.md's contradictory L3 status to DEACTIVATED in line with MASTER_RECORD.md and the user's explicit instruction. L3 commands and historical evidence were preserved; no L3 workflow was activated.
+- The newer run #191 artifact (ID `16863779843`) is recorded as available, but the user-confirmed download is still the older run #184 artifact. Download/installation of run #191 and all physical Galaxy A14 checks remain outstanding.
+- ARC, TST and ADM operational baselines are completed. SYS is the next specialist workstream. The G-13 T-035 command-button implementation and verification remain outstanding; G-03 remains the active programme goal.
