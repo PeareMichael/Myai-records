@@ -74,7 +74,8 @@ A feature is not accepted merely because its screen, status label or code exists
 These remain future programme work; G-16 is the approved next goal after G-03.
 
 ## Current evidence state at checklist creation
-- CI run #32 was previously recorded as passing Android unit tests, debug APK build and artifact upload at source commit `1e6123af7664489695d4ef978c90eef5e37c9ec3`.
+- CI run #32 (run ID `49469203354`) passed Android unit tests, debug APK build and artifact upload at source commit `1e6123af7664489695d4ef978c90eef5e37c9ec3`. The uploaded artifact is `myai-2.0-debug` (artifact ID `16847105768`, 9,117,458 bytes; SHA-256 `6826bdfe1ee4fd8df3cef1e3a51dd1f21640fec608f0b9b4f92170a0fd547590`; expiry 15 March 2027).
 - Existing source inspection confirms implementations for Orientation, local Memory, Diagnostics report generation and Android TextToSpeech output, plus focused unit tests.
 - The above evidence does not establish physical installation, actual audible TTS, full on-device workflows or final beta acceptance.
-- Physical-device smoke testing remains pending under T-004. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
+- Current APK application ID: `com.myai.app`; version name `0.2.0`, version code `2`; min SDK 26, target SDK 35. CI artifact download: `https://api.github.com/repos/PeareMichael/MyAi-source-code/actions/artifacts/16847105768/zip` (GitHub may require sign-in).
+- Physical-device smoke testing remains pending under T-004 and requires the user to install the artifact on the Galaxy A14 5G and report the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
