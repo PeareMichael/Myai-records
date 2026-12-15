@@ -258,3 +258,9 @@ T-001 reconciled the current programme authority across the Master Record, Recov
 
 ## Approved merged five-goal development sequence — 15 December 2026
 The user approved consolidating the discussed development steps into five non-duplicative goals: G-02 Source Code Map (existing, supporting/deferred); G-16 integrated minimal-feature test app (existing, next after G-03); G-17 System Management Foundation (new); G-18 controlled Update File System (new); and G-19 physical-phone message understanding and response with multi-turn context (new, extending G-10). G-03 remains active. The new goals do not change current priority or authorise implementation beyond existing approval boundaries. See GOALS.md, TASKS.md and DECISIONS.md.
+
+## Interactive Roadmap Centre — `/r` (approved 15 December 2026)
+
+The user approved a Roadmap Centre opened by `/r`, styled like the `/c` Command Centre. Its selectable sections are Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications. Navigation is read/review only and cannot silently change priorities, approve proposals or begin implementation.
+
+Notifications is a persistent in-project message board stored in `NOTIFICATIONS.md`. Messages have unique IDs, date, author, exact content, optional Roadmap reference and unread/read/archived status. The user may leave messages; assistant-authored messages require an explicit request. Preserve history, verify writes by read-back, and do not imply push delivery, external notification or background monitoring.
