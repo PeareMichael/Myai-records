@@ -30,7 +30,7 @@ The workstream model governs how MYAI work is performed. It does not create new 
 | ARC | Defined and implemented | Operational baseline completed for G-03 — architecture baseline and boundaries verified | Current live source architecture, interfaces, data flow, integration order and risks recorded in CHECKPOINTS/2026-12-15-arc-architecture-baseline.md; no G-03 architecture blocker identified. |
 | TST | Defined and implemented | Operational evidence-assessment baseline completed for G-03 | Requirement-to-test traceability and run #191 evidence assessment recorded in CHECKPOINTS/2026-12-15-tst-evidence-assessment.md; physical-device acceptance remains outstanding. |
 | ADM | Defined and implemented | Operational administration baseline completed | Run #191 and L3 status discrepancies reconciled; recovery and acceptance records updated and read-back verified in CHECKPOINTS/2026-12-15-adm-administration-baseline.md. |
-| SYS | Defined and implemented | Pending operational completion | In-app administration boundary and deliverables are now specified. |
+| SYS | Defined and implemented | Operational requirements baseline completed for G-03 | In-app status, diagnostics, recovery, privacy and acceptance boundaries documented; corrupted-Memory status inconsistency handed to T-032 in CHECKPOINTS/2026-12-15-sys-in-app-administration-baseline.md. |
 
 “Model defined and implemented” means the operating model is documented here; it does not mean the stream's operational deliverables have been completed. SFD's finished status is based on the user's confirmation, not a new independent audit. Do not infer completion from a plan, command, document or successful CI run alone.
 
