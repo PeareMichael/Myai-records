@@ -169,3 +169,13 @@ This improves the MyAi-specific workflow. It does not retrain OpenAI's underlyin
 
 ### Command menu clarification — 14 December 2026
 The user clarified that the workflow components must not be saved or presented as one long command. Keep `/task`, `/sfd` and `/l3` as separate, independently selectable commands/configurations in the `/c` Command Centre. They may be applied together as separate workflow layers: task selection, Source-First Development, and Xperia L3 GitHub-only restrictions. Do not create or display a concatenated slash-command entry. This changes command presentation and invocation only; it does not change the approved GitHub-only rules, verification requirements, physical-device boundary or approval constraints.
+
+## Approved: configuration-aware priority and L3-aware Task Line — 15 December 2026
+**Status: Approved by explicit user instruction ("Ok good save all changes as permanent").**
+
+- /priority must reassess the single existing Task Line against the current Goal Line and every separately activated workflow configuration.
+- When /l3 is active, reprioritise toward work that can be completed through authorised GitHub access without routine file transfers, while retaining physical-device tasks as awaiting user/device action and preserving incompatible tasks for later or another execution mode.
+- L3 affects practical execution route, readiness and task order; it does not change the user's overall goals, remove tasks, relax approval boundaries or authorise destructive changes.
+- /priority is review/reprioritisation only; it recommends the next task but does not execute it.
+- /task, /sfd and /l3 remain separate, independently selectable /c menu commands. No concatenated command is to be created.
+- The Task Line remains the single authoritative task list. Preserve IDs, history, goal links, blockers and acceptance evidence when updating it.
