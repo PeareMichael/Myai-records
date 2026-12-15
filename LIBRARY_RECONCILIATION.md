@@ -1,6 +1,6 @@
 # MYAI 2.0 — LIBRARY RECORD RECONCILIATION
 
-Last checked: 14 December 2026
+Last checked: 15 December 2026
 Purpose: identify preserved Library records, distinguish durable decisions from stale technical snapshots, and prevent old files from being mistaken for current authority.
 
 ## Current authority
@@ -38,14 +38,17 @@ The current GitHub Master Record retains the durable requirements from the Libra
 - Beta 1 acceptance requires genuine offline inference, persistence, memory, orientation, learning/recall, truthful diagnostics and measured performance on the 4 GB baseline.
 - The seven product milestones and six peer workstreams remain retained.
 
-## Current goal sequence
+## Historical goal sequence — superseded 14 December 2026
 
-1. Complete the MyAi 2.0 Records Foundation — current.
-2. Develop the MyAi 2.0 Source Code Map.
-3. Get the MyAi 2.0 app testable.
-4. Resume MyAi 2.0 development.
+The four-step sequence above was the earlier plan and is preserved here as historical Library reconciliation context. It is not the current execution order. The user subsequently changed the active priority to G-03 / M2: build a working, installable and testable MyAi 2.0 beta. The Records Foundation is complete; full Source Code Map and architecture documentation are deferred supporting work, not prerequisites.
 
-All other retained goals remain in place. Goal 2 must use the preserved Maps Register as a design/governance reference but inspect the live source repository afresh. No source-code work begins during Goal 1; after Goal 1, report and wait for the user's direction.
+## Current goal sequence — authoritative live Goal Line
+
+1. **G-03 / M2 — Current:** complete the foundation test beta on Samsung Galaxy A14 5G (4 GB RAM baseline), with scope still subject to the user's T-002 decision and evidence-based acceptance criteria.
+2. **G-16 — Next:** build an integrated test app with basic, genuinely working versions of Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech and Diagnostics/Recovery.
+3. Continue the retained broader product goals in the order and status recorded in `GOALS.md`.
+
+`GOALS.md` is the authoritative current goal order and `TASKS.md` is the execution roadmap. The preserved Maps Register remains a design/governance reference; create a fresh source map only when useful or required by a concrete blocker. The earlier records-only/source-work stop boundary is superseded by the 14 December G-03 priority change. Source work is authorised within G-03's scope and approval boundaries. Preserve historical Library files and backups unchanged.
 
 ## Verification and limitations
 
