@@ -21,7 +21,7 @@ Major milestones:
 9. M9 — MyAi development ecosystem (G-09, parked).
 10. M10 — ChatGPT capability, understanding and training (G-13, approved supporting goal).
 
-G-02 Source Code Map is deferred supporting work, not a prerequisite gate. G-03 remains the current active goal. The exact beta acceptance boundary is still awaiting the user's decision in T-002.
+G-02 Source Code Map is deferred supporting work, not a prerequisite gate. G-03 remains the current active goal. The G-03 beta acceptance boundary is approved: Foundation Test Beta (Orientation, Memory, Diagnostics and Speech); genuine AI conversation/offline Brain is not required for G-03 acceptance. T-003 is now the next task to define the detailed acceptance checklist.
 
 The user explicitly changed the immediate priority on 14 December 2026. Full architecture completion and the Source Code Map are no longer prerequisites to implementation. Preserve approved decisions and useful design work, but do only what is needed to deliver a practical beta. The older Goal Model is archived separately and must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 
