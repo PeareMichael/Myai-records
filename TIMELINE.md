@@ -209,3 +209,7 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Inspected the current `PeareMichael/MyAi-source-code` main-branch implementation and focused tests for Orientation persistence, Memory storage/export/delete, Speech TextToSpeech lifecycle, Diagnostics report formatting/privacy and the Compose navigation flow.
 - Created `BETA_ACCEPTANCE.md` with observable functional checks, separate CI and physical-device evidence requirements, and explicit exclusions (genuine AI/offline Brain and speech recognition are not part of G-03 acceptance).
 - T-003 is complete as a checklist-definition task. This does not mean the listed functional checks have passed. Physical Galaxy A14 5G installation, persistence/workflow checks, audible TTS and on-device report inspection remain pending under T-004.
+
+
+## 15 December 2026 — merged five-goal development sequence approved
+The user instructed that all five discussed development areas be added as goals and merged into one coherent sequence. Existing G-02 (Source Code Map) and G-16 (integrated minimal-feature test app) were reused; new goals G-17 (System Management Foundation), G-18 (controlled Update File System) and G-19 (physical-phone message understanding and response) were added. G-03 remains active and G-16 remains next after G-03. See GOALS.md, TASKS.md and DECISIONS.md.
