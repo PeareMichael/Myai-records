@@ -69,3 +69,7 @@ The user wants a one-tap CONTINUE handoff broadly across meaningful MyAi workflo
 
 ## Current goal sequence — 15 December 2026
 G-03 / M2 remains the active goal: deliver the foundation test beta. G-16 is the approved next goal after G-03: an integrated test app with basic working versions of all major features. See `GOALS.md` for the full Goal Line and `TASKS.md` for the task dependencies. The old Goal 2 Source Code Map and the earlier records-only/source-work stop boundary are superseded as prerequisites by the user's 14 December 2026 working-beta priority change. Source inspection and implementation are authorised within G-03 and its approval boundaries. Do not use the archived Goal Model.
+
+
+## Approved merged five-goal development sequence — 15 December 2026
+The consolidated sequence is G-02 Source Code Map (supporting/deferred), G-16 integrated minimal-feature test app (next after G-03), G-17 System Management Foundation, G-18 controlled Update File System, and G-19 physical-phone message understanding/response with multi-turn context (extends G-10). G-03 remains the active goal. Consult GOALS.md and TASKS.md for definitions and dependencies. Do not promote G-02 over the current focus or claim G-19 complete without physical Samsung Galaxy A14 5G evidence.
