@@ -54,3 +54,9 @@ The following files were independently fetched from branch `main` after their fi
 - T-002 completed and verified in the decision, goal, task, master, recovery and timeline records.
 - T-003 completed as a checklist-definition task. `BETA_ACCEPTANCE.md` records observable checks and separates automated/CI evidence from physical-device evidence. The existence of source implementations/tests is not equivalent to functional acceptance.
 - Next priority is T-004 physical target-device smoke test on Samsung Galaxy A14 5G, with actual audible TTS, persistence and diagnostics export checks. T-027 Quick Test/Data Report integration remains pending.
+
+
+## 15 December 2026 — /test preparation and physical-device handoff
+- Rechecked latest source CI: run #32 / ID `49469203354` passed unit tests, debug APK build and artifact upload at commit `1e6123af7664489695d4ef978c90eef5e37c9ec3`.
+- APK artifact `myai-2.0-debug`, ID `16847105768`, SHA-256 `6826bdfe1ee4fd8df3cef1e3a51dd1f21640fec608f0b9b4f92170a0fd547590`, expiry 15 March 2027. App ID `com.myai.app`, version `0.2.0` (versionCode 2).
+- `/test` has prepared the manual smoke-test handoff. T-004 is now explicitly awaiting user physical-device action: install this exact APK on Samsung Galaxy A14 5G and report results against `BETA_ACCEPTANCE.md`. No physical-device test has been claimed.
