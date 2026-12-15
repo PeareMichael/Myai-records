@@ -213,3 +213,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 
 ## 15 December 2026 — merged five-goal development sequence approved
 The user instructed that all five discussed development areas be added as goals and merged into one coherent sequence. Existing G-02 (Source Code Map) and G-16 (integrated minimal-feature test app) were reused; new goals G-17 (System Management Foundation), G-18 (controlled Update File System) and G-19 (physical-phone message understanding and response) were added. G-03 remains active and G-16 remains next after G-03. See GOALS.md, TASKS.md and DECISIONS.md.
+
+
+## 15 December 2026 — Mood deferred to future development
+- User agreed to leave Mood out of current development and revisit it in the future.
+- Mood is excluded from current source implementation and from the G-16 integrated minimal-feature test app. Do not add Mood fields, provider, transitions, triggers, persistence or UI now.
+- Keep the architecture extensible so Mood may be designed later as an optional separate subsystem, requiring a fresh review and explicit approval.
+- Current Personality work proceeds without a Mood subsystem. Earlier Mood-related approvals remain in historical records as deferred future design direction, not current implementation authority.
+- Updated DECISIONS.md, GOALS.md and TASKS.md to align G-16 and T-029. No application source code was changed.
