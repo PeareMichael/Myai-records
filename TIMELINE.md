@@ -172,3 +172,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Keep the scope practical for active G-03 working-beta delivery. Full architecture documentation and a fresh Source Code Map are not prerequisite gates; T-002 remains an open beta-scope decision.
 - Preserve the approved single-app/central-Core/six-module-package strategy. Material new design decisions, separate Gradle modules, migrations or new technologies require explicit approval.
 - Registered in `COMMANDS.md`; added supporting task T-028 to `TASKS.md`. The existing `/arc` workstream alias remains separate.
+
+
+## 15 December 2026 — Approved G-16: integrated minimal-feature test app
+- User requested a new goal to build a test app with basic minimal versions of all features and explicitly made it the next goal to complete.
+- Added G-16: after the current G-03 foundation beta, build one installable app with genuinely exercisable minimum baselines for Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery.
+- G-03 remains the current active goal and must be completed first; G-16 is the next goal in sequence. The intermediate prototype is for integrated testing, not a finished full-feature release.
+- Added T-029 (define feature baselines and acceptance checks), T-030 (implement/integrate the minimal-feature test app), and T-031 (automated and target-device verification).
+- No source-code changes or implementation approval are implied by adding the goal. Existing goals and historical records are preserved.
