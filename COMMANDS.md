@@ -103,6 +103,7 @@ This section groups the L3 operating mode, recovery command, progress report and
 
 
 ## Universal conversation continuity and one-tap continuation — user clarification, 15 December 2026
+- Exact preserved user instruction: “Wait we need to tlk firist” — stop execution and talk first.
 - For every meaningful MyAi work session, preserve a complete handover, not just code and task status. Capture current goal/task/subtask, progress and evidence, active workflow modes and device constraints, relevant conversation context, explicit user instructions/corrections/decisions/preferences, assistant-behaviour feedback, repositories/branches/files/commits, changes and verification, failures and attempted fixes, open decisions/approvals, blockers, exact next safe action and the exact continuation command.
 - Record important conversational statements when they change how work must proceed. Examples: “wait, we need to talk first” means stop execution and discuss; a newer stop instruction overrides an earlier continue instruction. Do not turn a request to save the conversation into permission to continue implementation.
 - At a safe stopping point or interruption, when further authorised work remains and ChatGPT can render a response, provide a prominent one-tap **CONTINUE** button that submits the complete continuation command for the active workflow as a new message in the same conversation. The button must resume from the latest authoritative checkpoint, inspect live state first, skip already completed actions and avoid duplicate commits or side effects.
