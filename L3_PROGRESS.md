@@ -101,3 +101,10 @@ No L3 session progress entries recorded yet.
 **Status:** Parked / not started — record only. No implementation or app installation authorised by this entry.
 
 **Isolation rule:** This is an optional supporting sub-goal only. It does not change L3's existing task line, priorities, commands, device constraints, acceptance checks, current work, or the main MyAi programme. It does not affect L3-G01's 5-check progress calculation or any other progress percentage. Resume only when the user explicitly asks to work on this sub-goal.
+
+
+### 15 December 2026 — run #23 verification and event-log hardening continuation
+- Confirmed workflow run #23 (ID 49431547910) completed successfully for commit c269cec6a5918714c385d96e0a94d1f76b7b25ad. Android unit tests, debug APK build and artifact upload all passed. The uploaded artifact is ID 16830131111, 9,112,050 bytes, expires 15 March 2027; it remains an expiring Actions artifact and does not satisfy durable-output acceptance for L3-C04.
+- Reviewed existing SpeechController and SpeechLifecycleState implementation. Five state-machine regression tests already cover initialisation success/failure, start/completion, error, shutdown and ignored late callbacks. This is automated state-machine coverage, not a substitute for real Android TTS engine/device verification.
+- Identified a privacy hardening gap: AppEventLogger sanitised persisted legacy entries at startup but did not re-sanitise file contents before later rewrites. Updated it to sanitise retained disk entries on every record operation and added regression coverage for file contents changed after logger initialisation. Commits 60ff0f22f143a37e4074109e2ebbf0b44b18aced, 58dceb43cb1fc500f05789f16ad4862681795d7e and fixture correction d73d74674bc6a7b7ba4ce8203fe72232d34034b5. Both changed files fetched back and checked; CI runs #28 and #29 are pending at this checkpoint.
+- T-005 remains in progress pending latest CI and DiagnosticsReportBuilder field-accuracy review. T-004 remains awaiting physical-device action. L3-C04 remains unverified because current APK outputs are still expiring Actions artifacts.
