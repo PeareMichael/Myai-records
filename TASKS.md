@@ -8,15 +8,15 @@ This is the assistant-maintained execution roadmap for the user-owned Goal Line 
 
 **M2 / G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line and major milestones.
 
-The current G-03 scope remains the foundation test beta and its acceptance criteria must be recorded before beta acceptance. The user has approved G-16 as the next programme goal after G-03: an integrated test app with basic working versions of every major feature. G-16 does not replace the current G-03 work. T-002 is the next required user decision; T-005 can continue within its approved scope while that decision is pending.
+The user approved the **Foundation Test Beta** as the G-03 acceptance target on 15 December 2026. Scope: installable foundation with verified Orientation, Memory, Diagnostics and Speech; genuine AI conversation/offline Brain is not a G-03 acceptance requirement. The user has approved G-16 as the next programme goal after G-03: an integrated test app with basic working versions of every major feature. G-16 does not replace the current G-03 work.
 
 ## Priority 1 — Programme baseline and scope
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
 | T-001 | Reconcile current programme records so Master Record, Recovery, Source Inventory, Library Reconciliation, Timeline and latest checkpoint agree with the active working-beta priority. Preserve historical decisions and label superseded instructions; do not erase history. | G-03 | Completed — read-back verified | Updated and verified current-state wording and checkpoint pointers across the authoritative records. Older records-only/source-work stop instructions and obsolete goal sequences remain preserved as dated history but are clearly superseded. See CHECKPOINTS/2026-12-15-priority-continue.md. |
-| T-002 | Decide and record the acceptance-level distinction between a **Foundation test beta** (installable foundation with verified Orientation, Memory, Diagnostics and Speech) and **MyAi Beta 1** (a functioning assistant with genuine offline AI conversation and the agreed broader capabilities). | G-03 | Awaiting user decision | Obtain explicit user agreement or revised direction; then update Decision Register, Master Record and acceptance checklist. |
-| T-003 | Define the minimum acceptance scope and release criteria for the next testable beta, based on existing implementation and the user's decision in T-002. | G-03 | Blocked by T-002 | Produce a concise, testable feature checklist; distinguish implemented, incomplete and future capabilities. |
+| T-002 | Decide and record the acceptance-level distinction between a **Foundation test beta** (installable foundation with verified Orientation, Memory, Diagnostics and Speech) and **MyAi Beta 1** (a functioning assistant with genuine offline AI conversation and the agreed broader capabilities). | G-03 | Completed — user approved Foundation Test Beta (15 Dec 2026) | Decision recorded in DECISIONS.md, Master Record, Goals and Timeline; detailed acceptance criteria move to T-003. |
+| T-003 | Define the minimum acceptance scope and release criteria for the next testable beta, based on existing implementation and the user's decision in T-002. | G-03 | Ready — T-002 decision received | Produce a concise, testable feature checklist for Orientation, Memory, Diagnostics and Speech; distinguish implemented, incomplete and future capabilities. Exclude genuine AI conversation/offline Brain from G-03 acceptance. |
 
 ## Priority 1 — Temporary one-tap automated quick test (G-15)
 
