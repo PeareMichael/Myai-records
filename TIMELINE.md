@@ -254,3 +254,11 @@ The user instructed that all five discussed development areas be added as goals 
 - ADM reconciled stale run #191 status in TASKS.md, updated BETA_ACCEPTANCE.md and RECOVERY.md, and corrected COMMANDS.md's contradictory L3 status to DEACTIVATED in line with MASTER_RECORD.md and the user's explicit instruction. L3 commands and historical evidence were preserved; no L3 workflow was activated.
 - The newer run #191 artifact (ID `16863779843`) is recorded as available, but the user-confirmed download is still the older run #184 artifact. Download/installation of run #191 and all physical Galaxy A14 checks remain outstanding.
 - ARC, TST and ADM operational baselines are completed. SYS is the next specialist workstream. The G-13 T-035 command-button implementation and verification remain outstanding; G-03 remains the active programme goal.
+
+
+## 15 December 2026 — SYS in-app administration baseline completed
+
+- SYS inspected the current G-03 app's Diagnostics/System Check, automated diagnostic runner, Data Report, capability status and startup recovery flows read-only.
+- Recorded existing in-app status semantics, diagnostic/test capabilities, privacy exclusions, explicit user export, startup recovery behaviour and acceptance boundaries in `CHECKPOINTS/2026-12-15-sys-in-app-administration-baseline.md`.
+- Identified a concrete status inconsistency: the Diagnostics screen displays a Memory count of zero when stored JSON is malformed, while the Data Report correctly labels the count unavailable. Added a focused correction and verification requirement to existing T-032; SFD owns the source fix and TST independent retest. No source code was changed in this SYS pass.
+- All six specialist workstreams now have operational baselines: SFD user-confirmed finished; COORD, ARC, TST, ADM and SYS documented and verified. T-035's remaining work is the full `/c` command-directory reconciliation and button verification.
