@@ -99,3 +99,21 @@ The work includes:
 **Boundaries:** This improves the MyAi-specific ChatGPT workflow. It cannot retrain OpenAI's underlying GPT model, change model weights, expose hidden chain-of-thought or private system instructions, guarantee perfect future behaviour, or run background work.
 
 **Acceptance evidence:** a capability/limitations guide, action-transparency checklist, repeatable performance review, and documented improvements based on actual results.
+
+
+## Independent supporting goal — Xperia L3 development control centre
+
+**Goal ID: L3-G01 — Establish Xperia L3 as a reliable GitHub-only MyAi development control centre.**
+
+**Desired outcome:** Enable the user to supervise and complete MyAi development work that can practically be carried out through authorised GitHub access from the Xperia L3, without routine file transfers. This is a small, independent supporting goal. It does not replace, reorder or slow the active MyAi programme goal G-03 / M2, and it must not create a competing programme priority or second main Task Line.
+
+**Five equally weighted acceptance checks (20% each):**
+1. **Repository access:** demonstrate reliable read/inspection of the authorised MyAi repositories.
+2. **Approved GitHub changes:** demonstrate safe execution of explicitly approved changes within the correct repository and branch.
+3. **Commit and read-back verification:** demonstrate durable commits and fetch/read-back verification of changed records or source.
+4. **Build/test output access:** demonstrate access to required build/test outputs through GitHub (repository or release), without relying solely on expiring CI artifacts.
+5. **Physical-device handoff handling:** consistently identify tasks that require physical access to the Xperia L3 or another device, clearly mark them as awaiting user action, and never claim remote physical-device testing.
+
+**Progress calculation:** overall L3-G01 progress is the number of acceptance checks verified complete divided by five, multiplied by 100. Each check is binary for the headline percentage: completed only with recorded evidence; otherwise pending, blocked or unverified and contributes zero. Show partial evidence in notes, but do not award fractional credit. Initial baseline is **0/5 (0%)** until checks are demonstrated and verified. Reassess only when new evidence is available.
+
+**Isolation and boundaries:** L3-G01 is a supporting operational goal, not a new active MyAi programme goal. It must not change G-03, the programme Goal Line, the single authoritative Task Line, task IDs or priorities. It must not delay source development or other G-03 work. Existing `/l3` rules remain in force. The user may invoke `/l3-progress` for reporting only; that command does not execute tasks or reprioritise work.
