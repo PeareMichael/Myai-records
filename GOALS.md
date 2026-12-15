@@ -113,6 +113,8 @@ The minimum feature inventory must cover:
 - **Speech:** basic voice input and/or spoken output, with unsupported device conditions reported clearly.
 - **Diagnostics and recovery:** basic status reporting, safe error handling and a combined diagnostic/test report.
 
+**Explicit exclusion:** Mood is not part of G-16. It is deferred as a separate optional future subsystem and requires a fresh design review and explicit approval before implementation.
+
 **Delivery rule:** use the smallest practical implementation for each feature, reuse existing code and preserve existing behaviour. The prototype must build, install and demonstrate the feature baselines together on the Samsung Galaxy A14 5G (4 GB RAM baseline), with automated and physical-device evidence clearly distinguished. A placeholder that cannot be exercised does not count as a working minimal feature. Define the exact per-feature acceptance checks before implementation.
 
 **Sequence:** G-03 remains the current active goal. G-16 is explicitly the next programme goal to complete after G-03; it does not cancel or silently replace G-03 or any other goal. Full-quality implementations and later capability goals remain subsequent work. No source implementation is authorised merely by recording this goal.
