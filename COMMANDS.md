@@ -43,6 +43,15 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/l3` — activate L3-compatible workflow rules. When the user says **“L3 is active”**, interpret this as a statement that they are now using/operating from their physical Xperia L3 phone. Treat it as the signal to adapt all subsequent MyAi work to the L3 phone's capabilities and constraints, not as a claim that a ChatGPT-only toggle has been switched. Apply L3 rules across the active workflow until the user says they are no longer using the L3 device or explicitly changes device context.
 - These are separate menu commands/configurations and must remain independently visible and selectable in the /c Command Centre. They can also be applied together using the optional multi-command shortcut `/task/sfd/l3`. `/priority` must account for all currently active configurations when reassessing the one existing Task Line; in particular, active `/l3` rules constrain task execution method and priority, not the user's overall goals.
 
+## Direct specialist workstream commands
+- `/COORD` — continue Coordination work using the COORD operating model in WORKSTREAMS.md.
+- `/SFD` — continue Source-First Development work using the SFD operating model in WORKSTREAMS.md.
+- `/ARC` — continue Architecture and Integration work using the ARC operating model in WORKSTREAMS.md.
+- `/TST` — continue Testing and Verification work using the TST operating model in WORKSTREAMS.md.
+- `/ADM` — continue Development Administration work using the ADM operating model in WORKSTREAMS.md.
+- `/SYS` — continue In-app System Administration work using the SYS operating model in WORKSTREAMS.md.
+- Canonical direct commands use the uppercase stream prefix; lowercase aliases remain compatible. Each command continues only its own stream and does not change programme priority or approval boundaries.
+
 ## Workstream aliases
 - `/coord` — COORD, Coordination.
 - `/sfd` — SFD, Source-First Development.
