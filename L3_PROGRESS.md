@@ -66,3 +66,10 @@ No L3 session progress entries recorded yet.
 - Corrected the legacy event-log test fixture line breaks in commit 48eef8161129dadc80745ac8311846713342ad38. CI run #19 completed successfully: Android unit tests, debug APK build and APK artifact upload all passed.
 - Added diagnostic context to the legacy restore assertion in commit 7d51dbe4b9a5df7baf58ab6210efacccbc5b343b; CI run #20 is pending. This is a test-diagnostics-only change.
 - T-005 remains in progress pending follow-up CI and remaining DiagnosticsReportBuilder coverage. L3-C04 remains unverified because the APK is still held only as an expiring Actions artifact.
+
+
+### 15 December 2026 — diagnostics report resilience coverage
+- CI run #20 completed successfully for diagnostic-only test assertion context commit 7d51dbe4b9a5df7baf58ab6210efacccbc5b343b; unit tests, debug APK build and artifact upload all passed.
+- Added `crashReportLabel` as a bounded, privacy-safe crash-file reader. Missing files report no recorded crash; unreadable files report a generic unavailable status rather than aborting diagnostics export; contents are capped at 8,192 characters by default.
+- Added three tests covering missing crash files, configured character bounds and unreadable paths. Changed `DiagnosticsReportBuilder` to use the helper. Commits: 363eb478ea3db43902aa816320258d01dce9b637, 262dd8ff69b2b30dba74320be82d9f7abbddba61, c269cec6a5918714c385d96e0a94d1f76b7b25ad. Read-back verified all three files.
+- CI run #23 for latest combined commit c269cec6a5918714c385d96e0a94d1f76b7b25ad is in progress; T-005 remains in progress pending that run and remaining Speech lifecycle/report-field review.
