@@ -169,3 +169,30 @@ The system is working when:
 ## 10. Scope and limitations
 
 This is a conversational interaction convention implemented through available ChatGPT buttons and follow-up messages. It is not a persistent application UI, native Android control, push notification system or background agent. Buttons can submit a response into the conversation; they do not themselves guarantee an external action has succeeded.
+
+
+## 11. /chatgpt settings and silent-resume rules
+
+The user has designated **`/chatgpt`** as the settings/menu command for this G-13 ChatGPT training component.
+
+- Invoking `/chatgpt` opens a compact ChatGPT Settings Menu with buttons for **User Action Button System**, **Silent Resume & Continuation**, and **ChatGPT Review**. The menu is for navigating and viewing these controls; selecting a menu item must not silently change project settings or approve work.
+- `/chatgpt buttons` opens this User Action Button System.
+- `/chatgpt resume` displays the continuity rules.
+- `/chatgpt review` retains its existing task-review function.
+
+### Always provide an action button when user action is required
+
+Whenever the next step genuinely requires the user to approve, choose, provide information/file, operate a physical device, verify a real-world result, or resolve a blocker, present a relevant button panel under this document's existing safety rules. The button must submit a clear, specific response and must not imply that the requested external action has already succeeded. If the interface cannot render a button, provide an equivalent clear text instruction.
+
+### Silent resume after interruption or in a new chat
+
+When the user returns after a conversation interruption or starts a new chat and the available context indicates an unfinished MYAI workflow:
+
+1. Recover the latest authoritative checkpoint and relevant project context.
+2. Inspect live records/state where available before taking action.
+3. Resume directly without an introductory recap or unnecessary status preamble ("silent resume").
+4. If approved work can safely continue, provide a prominent **CONTINUE** button that submits the correct continuation command for that workflow (normally `/auto`, or the active workflow's exact continuation command).
+5. If a genuine user action, approval, missing information, permission or physical-device step is required, show the specific action button instead; never use CONTINUE to bypass that requirement.
+6. Do not repeat completed work or side effects. Verify before reporting completion.
+
+**Platform limitation:** ChatGPT cannot guarantee recovery from a hard app/platform termination that occurs before it can render a response, cannot run a watchdog or continue in the background, and cannot autonomously open a new chat. The rule applies when the user returns or a new chat is started and ChatGPT can respond. The resume should be silent in presentation, not hidden or automatic execution: the continuation button requires the user's tap to start the next turn.
