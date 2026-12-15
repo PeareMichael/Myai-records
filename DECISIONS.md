@@ -245,3 +245,17 @@ This integration is part of the approved temporary G-15/T-027 behaviour. It does
 - Respect the approved single native Android app, central Core and six functional module-package strategy. Separate Gradle modules may be considered only with a concrete benefit and explicit approval. Do not introduce migrations, new technologies or material design changes without approval.
 - Clearly distinguish approved decisions, proposals and open questions. Obtain approval for material new architecture decisions. Keep the task plan aligned with T-028.
 - `/architecture` is distinct from the existing `/arc` ARC workstream alias. The full `/c` Command Directory includes newly registered commands automatically from `COMMANDS.md`.
+
+
+## Approved goal G-16 — integrated minimal-feature test app (15 December 2026)
+**Status: Approved by explicit user instruction.**
+
+The user approved a new goal: build an installable MyAi 2.0 test app containing basic, minimal working versions of all major features, and make this the next programme goal to complete after the current G-03 foundation-beta goal.
+
+- G-03 remains the current active goal and must be completed first; G-16 is the next goal in sequence, not a replacement for G-03.
+- G-16 must include exercisable minimum baselines for Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery.
+- Each baseline must have a demonstrable behaviour and a defined test. A purely decorative or non-exercisable placeholder does not count as a working minimal feature.
+- The G-16 app must integrate these baselines together in the existing app and be tested on the Samsung Galaxy A14 5G (4 GB RAM baseline). Clearly distinguish automated/CI evidence from physical-device evidence.
+- Define the per-feature acceptance checks before implementation. Reuse existing code and preserve behaviour; no new Gradle modules, migrations, technologies or material architecture changes without separate approval.
+- This is an intermediate integration/testing prototype, not a claim that every feature is complete or that the finished MyAi app is ready. All other approved goals and historical records remain intact.
+- Tasks T-029 to T-031 in TASKS.md track definition, implementation/integration and verification. Recording this goal does not itself authorise source-code changes.
