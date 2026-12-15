@@ -58,7 +58,7 @@ Supporting tasks T-020 to T-024 are in TASKS.md. /chatgpt review is the review w
 
 
 ## Latest saved session state — 15 December 2026
-The latest session checkpoint is `CHECKPOINTS/2026-12-15-session-close.md` (15 December 2026). Read it before continuing. Read it before continuing. The user invoked `/task/priority/continue` and then explicitly stopped the session to save state. T-001 (programme-record reconciliation) is now In progress; the audit was read-only and identified conflicts between current working-beta authority and older dated records-only instructions. No source-code changes were made in that session. Do not continue execution until the user gives the next instruction. T-002 remains awaiting the user's beta-scope decision. T-005 remains in progress; T-004 remains pending physical-device action. L3 was subsequently deactivated by the user on 15 December 2026 using `/l3 deactive`. Do not run L3 coordination or L3-specific workflows unless explicitly reactivated. Preserve historical L3-G01 evidence at 4/5 (80%); L3-C04 remains unverified. See the checkpoint for exact inspected blob SHAs and details.
+The latest session checkpoint is `CHECKPOINTS/2026-12-15-priority-continue.md`. Read it before continuing. T-001 programme-record reconciliation was completed and read-back verified on 15 December 2026. G-03 / M2 remains the active goal; G-16 is the approved next goal after G-03. T-002 remains awaiting the user's decision on the G-03 beta acceptance boundary. T-005 remains in progress; T-004 remains pending physical-device action. L3 was deactivated by the user on 15 December 2026 using `/l3 deactive`; do not run L3 coordination or L3-specific workflows unless explicitly reactivated. Preserve historical L3-G01 evidence at 4/5 (80%); L3-C04 remains unverified. See the latest checkpoint for exact evidence and remaining work.
 
 
 ## Conversation and assistant-behaviour continuity — 15 December 2026
@@ -69,3 +69,7 @@ The user wants a one-tap CONTINUE handoff broadly across meaningful MyAi workflo
 
 ## Latest session closure — 15 December 2026
 The user requested to stop and pick up from the current point next time. The latest checkpoint is `CHECKPOINTS/2026-12-15-session-close.md`. G-03 remains active, T-001 remains In progress and is the next task when execution is authorised. L3 is deactivated. Do not begin work merely because the user invokes `/resume`; restore state and discuss first unless the user explicitly authorises execution.
+
+
+## Current goal sequence — 15 December 2026
+G-03 / M2 remains the active goal: deliver the foundation test beta. G-16 is the approved next goal after G-03: an integrated test app with basic working versions of all major features. See `GOALS.md` for the full Goal Line and `TASKS.md` for the task dependencies. The old Goal 2 Source Code Map and the earlier records-only/source-work stop boundary are superseded as prerequisites by the user's 14 December 2026 working-beta priority change. Source inspection and implementation are authorised within G-03 and its approval boundaries. Do not use the archived Goal Model.
