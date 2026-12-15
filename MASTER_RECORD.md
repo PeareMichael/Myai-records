@@ -226,3 +226,7 @@ Requirements: maintain an accurate capability/limitations guide; explain meaning
 Boundaries: this improves the project-specific workflow but cannot directly retrain OpenAI's underlying model, change model weights, expose hidden chain-of-thought/private system internals, guarantee perfect future behaviour or perform background work. Do not claim tool use or verification that did not occur.
 
 G-13 is approved but not automatically the active priority. G-03 / M2 remains active until the user selects another goal. Supporting tasks T-020 to T-024 are recorded in TASKS.md. The /chatgpt review workflow is recorded in COMMANDS.md.
+
+
+## Additional goal G-14 — old-version appearance (15 December 2026)
+The user clarified that the appearance for G-14 is taken from the old MYAI version. The goal is to transfer/recreate that existing appearance as a visual layer in the current Beta 2.0 app, not invent a new design. Preserve existing Beta 2.0 code, modules, functionality, chat input and full-screen improvements. The skin work was created in a rapid design exercise of approximately 10 minutes; this timing is historical context, not a redesign requirement. Use the old version as the visual reference. G-14 remains additional; all existing goals and G-03 priority remain unchanged.
