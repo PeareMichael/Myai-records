@@ -201,3 +201,17 @@ The user clarified that the workflow components must not be saved or presented a
 Add G-14: deliver a testable MyAi 2.0 app using the appearance taken from the old MYAI version. Transfer/recreate that existing appearance as a visual layer over Beta 2.0; this is not a new design. Preserve existing Beta 2.0 code, modules, functionality, chat input and full-screen improvements. The skin was created as a rapid design exercise in approximately 10 minutes; this is historical context, not a requirement to redesign it. Use the old version itself as the visual reference rather than inventing a replacement style. Target device remains Samsung Galaxy A14 5G (4 GB RAM baseline).
 
 Do not rewrite, replace, reorder or cancel any existing goals. G-03 remains active and its T-002 scope decision remains awaiting the user. G-14 is added to the Goal Line and Task Line as a separate additional goal; it is not automatically made the active programme priority.
+
+## Temporary goal G-15 — one-tap automated Quick Test (15 December 2026)
+**Status: Added by explicit user direction.**
+
+The user requested a temporary objective to make the app quickly testable, targeting approximately 15 minutes, with a temporary button inside the Android app that runs automated checks faster and more consistently than manual testing.
+
+- Add a clearly labelled in-app **Quick Test** button.
+- One tap runs a safe runtime self-test suite and presents individual pass/fail/skip results plus an overall summary.
+- Reuse the existing in-app diagnostics/report capability where practical.
+- Checks must be non-destructive and must not expose private conversation content.
+- The installed app can test runtime-visible conditions; it cannot run Gradle/JUnit build-time tests. Continue using GitHub Actions for unit tests and APK builds.
+- The 15-minute figure is a rapid-delivery target, not a guarantee of complete app validation or a claim that every feature can be tested in that time.
+- G-15 is temporary and supports G-03. It does not replace or cancel G-03, G-14 or any other goal. Preserve the outcome in the records when complete; do not silently erase the temporary goal.
+
