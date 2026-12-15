@@ -73,3 +73,20 @@ No L3 session progress entries recorded yet.
 - Added `crashReportLabel` as a bounded, privacy-safe crash-file reader. Missing files report no recorded crash; unreadable files report a generic unavailable status rather than aborting diagnostics export; contents are capped at 8,192 characters by default.
 - Added three tests covering missing crash files, configured character bounds and unreadable paths. Changed `DiagnosticsReportBuilder` to use the helper. Commits: 363eb478ea3db43902aa816320258d01dce9b637, 262dd8ff69b2b30dba74320be82d9f7abbddba61, c269cec6a5918714c385d96e0a94d1f76b7b25ad. Read-back verified all three files.
 - CI run #23 for latest combined commit c269cec6a5918714c385d96e0a94d1f76b7b25ad is in progress; T-005 remains in progress pending that run and remaining Speech lifecycle/report-field review.
+
+## L3-G01 supporting sub-goal — Android-assisted ChatGPT continuation (record only)
+
+**Purpose:** Keep a record of a possible Android automation workflow so the user can return to it later and get help designing and implementing it.
+
+**Concept:** When an L3/MyAi workflow reaches a safe stopping point, ChatGPT selects and displays the exact next continuation command. Explore whether Android-side automation (for example, Tasker with an accessibility/input automation companion) can detect a deliberately formatted handoff, copy or enter that command into the ChatGPT message composer, and send it in the same conversation.
+
+**Possible stages when resumed:**
+1. Define a reliable, unambiguous handoff format and ensure it is emitted only when continuation is safe.
+2. Prototype detection and command copying on the Xperia L3.
+3. Test entering the command into the correct ChatGPT conversation.
+4. Add explicit safeguards: never auto-send when user approval, a decision, credentials, sensitive information or physical action is required; prevent duplicate sends and wrong-chat sends.
+5. Decide whether sending can safely be automated or should remain a one-tap user confirmation.
+
+**Status:** Parked / not started — record only. No implementation or app installation authorised by this entry.
+
+**Isolation rule:** This is an optional supporting sub-goal only. It does not change L3's existing task line, priorities, commands, device constraints, acceptance checks, current work, or the main MyAi programme. It does not affect L3-G01's 5-check progress calculation or any other progress percentage. Resume only when the user explicitly asks to work on this sub-goal.
