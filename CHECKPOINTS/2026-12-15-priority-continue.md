@@ -8,7 +8,7 @@ Status: T-001 programme-record reconciliation completed; current-state record wr
 - T-001 is complete subject to the read-back checks recorded in this checkpoint.
 - T-002 remains awaiting the user's decision on the G-03 acceptance boundary. Do not choose on the user's behalf.
 - T-003 remains blocked by T-002.
-- T-005 remains in progress. Historical CI run #29 passed 46 Android unit tests, debug APK build and artifact upload for source commit d73d74674bc6a7b7ba4ce8203fe72232d34034b5. Remaining work is deterministic automated coverage for the DiagnosticsReportBuilder field/privacy contract. This is historical evidence; current live source/CI has not been inspected in this continuation.
+- T-005 is now completed — latest CI verified. Live `PeareMichael/MyAi-source-code` `main` HEAD `1e6123af7664489695d4ef978c90eef5e37c9ec3` contains `DiagnosticsReportFormatterTest.kt`, which verifies approved report fields, privacy disclosure and exclusion of memory/conversation-content fields. GitHub Actions run #32 (`49469203354`) completed successfully: Android unit tests, debug APK build and artifact upload passed. Physical TTS and device/end-to-end checks remain under T-004; no physical-device test is claimed.
 - T-027 Quick Test/Data Report integration remains pending.
 - T-004 physical-device smoke test on the Samsung Galaxy A14 5G remains pending user/device action.
 - T-028 practical architecture assessment remains pending and is not a full design/Source Code Map prerequisite.
@@ -36,7 +36,7 @@ Older dated instructions stating that only records work was permitted, source wo
 - ChatGPT cannot run background work between messages or after a chat closes.
 
 ## Next recommended action
-Ask the user to confirm the G-03 beta acceptance boundary (T-002). Once decided, define the acceptance checklist (T-003). In parallel where appropriate, continue T-005's remaining deterministic report-builder tests and T-027 planning/implementation within the approved scope.
+T-002 is now the next required user decision: ask whether G-03 should be accepted as a Foundation test beta (verified Orientation, Memory, Diagnostics and Speech) or whether the user expects the first beta to include genuine offline AI conversation and the broader MyAi Beta 1 capabilities. Do not choose on the user's behalf. After the decision, define acceptance checks in T-003. T-027 Quick Test/Data Report integration remains pending and can be scheduled within the approved G-03 scope.
 
 ## Read-back verification — passed 15 December 2026
 The following files were independently fetched from branch `main` after their final content writes. All required current-state checks passed:
