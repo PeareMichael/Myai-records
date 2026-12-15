@@ -27,7 +27,19 @@ Each message must have:
 
 ## Current messages
 
-No messages have been recorded yet.
+### N-001 — Roadmap Suggestions Register review system
+
+- **Date:** 15 December 2026
+- **Author:** Assistant (added at the user's request)
+- **Related section:** Roadmap Suggestions
+- **Status:** Unread
+- **Message:** The Roadmap Suggestions Register should work like an ideas inbox with a built-in review system, rather than just a list. When opened, group suggestions into four sections:
+  1. **Needs your decision** — suggestions waiting for approval or rejection.
+  2. **Future attention** — worthwhile ideas deliberately postponed until the relevant development stage.
+  3. **Ready to add to the active Roadmap** — ideas that could become goals or tasks but need the user's approval.
+  4. **Completed or closed** — retained for history but kept out of the outstanding list.
+
+  Give every suggestion a unique ID, its reason, its logical Roadmap destination and the next required action. This helps prevent ideas being lost or repeatedly suggested. Keep the register separate from approved goals and active tasks; recording or displaying a suggestion does not approve it or start implementation.
 
 ## Operating rules
 
