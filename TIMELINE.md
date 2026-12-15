@@ -229,3 +229,12 @@ The user instructed that all five discussed development areas be added as goals 
 - User established the rule that “add to roadmap” means assess and place the item at the logically correct level: vision, milestone, goal, task or future-development idea. Preserve priority, dependencies, approval boundaries and history; do not treat every addition as an active goal or implementation instruction.
 - Recorded future suggestions for clear Identity/Personality/Memory separation, user-controlled gradual Personality adaptation, evidence thresholds and provenance, hard boundaries, and independent plus integration testing.
 - Added deferred tasks T-032 to T-034 and expanded FUTURE_DEVELOPMENT_IDEAS.md. These are future design/verification work only; G-03 remains active and Mood remains excluded from G-16. No source code was changed.
+
+
+## 15 December 2026 — Dedicated Roadmap Suggestions Register established
+
+- User requested a separate part of the MYAI Development Roadmap for suggestions, so they can ask for “roadmap suggestions” and see all ideas that still need attention.
+- Created ROADMAP_SUGGESTIONS.md as a distinct suggestions inbox and tracking register, separate from approved goals and active tasks.
+- Added RS-001 to RS-008 for existing future suggestions, each with status, logical destination and next attention.
+- Defined the review output groups: Needs your decision; Future attention; Ready to add to the active Roadmap; Completed or closed.
+- Register review is on request, during roadmap reviews, or when relevant milestones/goals are reached; no background monitoring is implied.
