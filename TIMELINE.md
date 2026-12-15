@@ -195,3 +195,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Confirmed `DiagnosticsReportFormatterTest.kt` covers required report fields, privacy disclosure and exclusion of memory/conversation-content fields after the formatter was isolated from Android `Context`.
 - GitHub Actions run #32 (`49469203354`) completed successfully. Unit-test step, debug APK build and APK artifact upload all passed.
 - Marked T-005 complete on the basis of the identified remaining deterministic report-contract gap being covered and the full CI workflow passing. Physical TTS and physical-device/end-to-end checks remain separate under T-004; no device test is claimed.
+
+
+## 15 December 2026 — G-03 Foundation Test Beta scope approved
+- User approved the **Foundation Test Beta** as the G-03 / M2 acceptance target (“Ok test beta i fine”).
+- Acceptance scope: an installable, genuinely testable foundation beta with verified Orientation, Memory, Diagnostics and Speech on the Samsung Galaxy A14 5G (4 GB RAM baseline).
+- Genuine AI conversation/offline Brain and broader assistant functionality are not required for G-03 acceptance; they remain subsequent development work and must not be represented as delivered.
+- T-002 is complete. T-003 is unblocked and is the next task: define concise, evidence-based acceptance checks and clearly distinguish implemented, incomplete and future capabilities.
+- G-03 remains active; approved G-16 remains next after G-03. This scope decision does not mark the beta or G-03 complete and does not waive physical-device verification.
