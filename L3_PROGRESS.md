@@ -13,10 +13,10 @@ Purpose: track the independent supporting goal L3-G01 and per-chat L3 session pr
 | L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Verified | Read Myai-records and MyAi-source-code via connected GitHub access; inspected live main tree and files, 15 Dec 2026. |
 | L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Verified | User invoked /priority/task/sfd/l3; applied the approved focused diagnostics change to PeareMichael/MyAi-source-code main, 15 Dec 2026. |
 | L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Verified | Commit 97a36bc2c873116e5a84727739d791e237636053; all six changed/new source and test files fetched back with expected blob SHAs, 15 Dec 2026. |
-| L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Unverified | |
+| L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Verified | GitHub Actions run #7 passed unit tests and debug APK build; artifact `myai-2.0-debug` (ID 16827213695) listed and ZIP download retrieved, 15 Dec 2026. |
 | L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Verified | T-004 remains explicitly pending physical installation and smoke testing on the Samsung Galaxy A14 5G; no remote device test claimed, 15 Dec 2026. |
 
-**Current overall goal progress:** 4/5 verified = 80%. L3-C04 remains unverified pending retrievable build/test output for the current change.
+**Current overall goal progress:** 5/5 verified = 100%. All five L3-G01 acceptance checks have recorded evidence, 15 Dec 2026.
 
 ## Session reporting rules
 
@@ -40,6 +40,14 @@ No L3 session progress entries recorded yet.
 - Selected work: T-006 diagnostics edge cases, aligned with the broader T-005 automated-test improvement work.
 - Completed: inspected authoritative records and live source tree; committed diagnostics changes to MyAi-source-code main; fetched back all six changed/new files and verified expected blob SHAs.
 - Changes: malformed memory data now reports as unreadable rather than zero records in the diagnostics screen/report; crash diagnostics use a process-wide handler that updates its file destination on Activity recreation instead of repeatedly wrapping handlers; added regression tests.
-- Pending: GitHub Actions run #7 for commit 97a36bc2c873116e5a84727739d791e237636053 is still running at time of ledger update. T-006 is not complete until CI is verified.
+- Completed after the initial ledger entry: GitHub Actions run #7 for commit 97a36bc2c873116e5a84727739d791e237636053 completed successfully; Android unit tests, debug APK build and artifact upload all passed. Artifact `myai-2.0-debug` (ID 16827213695) was listed and its ZIP download retrieved. T-006 acceptance evidence is therefore satisfied for CI; T-004 physical-device testing remains separate.
 - Physical-device work T-004 remains awaiting user action.
 - Session progress: 1 tracked execution item, 0 fully verified complete yet (CI pending); work item in progress.
+
+
+### 15 December 2026 — CI verification and artifact retrieval
+- Verified workflow run #7 completed with conclusion `success` for commit 97a36bc2c873116e5a84727739d791e237636053.
+- Verified job steps: Android unit tests, Build debug APK and Upload APK all completed successfully.
+- Verified artifact `myai-2.0-debug`, ID 16827213695, is unexpired; downloaded the ZIP artifact through GitHub and received a valid ZIP file reference.
+- Updated T-006 to Completed (CI verified); physical-device verification remains outstanding under T-004.
+- L3-C04 is now Verified based on successful tests/build and retrievable uploaded artifact; L3-G01 is 5/5 = 100%.
