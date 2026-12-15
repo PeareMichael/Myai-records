@@ -230,3 +230,7 @@ G-13 is approved but not automatically the active priority. G-03 / M2 remains ac
 
 ## Additional goal G-14 — old-version appearance (15 December 2026)
 The user clarified that the appearance for G-14 is taken from the old MYAI version. The goal is to transfer/recreate that existing appearance as a visual layer in the current Beta 2.0 app, not invent a new design. Preserve existing Beta 2.0 code, modules, functionality, chat input and full-screen improvements. The skin work was created in a rapid design exercise of approximately 10 minutes; this timing is historical context, not a redesign requirement. Use the old version as the visual reference. G-14 remains additional; all existing goals and G-03 priority remain unchanged.
+
+## 18. Temporary goal G-15 — one-tap automated Quick Test (15 December 2026)
+The user requested a temporary quick-test objective with an approximately 15-minute delivery target and a temporary button inside the Android app. The button should run safe automated runtime checks in one tap and show pass/fail/skip results, reducing reliance on manual testing. Reuse the existing diagnostics capability where practical. Do not expose private conversation content or perform destructive checks. The in-app button cannot run Gradle/JUnit build-time tests; GitHub Actions remains responsible for unit tests and APK builds. The 15-minute target is an aim, not a guarantee of complete validation. G-15 supports G-03 and does not replace G-03, G-14 or other goals. Task T-027 tracks implementation and verification.
+
