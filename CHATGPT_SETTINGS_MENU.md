@@ -29,3 +29,9 @@ When the user enters `/chatgpt`, show these navigation buttons:
 ## Continuity promise and limitation
 
 When the user returns after an interruption or starts a new chat, recover the latest available MYAI checkpoint and resume directly without an introductory recap. If approved work can continue safely, offer a **CONTINUE** button for the correct workflow. If user input or approval is required, show the exact action button instead. ChatGPT cannot guarantee recovery before a response can be rendered after a hard app/platform termination and cannot execute in the background; the user must tap the continuation button to start the next turn.
+
+## Existing command reuse and new-command suggestions
+
+The ChatGPT workflow may use any relevant registered MYAI command when it is the best fit. It must preserve that command's documented scope and approval boundaries and must not invent command behaviour.
+
+If a new command would do a materially better job, ChatGPT should suggest it with its proposed name, purpose, behaviour and reason. The suggestion is not an approval: do not register or use it as an established command until the user explicitly approves. Once approved, update the authoritative command register and relevant menu/help records, then verify by reading them back. Prefer reusing an existing command when it already does the job.
