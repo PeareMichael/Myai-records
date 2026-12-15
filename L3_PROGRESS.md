@@ -10,13 +10,13 @@ Purpose: track the independent supporting goal L3-G01 and per-chat L3 session pr
 
 | Check | Acceptance evidence | Status | Evidence / date |
 |---|---|---|---|
-| L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Unverified | |
-| L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Unverified | |
-| L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Unverified | |
+| L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Verified | Read Myai-records and MyAi-source-code via connected GitHub access; inspected live main tree and files, 15 Dec 2026. |
+| L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Verified | User invoked /priority/task/sfd/l3; applied the approved focused diagnostics change to PeareMichael/MyAi-source-code main, 15 Dec 2026. |
+| L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Verified | Commit 97a36bc2c873116e5a84727739d791e237636053; all six changed/new source and test files fetched back with expected blob SHAs, 15 Dec 2026. |
 | L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Unverified | |
-| L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Unverified | |
+| L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Verified | T-004 remains explicitly pending physical installation and smoke testing on the Samsung Galaxy A14 5G; no remote device test claimed, 15 Dec 2026. |
 
-**Current overall goal progress:** 0/5 verified = 0%.
+**Current overall goal progress:** 4/5 verified = 80%. L3-C04 remains unverified pending retrievable build/test output for the current change.
 
 ## Session reporting rules
 
@@ -31,3 +31,15 @@ Purpose: track the independent supporting goal L3-G01 and per-chat L3 session pr
 ## Session history
 
 No L3 session progress entries recorded yet.
+
+
+## Session history
+
+### 15 December 2026 — L3 GitHub source execution
+- Session work item: Reprioritise the authoritative Task Line under SFD + L3, then execute the highest-value focused source task.
+- Selected work: T-006 diagnostics edge cases, aligned with the broader T-005 automated-test improvement work.
+- Completed: inspected authoritative records and live source tree; committed diagnostics changes to MyAi-source-code main; fetched back all six changed/new files and verified expected blob SHAs.
+- Changes: malformed memory data now reports as unreadable rather than zero records in the diagnostics screen/report; crash diagnostics use a process-wide handler that updates its file destination on Activity recreation instead of repeatedly wrapping handlers; added regression tests.
+- Pending: GitHub Actions run #7 for commit 97a36bc2c873116e5a84727739d791e237636053 is still running at time of ledger update. T-006 is not complete until CI is verified.
+- Physical-device work T-004 remains awaiting user action.
+- Session progress: 1 tracked execution item, 0 fully verified complete yet (CI pending); work item in progress.
