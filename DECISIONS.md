@@ -233,3 +233,15 @@ The in-app Quick Test and the existing Data Report/Diagnostics report must opera
 - If no Quick Test has run, the Data Report should say that no test results are available, rather than presenting stale results as current. If historical results are retained, identify their timestamp and do not confuse them with the latest run.
 
 This integration is part of the approved temporary G-15/T-027 behaviour. It does not approve the broader future Full Test, Individual Test, permanent developer panel or Test History interfaces in FUTURE_DEVELOPMENT_IDEAS.md.
+
+
+## Approved command: `/architecture` — Modular Architecture Builder
+**Status: Approved by explicit user instruction on 15 December 2026.**
+
+- Register `/architecture` as a standalone MYAI 2.0 command for building and maintaining the practical modular architecture plan.
+- The command inspects live source, approved architecture decisions and task evidence; maps the central Core, functional module packages, responsibilities, shared contracts/interfaces, dependencies, incremental integration sequence and relevant tests.
+- Reuse suitable existing code and preserve current behaviour. Invocation starts with assessment and planning; it does not by itself authorise source-code implementation.
+- Keep the work limited to architecture that materially supports the active G-03 working-beta goal. Full architecture documentation and a fresh Source Code Map are not prerequisite gates. Preserve the unresolved T-002 beta-scope decision.
+- Respect the approved single native Android app, central Core and six functional module-package strategy. Separate Gradle modules may be considered only with a concrete benefit and explicit approval. Do not introduce migrations, new technologies or material design changes without approval.
+- Clearly distinguish approved decisions, proposals and open questions. Obtain approval for material new architecture decisions. Keep the task plan aligned with T-028.
+- `/architecture` is distinct from the existing `/arc` ARC workstream alias. The full `/c` Command Directory includes newly registered commands automatically from `COMMANDS.md`.
