@@ -159,5 +159,5 @@ No command may bypass these owners, approval boundaries or the user's explicit s
 5. Add dependency/build health reporting and release-candidate maintenance checks.
 6. Only then consider a convenient command-centre interface and any safe CI automation.
 
-**Roadmap status:** Deferred / future attention. This proposal does not create an active task, change the current G-03 priority, approve new tools or dependencies, add active commands, or authorise code deletion. Review and promote it to a goal/task only when the user explicitly chooses to schedule it.
+**Roadmap status:** Promoted by the user's explicit instruction on 15 December 2026 to approved recurring supporting goal G-20 and recurring task T-037. The assistant should assess maintenance need during active work and relevant checkpoints, then carry out proportionate checks when warranted; there is no fixed calendar cadence or background monitoring. G-20 does not displace G-03 or G-16. Proposed `/maint*` commands remain inactive until separately approved. This promotion does not approve new tools/dependencies or destructive code deletion.
 
