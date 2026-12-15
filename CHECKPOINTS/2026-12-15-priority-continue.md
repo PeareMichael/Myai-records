@@ -74,3 +74,11 @@ The following files were independently fetched from branch `main` after their fi
 - Authoritative TASKS.md was updated and read back: commits 7738e1511fd149e35464ae2573718a6665b260ae (CI diagnosis and fix) and 6f74a053566c7dfb81eddc7d04ad1884e7df81ac (T-004 current-artifact handoff).
 - Exact next safe action: recheck run #160 and its job steps/artifacts. If it passes, inspect artifact, merge PR #1, verify merged source and update records; then add the remaining T-005 tests. If it fails, inspect logs and fix the exact failure before retrying. Do not mark G-03 complete until all Foundation Test Beta acceptance checks, including physical-device checks, have evidence.
 - No background execution is claimed. Resume /focus from this checkpoint and inspect live GitHub state before any repeated action.
+
+
+## 15 December 2026 — Focus continuation refresh (08:04 UTC)
+
+- Run #160 / ID 49493278991 is now in progress at emulator startup instrumentation. Android unit tests passed (completed 08:03:07 UTC), KVM setup passed, emulator test step began 08:03:07 UTC. Debug APK build and artifact upload have not started. No final CI result or APK is available yet.
+- The source startup correction and Quick Test report correction are both on the current PR #1 head, commit 1647263817f9c8eb76b2b2927dd4befc18d23741. PR remains open; merge only after successful CI.
+- TASKS.md latest read-back commit 6cd75a90cb806fa1f0a223984877e062862d1de8 confirms T-027 and T-005 reflect the active run and T-004 awaits a current verified APK.
+- Next: recheck run #160. If it passes, verify APK artifact and merge PR #1, then proceed to T-005 test-gap additions. If it fails, inspect the job log, fix the observed issue and rerun. Do not use historical run #32 artifact as current.
