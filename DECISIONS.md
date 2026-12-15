@@ -354,3 +354,15 @@ These are future design directions to be refined when the relevant goals are sch
 - The user can leave messages; the assistant can leave a message only when explicitly asked. Save only supplied/approved message content. Preserve history and archive rather than delete.
 - Provide viewing, unread count, mark-read and archive behaviour. Verify every durable write by reading it back.
 - This is an in-project message board, not push notifications or delivery to external recipients; no background monitoring or notification delivery is implied.
+
+
+## Approved: recurring MYAI Project Maintenance — 15 December 2026
+
+**Status: Approved by explicit user instruction.**
+
+- Promote RS-009 into recurring supporting goal **G-20** and recurring task **T-037**.
+- Maintenance is not a one-off project phase or fixed-calendar chore. The assistant should assess whether it is necessary/useful during active development and relevant checkpoints, and carry out proportionate checks when warranted (for example after meaningful source changes, build/test failures, dependency/security advisories, before candidate builds/releases, material technical debt or source/record drift).
+- Each maintenance cycle is completed with a dated evidence-based report, then remains dormant until a new justified trigger. The assistant does not run background monitoring and should not interrupt focused work for low-value cosmetic checks.
+- G-20 is a cross-cutting supporting goal; G-03 remains the active goal and G-16 remains next after G-03. G-20 does not reorder or replace either.
+- Non-destructive inspection/reporting is permitted within existing access. Deleting code/files, behaviour-changing cleanup, dependency/tool upgrades and material architecture changes still require an explicit review/approval appropriate to the change. Proposed `/maint*` commands are not active unless separately approved.
+- Preserve the instruction to skip emulator startup/instrumentation tests unless the user changes it; report physical-device checks separately. No background execution is implied.
