@@ -76,13 +76,15 @@ No L3 session progress entries recorded yet.
 
 ## L3-G01 supporting sub-goal — Android-assisted ChatGPT continuation (record only)
 
-### Handoff behaviour to investigate
-- At the end of `/l3-auto/priority/task/sfd/l3`, when work reaches a safe stopping point, automatically determine the most appropriate next command from the latest checkpoint, current task, remaining work and blockers.
-- Display one exact next command in a clearly labelled, ready-to-copy handoff, with a brief explanation of what it resumes or starts. Prefer a one-tap Copy control where supported.
-- If work is blocked by a required decision, approval, missing information or physical-device action, explain that requirement instead of suggesting a command that bypasses it. If the task is genuinely complete, recommend the next useful approved command rather than pretending work is still underway.
-- Selecting or displaying a command does not itself count as the user continuing the conversation. The conversation continues when the command is sent as a new user message; this remains in the same chat if sent there.
-- ChatGPT cannot directly paste into its own message composer or press Send from this conversation. The initial safe workflow is therefore command suggestion plus copy, followed by the user's paste/send. The longer-term Android automation investigation may explore entering and sending the command on the Xperia L3, with wrong-chat, duplicate-send, locked-screen and approval safeguards.
-- This is a design note for the parked sub-goal only. It does not authorise implementation, installation, automatic sending, or changes to the existing L3 command/workflow.
+### One-tap restart / continue control for the complete multi-command
+- The target is the complete multi-command `/l3-auto/priority/task/sfd/l3`, not an individual component such as `/l3-auto`.
+- Whenever execution of the complete multi-command reaches a stopping point or is interrupted and the assistant can still provide a response, show a prominent red **CONTINUE** button.
+- Pressing the button should submit the complete original multi-command again as a new user message in the current conversation, so the user does not need to copy, type or reconstruct it.
+- On re-entry, recover the latest authoritative checkpoint, inspect what has already been completed, and continue the remaining approved work. Do not blindly repeat completed actions or duplicate commits/changes; verify state and make continuation safe/idempotent where possible.
+- If a decision, approval, missing information, permission or physical-device action is required, do not bypass it. Explain the blocker and do not offer a button that would simply loop or evade the required user input.
+- If the task is genuinely complete, make that clear rather than presenting a misleading continue control.
+- A button can only be displayed when ChatGPT is able to produce a response. It cannot appear retroactively if the app/platform terminates execution before any response containing the button is rendered. The supported in-chat implementation is a button that submits the full command as a new message; it does not silently run in the background or guarantee recovery from a hard platform failure.
+- This replaces the earlier idea of merely displaying a suggested next command and is a design correction for the parked supporting sub-goal. It does not authorise Android automation, installation, or changes to L3's independent task line.
 
 
 **Purpose:** Keep a record of a possible Android automation workflow so the user can return to it later and get help designing and implementing it.
