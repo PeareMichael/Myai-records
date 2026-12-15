@@ -110,3 +110,13 @@ No L3 session progress entries recorded yet.
 - CI run #28 (ID 49434283735) failed in `restoringLegacyFreeTextEventsSanitizesTheExistingLogFile` because its fixture line endings were double-escaped. Corrected the fixture in commit d73d74674bc6a7b7ba4ce8203fe72232d34034b5. CI run #29 (ID 49434338582) then completed successfully for that latest commit: all 46 Android unit tests, debug APK build and artifact upload passed. Artifact ID 16830551534 (9,113,495 bytes) expires 15 March 2027.
 - Reviewed DiagnosticsReportBuilder's emitted fields against its implementation and the manifest; no field mismatch or unsupported contacts/location/account permissions were found. Keep deterministic automated report-contract coverage as the remaining T-005 gap; do not treat manual review as automated verification.
 - T-005 remains in progress for report-contract tests. T-004 remains awaiting physical-device action. L3-C04 remains unverified because current APK outputs are still expiring Actions artifacts.
+
+
+### 15 December 2026 — Session stop, full continuity save and user behaviour clarification
+- User invoked `/task/priority/continue`, then explicitly instructed the assistant to stop and save all states and changes. Execution stopped; no source-code changes, builds, CI runs or device actions were performed in this session.
+- Read-only audit identified T-001 programme-record reconciliation as the highest-priority task. T-001 was changed from Pending to In progress in the authoritative Task Line; T-002 remains awaiting the user's beta-scope decision; T-005 remains in progress; T-004 remains pending physical-device action.
+- Created `CHECKPOINTS/2026-12-15-session-stop-save.md` and updated TASKS.md, RECOVERY.md, MASTER_RECORD.md and COMMANDS.md to preserve current programme state and the user's explicit conversation-continuity requirements.
+- User clarified that continuity must include how ChatGPT behaves and meaningful things said in conversation, not just files/tasks. Preserve instructions, corrections, preferences, decisions, current discussion point, assistant-behaviour feedback, exact next safe action and full workflow state.
+- Important behaviour rule: “Wait we need to tlk firist” means stop execution and discuss. A newer explicit stop overrides an earlier continue command.
+- User wants a prominent one-tap CONTINUE button at safe stopping points across meaningful MyAi workflows. It must submit the exact full continuation command in the same conversation and recover the latest checkpoint before continuing; it must not bypass essential user decisions/approvals or imply background execution. See COMMANDS.md and the latest checkpoint.
+- L3-G01 score remains 4/5 = 80%; L3-C04 remains unverified. This session does not change that score.
