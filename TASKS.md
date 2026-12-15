@@ -109,3 +109,21 @@ This rule governs task selection and sequencing; it does not change the user's o
 - Retain tasks that are incompatible with the currently active L3 mode as deferred/awaiting a different mode or required user action, with their goal links and task IDs preserved. L3 changes the practical execution route and ordering, not the overall Goal Line or approved scope.
 - Reorder or revise existing tasks only where the active configuration materially changes readiness, dependencies or the fastest safe route. Preserve task history and acceptance evidence. /priority is review/reprioritisation only and must not execute tasks.
 - /task, /sfd and /l3 remain separate, independently selectable commands in /c; do not combine them into a long command.
+
+
+## Independent supporting goal — L3-G01
+
+**L3-G01 — Establish Xperia L3 as a reliable GitHub-only MyAi development control centre.**
+
+This is a separate, lightweight supporting workstream. It is not part of G-03's critical path and must not delay or reorder the main MyAi Task Line. Track its five acceptance checks separately; do not duplicate or move existing programme tasks.
+
+| L3 check | Acceptance evidence | Status | Weight |
+|---|---|---|---:|
+| L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Unverified | 20% |
+| L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Unverified | 20% |
+| L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Unverified | 20% |
+| L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Unverified | 20% |
+| L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Unverified | 20% |
+
+**Headline progress:** 0/5 verified checks = 0%. Update only when evidence is recorded in `L3_PROGRESS.md`. This supporting register does not replace the single programme Task Line.
+
