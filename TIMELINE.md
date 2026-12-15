@@ -279,3 +279,12 @@ The user instructed that all five discussed development areas be added as goals 
 - Promoted RS-009 to approved supporting goal G-20 and recurring task T-037. Maintenance cycles are triggered by meaningful source/build/dependency/security/release/technical-debt/record-consistency conditions, and closed with dated evidence-based reports.
 - G-20 supports the programme without displacing active G-03 or next goal G-16. No background monitoring is implied; assessments happen during active work and relevant checkpoints.
 - Destructive cleanup, behaviour-changing edits, dependency/tool upgrades and material architecture changes remain approval-gated. Proposed `/maint*` commands remain inactive. Emulator startup/instrumentation tests remain skipped unless the user changes that instruction.
+
+
+## 15 December 2026 — Persistent TEST history and consolidated DATA REPORT implemented
+
+- Implemented AutomatedTestRunStore.kt in PeareMichael/MyAi-source-code on main: app-private structured history, append-only runs, latest-20 retention, per-check persistence, corrupt-history preservation and interrupted-run recovery at next app launch.
+- Added separate Diagnostics actions: TEST runs local checks and saves structured results; DATA REPORT shares device diagnostics and retained test history without rerunning tests or clearing history.
+- The checks keep private content out of the stored history and honestly label AI Brain, speech recognition, multi-turn context, evolving Personality and secure update capability as NOT_INTEGRATED. TTS initialisation is explicitly not treated as proof of audible output.
+- Added unit tests for retention, partial/interrupted runs, corrupted-history handling and report formatting/privacy. GitHub Actions run #51 (ID 49671597063) for commit 472387372ec44041754ac92fc32701d4a802258e passed Android unit tests and source compilation. The updated workflow validates tests and Kotlin source compilation without packaging a debug APK; emulator tests remain skipped.
+- Updated docs/G16_MINIMAL_FEATURE_SPEC.md and T-032. Physical Samsung Galaxy A14 verification and actual report sharing remain outstanding; this increment is not a claim of device acceptance or G-03 completion.
