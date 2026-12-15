@@ -259,3 +259,13 @@ The user approved a new goal: build an installable MyAi 2.0 test app containing 
 - Define the per-feature acceptance checks before implementation. Reuse existing code and preserve behaviour; no new Gradle modules, migrations, technologies or material architecture changes without separate approval.
 - This is an intermediate integration/testing prototype, not a claim that every feature is complete or that the finished MyAi app is ready. All other approved goals and historical records remain intact.
 - Tasks T-029 to T-031 in TASKS.md track definition, implementation/integration and verification. Recording this goal does not itself authorise source-code changes.
+
+
+## Approved: G-03 Foundation Test Beta acceptance scope — 15 December 2026
+**Status: Approved by explicit user agreement (“Ok test beta i fine”).**
+
+- G-03 / M2 acceptance target is the **Foundation Test Beta**, not Full MYAI Beta 1.
+- The Foundation Test Beta must be installable and genuinely testable on the Samsung Galaxy A14 5G (4 GB RAM baseline), with verified Orientation, Memory, Diagnostics and Speech functionality, subject to the detailed acceptance checklist in T-003.
+- Genuine AI conversation/offline Brain capability and broader assistant functionality are not required to accept this foundation beta. They remain future development work and must not be represented as already delivered.
+- After G-03 is completed against the approved criteria, proceed to the already approved G-16 integrated minimal-feature test app.
+- This scope decision does not mark G-03 complete, approve release without evidence, or waive physical-device verification.
