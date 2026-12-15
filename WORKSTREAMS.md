@@ -27,7 +27,7 @@ The workstream model governs how MYAI work is performed. It does not create new 
 |---|---|---|---|
 | COORD | Defined and implemented | Operational baseline completed — checkpoint and handoffs verified | Coordination snapshot, accountable owners, dependencies and next-stream handoff recorded in CHECKPOINTS/2026-12-15-workstream-coordination.md. |
 | SFD | Existing model retained | User-confirmed finished | User identified SFD as the one finished stream. Do not reopen without a concrete gap or user request. |
-| ARC | Defined and implemented | Pending operational completion | Architecture ownership and integration controls are now specified. |
+| ARC | Defined and implemented | Operational baseline completed for G-03 — architecture baseline and boundaries verified | Current live source architecture, interfaces, data flow, integration order and risks recorded in CHECKPOINTS/2026-12-15-arc-architecture-baseline.md; no G-03 architecture blocker identified. |
 | TST | Defined and implemented | Pending operational completion | Evidence-led test and defect model is now specified. |
 | ADM | Defined and implemented | Pending operational completion | Records, repository and release administration model is now specified. |
 | SYS | Defined and implemented | Pending operational completion | In-app administration boundary and deliverables are now specified. |
