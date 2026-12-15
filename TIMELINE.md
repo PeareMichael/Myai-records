@@ -144,3 +144,11 @@ The user explicitly set the new primary goal: get a working, installable and tes
 - Clarified that this means training the MyAi-specific ChatGPT workflow, not retraining OpenAI's underlying GPT model or changing model weights.
 - Added tasks T-020 to T-024, including a capability guide, action-transparency protocol, repeatable performance review, teach/train workflow and /chatgpt review.
 - G-13 is approved but not automatically active. G-03 / M2 remains active until the user selects a different goal.
+
+## 15 December 2026 — Configuration-aware priority and L3-aware Task Line
+- User approved making /priority account for all separately activated workflow configurations when reassessing the single authoritative Task Line.
+- When /l3 is active, /priority must favour work achievable through authorised GitHub access without routine file transfers; retain physical-device tasks as awaiting user/device action and preserve tasks that require another mode or user action.
+- L3 changes practical execution route and ordering, not the overall Goal Line, task identity, history or approval boundaries.
+- /priority remains review/reprioritisation only; it recommends but does not execute work.
+- /task, /sfd and /l3 remain separate selectable commands in /c; no concatenated command is to be created.
+- Updated COMMANDS.md, TASKS.md and DECISIONS.md to make this permanent.
