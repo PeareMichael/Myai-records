@@ -262,3 +262,12 @@ The user instructed that all five discussed development areas be added as goals 
 - Recorded existing in-app status semantics, diagnostic/test capabilities, privacy exclusions, explicit user export, startup recovery behaviour and acceptance boundaries in `CHECKPOINTS/2026-12-15-sys-in-app-administration-baseline.md`.
 - Identified a concrete status inconsistency: the Diagnostics screen displays a Memory count of zero when stored JSON is malformed, while the Data Report correctly labels the count unavailable. Added a focused correction and verification requirement to existing T-032; SFD owns the source fix and TST independent retest. No source code was changed in this SYS pass.
 - All six specialist workstreams now have operational baselines: SFD user-confirmed finished; COORD, ARC, TST, ADM and SYS documented and verified. T-035's remaining work is the full `/c` command-directory reconciliation and button verification.
+
+
+## 15 December 2026 — Full MYAI command directory reconciled and rendered
+
+- Reconciled `COMMANDS.md` against prior approved command context. Restored the existing `/menu` Foundation Main Menu command, which had been missing from the authoritative register.
+- Counted 56 distinct slash-command forms, including the accepted alternate `/l3 deactive` spelling. `/sfd` is displayed once despite its standalone and alias roles. The non-slash phrase trigger “L3 is active” is treated separately.
+- Rendered the full `/c` directory in the current ChatGPT conversation with one-tap buttons for every distinct command form, including inactive L3 commands clearly labelled deactivated.
+- Each button label and its action argument use the same command string. This is a structural mapping verification; the assistant cannot simulate host-level UI taps, so client click round-trip is not independently verified.
+- Recorded implementation and limits in `CHECKPOINTS/2026-12-15-command-directory-implementation.md`; updated TASKS.md, MASTER_RECORD.md and RECOVERY.md and read them back.
