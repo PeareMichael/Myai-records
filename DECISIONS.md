@@ -179,3 +179,17 @@ The user clarified that the workflow components must not be saved or presented a
 - /priority is review/reprioritisation only; it recommends the next task but does not execute it.
 - /task, /sfd and /l3 remain separate, independently selectable /c menu commands. No concatenated command is to be created.
 - The Task Line remains the single authoritative task list. Preserve IDs, history, goal links, blockers and acceptance evidence when updating it.
+
+
+## Approved: independent Xperia L3 goal and visual progress command — 15 December 2026
+
+**Status: Approved by explicit user agreement ("Ok do this save everything").**
+
+- Establish the separate supporting goal **L3-G01 — Establish Xperia L3 as a reliable GitHub-only MyAi development control centre**.
+- Measure the goal against five equally weighted acceptance checks: authorised repository access; safe approved GitHub changes; durable commit and read-back verification; access to retained build/test outputs through GitHub; and accurate physical-device handoff handling.
+- Overall goal progress is the percentage of those five checks verified complete. The starting baseline is 0/5 (0%); no check is complete without evidence.
+- Add the standalone `/l3-progress` reporting command. It displays a visual current-session report and the separate L3-G01 goal percentage, with completed, remaining, blocked and unverified work and the next action.
+- Session progress is calculated only from explicit work items tracked in the current L3-enabled chat session. If no denominator has been established, report it as not yet measurable rather than inventing a percentage.
+- `/l3-progress` is report-only. It does not execute tasks, change the programme Goal Line, reprioritise the MyAi Task Line or displace active G-03 / M2.
+- L3-G01 is a supporting operational goal and must not interfere with or slow the main MyAi development work. Keep its progress ledger separate in `L3_PROGRESS.md`.
+- Preserve the existing independent `/task`, `/sfd` and `/l3` commands; do not combine them into one command.
