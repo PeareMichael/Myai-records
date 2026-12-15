@@ -160,3 +160,15 @@ The work includes:
 
 ## Additional goal — testable app with approved skin (15 December 2026)
 **G-14 — Deliver a testable MyAi 2.0 app using the appearance taken from the old MYAI version.** This is an additional goal; it does not replace, rewrite, reorder or cancel any existing goal. Transfer/recreate the old version's existing appearance as a visual layer over Beta 2.0; this is not a new design or an app rebuild. Preserve existing Beta 2.0 code, modules, functionality, chat input and full-screen improvements. The skin work was completed as a rapid design exercise in approximately 10 minutes; that timing describes the prior design work, not a requirement to redesign it. Use the old version as the visual reference rather than substituting a newly invented palette or layout. The target test device remains Samsung Galaxy A14 5G (4 GB RAM baseline). G-03 remains the current active programme goal unless the user separately selects G-14 as the working priority.
+
+
+## MYAI Development Roadmap — collective reference name (15 December 2026)
+
+**MYAI Development Roadmap** is the collective name for this complete programme structure:
+- **Overall Vision** — the long-term outcome MyAi is intended to become.
+- **Major Milestones** — the significant stages towards the vision.
+- **Goals** — the outcomes to achieve within each milestone.
+- **Tasks** — the practical, ordered work used to deliver the goals (maintained in TASKS.md).
+- **Future Development Ideas** — worthwhile possibilities retained for later assessment; these are not automatically approved goals or active tasks.
+
+Use **Roadmap** as the short reference. When the user says “add to roadmap”, assess the item and place it at the appropriate level (vision, milestone, goal, task or future idea). Preserve the current priority, dependencies, evidence standards and approval boundaries. Do not promote an idea or begin implementation without the required explicit approval. Reassess and update linked tasks when a goal or milestone changes.
