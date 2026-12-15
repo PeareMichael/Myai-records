@@ -76,6 +76,15 @@ No L3 session progress entries recorded yet.
 
 ## L3-G01 supporting sub-goal — Android-assisted ChatGPT continuation (record only)
 
+### Handoff behaviour to investigate
+- At the end of `/l3-auto/priority/task/sfd/l3`, when work reaches a safe stopping point, automatically determine the most appropriate next command from the latest checkpoint, current task, remaining work and blockers.
+- Display one exact next command in a clearly labelled, ready-to-copy handoff, with a brief explanation of what it resumes or starts. Prefer a one-tap Copy control where supported.
+- If work is blocked by a required decision, approval, missing information or physical-device action, explain that requirement instead of suggesting a command that bypasses it. If the task is genuinely complete, recommend the next useful approved command rather than pretending work is still underway.
+- Selecting or displaying a command does not itself count as the user continuing the conversation. The conversation continues when the command is sent as a new user message; this remains in the same chat if sent there.
+- ChatGPT cannot directly paste into its own message composer or press Send from this conversation. The initial safe workflow is therefore command suggestion plus copy, followed by the user's paste/send. The longer-term Android automation investigation may explore entering and sending the command on the Xperia L3, with wrong-chat, duplicate-send, locked-screen and approval safeguards.
+- This is a design note for the parked sub-goal only. It does not authorise implementation, installation, automatic sending, or changes to the existing L3 command/workflow.
+
+
 **Purpose:** Keep a record of a possible Android automation workflow so the user can return to it later and get help designing and implementing it.
 
 **Concept:** When an L3/MyAi workflow reaches a safe stopping point, ChatGPT selects and displays the exact next continuation command. Explore whether Android-side automation (for example, Tasker with an accessibility/input automation companion) can detect a deliberately formatted handoff, copy or enter that command into the ChatGPT message composer, and send it in the same conversation.
