@@ -85,6 +85,20 @@ The user's instruction to add all five development areas is consolidated into th
 - See [TASKS.md](TASKS.md) for the practical route to each goal.
 
 
+## Full application source delivery direction — approved 15 December 2026
+
+The user has approved a full-speed, source-first build of the complete MYAI 2.0 application so they can work directly with the source code. This direction is attached to the next achievable development sequence rather than creating a duplicate programme goal or falsely marking a prototype as the finished app.
+
+- Keep the current G-03 foundation acceptance work and the approved G-16 next-goal sequence intact.
+- G-16 is the integrated, minimum-feature checkpoint: it must provide an exercisable baseline and a stable integrated foundation, not be presented as the finished application.
+- Build G-16 with the complete application architecture and future integration in mind, reusing existing source and avoiding throwaway prototype structure.
+- Once G-16 is verified, continue directly into the full application build using the approved end reference below: Brain, Memory, evolving Personality, Orientation/Identity, usable Body/UI, Speech, Diagnostics/recovery, and controlled update capability.
+- Implement in small integrated, buildable increments with automated verification. Physical-device checks remain user-performed; emulator testing remains skipped.
+- Do not claim the full application is complete until each capability and the integrated system meet evidence-based acceptance checks.
+- The user wants source code as the primary deliverable. After each major change, ask: “Would you like a debug APK to test this change?” Do not build or provide a debug APK unless the user says yes.
+
+This changes the delivery direction and quality target; it does not silently reorder G-03/G-16, waive dependencies, approve security-sensitive implementation details, or mark any feature complete.
+
 ## Finished MyAi app — end reference
 
 The finished Android app is the product end reference for the current MyAi 2.0 programme. It should bring the following capabilities together as one coherent experience on the initial target device, Samsung Galaxy A14 5G (4 GB RAM baseline):
