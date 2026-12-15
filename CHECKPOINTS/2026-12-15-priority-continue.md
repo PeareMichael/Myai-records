@@ -38,5 +38,12 @@ Older dated instructions stating that only records work was permitted, source wo
 ## Next recommended action
 Ask the user to confirm the G-03 beta acceptance boundary (T-002). Once decided, define the acceptance checklist (T-003). In parallel where appropriate, continue T-005's remaining deterministic report-builder tests and T-027 planning/implementation within the approved scope.
 
-## Read-back verification
-This checkpoint and each changed record must be fetched from GitHub after the final writes. Record exact blob SHAs and pass/fail checks here after verification.
+## Read-back verification — passed 15 December 2026
+The following files were independently fetched from branch `main` after their final content writes. All required current-state checks passed:
+- `MASTER_RECORD.md` — blob `821ba0bbb9d1b944cce0e52d69a6013e56255f30`: current checkpoint pointer, G-03/G-16 sequence and T-001 completion verified.
+- `RECOVERY.md` — blob `4ee53585124dc8f60d5551da80c988e7d46d5efe`: current checkpoint pointer, T-001 completion and current goal sequence verified; obsolete session-closure instruction removed from current guidance.
+- `SOURCE_INVENTORY.md` — blob `f4e7dd98e66933a8701e6652dc3d771abf5a286b`: old records-only boundary marked superseded; current G-03 source-work authority and historical evidence limitations verified.
+- `LIBRARY_RECONCILIATION.md` — blob `39912cf8554f6653b010207681bbd96fc2d1a07b`: old sequence marked historical/superseded; G-03 current and G-16 next verified.
+- `TIMELINE.md` — blob `2a62c6784f2758c6711a567b861647b3870a4913`: T-001 completion and G-03/G-16 current sequence recorded.
+- `TASKS.md` — blob `e236ba0f82f4285712edc077554243276b38c381`: T-001 status is Completed — read-back verified; T-002 remains awaiting user decision.
+- This checkpoint was fetched successfully before this verification section was finalised; it must be fetched once more after this update.
