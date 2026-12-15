@@ -183,3 +183,16 @@ ROADMAP_SUGGESTIONS.md is the separate register for suggestions that need consid
 ### Interactive Roadmap Centre
 
 The `/r` command opens a selectable Roadmap Centre with sections for Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications. It is a navigation/review surface and does not change goal priority, task order, approval status or execution state. The Notifications section uses the persistent `NOTIFICATIONS.md` message board, with unique message IDs, authors, dates, optional links to Roadmap sections, unread/read/archived states, and explicit save/read-back verification. See `COMMANDS.md` and `DECISIONS.md` for the approved behaviour.
+
+
+## G-20 — Recurring MYAI Project Maintenance
+
+**Desired outcome:** Keep the MYAI codebase and Android build clean, secure, understandable and reproducible throughout development.
+
+**Recurring operating rule:** This is a standing supporting goal, not a one-time milestone. Assess whether maintenance is warranted when source changes accumulate, a build or test fails, dependencies/tooling need review, a candidate build/release is being prepared, warnings or technical debt become material, or project records drift from implementation. Carry out proportionate checks when useful; do not wait for the user to remember to request routine maintenance. Close each maintenance cycle when its scoped checks, approved fixes and report are complete, then reopen it when a new trigger arises.
+
+**Priority boundary:** G-20 supports all development goals and must not displace G-03 or G-16, interrupt focused work unnecessarily, or create a competing main development track. The assistant decides when a check is justified and explains why. This is not autonomous background monitoring; assessments occur during active work and relevant checkpoints.
+
+**Scope:** source health, safe removal proposals for genuinely unwanted code, Gradle/Android build health, dependencies and security advisories, tests and build reproducibility, repository housekeeping, record/source consistency and concise evidence-based reporting. Follow the detailed scope in FUTURE_DEVELOPMENT_IDEAS.md.
+
+**Safety:** scans and reports may be performed without destructive approval. Any code/file deletion, behaviour-changing cleanup, dependency/tool upgrade or material architecture change requires a reviewable proposal and the appropriate explicit approval. Preserve legacy repositories, Git history, records and user data. Continue to skip emulator startup/instrumentation tests unless the user changes that instruction; keep physical-device checks separate.
