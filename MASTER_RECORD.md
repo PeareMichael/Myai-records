@@ -9,11 +9,11 @@ Project: **MyAi 2.0**.
 
 ChatGPT is the primary workspace for planning, coordination, records and development. GitHub is the approved external exception for durable records, source hosting and approved release hosting. Do not move development to other external platforms without the user's approval.
 
-This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [GOALS.md](GOALS.md) as the user's permanent high-level Goal Line and [TASKS.md](TASKS.md) as the assistant-maintained execution roadmap, and [CHECKPOINTS/2026-12-15-priority-continue.md](CHECKPOINTS/2026-12-15-priority-continue.md) for the latest detailed state and conversation/assistant-behaviour handover.
+This repository, `PeareMichael/Myai-records`, is the authoritative home for current project records. Use [RECOVERY.md](RECOVERY.md) to resume from a new chat, [GOALS.md](GOALS.md) as the user's permanent high-level Goal Line and [TASKS.md](TASKS.md) as the assistant-maintained execution roadmap, and [CHECKPOINTS/2026-12-15-run191-continuation.md](CHECKPOINTS/2026-12-15-run191-continuation.md) for the latest detailed state and conversation/assistant-behaviour handover.
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-Latest session checkpoint: [15 December 2026 priority continuation](CHECKPOINTS/2026-12-15-priority-continue.md). T-001 programme-record reconciliation is complete and read-back verified; see TASKS.md and RECOVERY.md. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
+Latest session checkpoint: [15 December 2026 run 191 continuation](CHECKPOINTS/2026-12-15-run191-continuation.md). T-001 programme-record reconciliation is complete and read-back verified; see TASKS.md and RECOVERY.md. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
 
 ## 2. Current primary goal — working test beta app
 
@@ -253,7 +253,7 @@ G-03 remains the active goal and must be completed first. G-16 is next in sequen
 
 
 ## 16. Current-state reconciliation — 15 December 2026
-T-001 reconciled the current programme authority across the Master Record, Recovery Guide, Source Inventory, Library Reconciliation, Timeline, Task Register and latest checkpoint. The earlier records-only/source-work stop instruction and old sequence placing the Source Code Map before the testable app are dated historical instructions superseded by the user's explicit 14 December 2026 change to G-03 / M2. Source inspection, focused implementation, builds, automated checks and beta preparation are in scope for G-03, subject to T-002 and the existing approval boundaries. G-03 remains active; G-16 is next after G-03. The current checkpoint is `CHECKPOINTS/2026-12-15-priority-continue.md`.
+T-001 reconciled the current programme authority across the Master Record, Recovery Guide, Source Inventory, Library Reconciliation, Timeline, Task Register and latest checkpoint. The earlier records-only/source-work stop instruction and old sequence placing the Source Code Map before the testable app are dated historical instructions superseded by the user's explicit 14 December 2026 change to G-03 / M2. Source inspection, focused implementation, builds, automated checks and beta preparation are in scope for G-03, subject to T-002 and the existing approval boundaries. G-03 remains active; G-16 is next after G-03. The current checkpoint is `CHECKPOINTS/2026-12-15-run191-continuation.md`.
 
 
 ## Approved merged five-goal development sequence — 15 December 2026
