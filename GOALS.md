@@ -56,7 +56,22 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | G-02 | Develop the MyAi 2.0 Source Code Map. | M1 supporting activity | Deferred | Supporting reference work, not a gate before beta implementation. Revisit when the working beta exists or a concrete blocker requires it. |
 | G-09 | Explore a purpose-built MyAi Development Environment. | M9 | Parked idea | Retain as a future idea only; not an active development task. |
 | G-14 | Deliver a testable MyAi 2.0 app using the appearance taken from the old MYAI version, applied over the existing Beta 2.0 app without functional regression. | M2 supporting/additional outcome | Approved; not yet selected as active priority | Additional goal. Preserve every existing goal and current G-03 priority unless the user changes priority separately. |
+| G-17 | Establish MyAi's System Management Foundation: a coherent in-app management layer for configuration, module status, diagnostics, lifecycle, permissions and controlled operations. | M6 supporting foundation | Approved; pending | Build on existing Diagnostics and app infrastructure; define boundaries and acceptance checks before implementation. |
+| G-18 | Build a controlled Update File System so MyAi can export, receive, validate, preview and apply approved update packages safely, with versioning, integrity checks, clear results and recovery boundaries. | M7 | Approved; pending | Keep the current ChatGPT-mediated user-controlled workflow; direct cloud communication remains a separate future goal (G-08). Do not treat a report or update package as trusted merely because it is present. |
+| G-19 | Deliver and verify genuine message understanding and relevant responses through MyAi on the Samsung Galaxy A14 5G, including multi-turn conversation context. | M3 | Approved; pending | Extends G-10 Brain and conversation work. Must be exercised on the physical target phone; distinguish a constrained prototype from a capable AI Brain and document offline/connectivity requirements honestly. |
 | G-13 | Learn, teach and train the ChatGPT-based MyAi development partner: understand its capabilities, tools, limitations, approval boundaries and verification; review and improve how it carries out user requests. | M10 | Approved; not started | Training improves project-specific instructions, workflows and evaluations; it does not retrain OpenAI's underlying model. |
+
+## Merged five-goal development sequence — approved 15 December 2026
+
+The user's instruction to add all five development areas is consolidated into this single non-duplicative sequence. Existing goal IDs and work are reused rather than creating duplicate goals:
+
+1. **Source Code Map (G-02; task T-011):** map the live source, modules, dependencies, interfaces, reusable code and gaps. This remains deferred/supporting work and is not a gate before the current beta.
+2. **Integrated minimal-feature test app (G-16; tasks T-029–T-031):** bring exercisable minimum versions of the major features together in one installable app. G-16 remains the next programme goal after G-03.
+3. **System Management Foundation (G-17):** establish the in-app management foundation for module/configuration status, diagnostics, lifecycle and controlled operations.
+4. **Update File System (G-18):** build the controlled package/report update workflow on that foundation, with validation, integrity, preview, approval and safe application/recovery.
+5. **Phone-based understanding and response (G-19; related to G-10):** deliver genuine user-message understanding, relevant replies and multi-turn context, then verify on the physical Samsung Galaxy A14 5G.
+
+**Sequence and boundaries:** G-03 remains the current active goal. G-16 remains next after G-03. G-02 is supporting/deferred and may be advanced when it materially helps or when the user selects it; it must not displace the active G-03 focus. G-17 depends on the integrated app foundation where practical; G-18 depends on the relevant management and security foundations; G-19 builds on the Brain/conversation work in G-10 and must include physical-device evidence. Existing G-05, G-06, G-07, G-08 and other approved goals remain intact. This consolidation adds goals; it does not mark them complete, authorise a priority change, or bypass existing approval boundaries.
 
 ## Goal Line operating rules
 
