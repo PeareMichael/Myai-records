@@ -1,0 +1,42 @@
+# MYAI 2.0 — PRIORITY CONTINUATION CHECKPOINT
+Date: 15 December 2026
+Status: T-001 programme-record reconciliation completed; current-state record writes made and are being independently read back.
+
+## Current programme state
+- Active goal: G-03 / M2 — deliver a working, installable and testable foundation beta for Samsung Galaxy A14 5G (4 GB RAM baseline).
+- Approved next goal: G-16 — build an integrated test app with basic, genuinely working versions of Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech and Diagnostics/Recovery. G-16 follows G-03; it does not replace it.
+- T-001 is complete subject to the read-back checks recorded in this checkpoint.
+- T-002 remains awaiting the user's decision on the G-03 acceptance boundary. Do not choose on the user's behalf.
+- T-003 remains blocked by T-002.
+- T-005 remains in progress. Historical CI run #29 passed 46 Android unit tests, debug APK build and artifact upload for source commit d73d74674bc6a7b7ba4ce8203fe72232d34034b5. Remaining work is deterministic automated coverage for the DiagnosticsReportBuilder field/privacy contract. This is historical evidence; current live source/CI has not been inspected in this continuation.
+- T-027 Quick Test/Data Report integration remains pending.
+- T-004 physical-device smoke test on the Samsung Galaxy A14 5G remains pending user/device action.
+- T-028 practical architecture assessment remains pending and is not a full design/Source Code Map prerequisite.
+- T-029/T-030/T-031 define, build and verify G-16 after G-03.
+- L3 remains deactivated. Preserve historical L3-G01 4/5 (80%) evidence; L3-C04 remains unverified.
+- Pocket Dude remains paused. The archived Goal Model must not be used.
+
+## T-001 reconciliation performed
+Updated current-state guidance in:
+- MASTER_RECORD.md — active G-03 and next G-16 sequencing; corrected latest checkpoint link.
+- RECOVERY.md — corrected current checkpoint, task state, goal sequence and execution boundary.
+- SOURCE_INVENTORY.md — clarified historical source snapshot/CI evidence versus live source state; removed obsolete records-only source stop as current instruction.
+- LIBRARY_RECONCILIATION.md — labelled old goal sequence historical/superseded and recorded current G-03 then G-16 sequence.
+- TIMELINE.md — added dated reconciliation entry; historical entries retained.
+- TASKS.md — marked T-001 completed and read-back verified; aligned current task priority and G-03/G-16 state.
+
+## Superseded historical instructions
+Older dated instructions stating that only records work was permitted, source work must stop until the Records Foundation was complete, or that the full Source Code Map must precede the testable app remain preserved as history. They are superseded by the user's explicit 14 December 2026 decision to make the working test beta G-03 / M2 the active goal. Source inspection, focused implementation, builds, automated tests and beta preparation are in scope within G-03 and its approval boundaries.
+
+## Current approval and action boundaries
+- The T-002 acceptance decision is still required before finalising G-03 acceptance criteria.
+- No source repository, Android app code, CI workflow, APK or release artifact was changed in this continuation.
+- No current source HEAD/build status or physical-device test is asserted.
+- Continue with independently useful approved G-03 work while respecting T-002; ask the user for the unresolved scope decision when it becomes the next required input.
+- ChatGPT cannot run background work between messages or after a chat closes.
+
+## Next recommended action
+Ask the user to confirm the G-03 beta acceptance boundary (T-002). Once decided, define the acceptance checklist (T-003). In parallel where appropriate, continue T-005's remaining deterministic report-builder tests and T-027 planning/implementation within the approved scope.
+
+## Read-back verification
+This checkpoint and each changed record must be fetched from GitHub after the final writes. Record exact blob SHAs and pass/fail checks here after verification.
