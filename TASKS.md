@@ -10,7 +10,7 @@ This is the assistant-maintained execution roadmap for the user-owned Goal Line 
 
 The current scope is to be reviewed before further source implementation. The distinction between a Foundation test beta and the fully functioning MyAi Beta 1 is an open decision until the user explicitly approves it.
 
-## Priority 1 — Programme baseline and scope
+## Priority 2 — Programme baseline and scope
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
@@ -18,7 +18,16 @@ The current scope is to be reviewed before further source implementation. The di
 | T-002 | Decide and record the acceptance-level distinction between a **Foundation test beta** (installable foundation with verified Orientation, Memory, Diagnostics and Speech) and **MyAi Beta 1** (a functioning assistant with genuine offline AI conversation and the agreed broader capabilities). | G-03 | Awaiting user decision | Obtain explicit user agreement or revised direction; then update Decision Register, Master Record and acceptance checklist. |
 | T-003 | Define the minimum acceptance scope and release criteria for the next testable beta, based on existing implementation and the user's decision in T-002. | G-03 | Blocked by T-002 | Produce a concise, testable feature checklist; distinguish implemented, incomplete and future capabilities. |
 
-| T-025 | Transfer/recreate the old MYAI version's existing appearance in the current MyAi 2.0 app as a visual layer, without replacing or regressing existing functionality. | G-14 | Pending | Locate the approved skin reference/source, inspect current UI implementation, use the old version as the visual reference; do not invent a replacement visual style; preserve modules, chat input and full-screen improvements; build and test visual/function regression. Do not invent or claim the unimplemented blue speech wave. |\n\n| T-026 | Define acceptance criteria for G-14's testable app using the old-version appearance. | G-14 | Pending | Locate/inspect the old-version appearance reference and current Beta 2.0 implementation; list visual-fidelity checks, preserved functional checks, build/install evidence and Galaxy A14 physical-device checks. This task is additional and does not replace G-03 tasks. |\n\n## Priority 2 — Verify the existing Android foundation
+## Priority 1 — Transfer the old MYAI appearance into the testable app
+
+These additional G-14 tasks directly support the user's desired testable app outcome. They do not change the active programme goal G-03 or replace any existing goals.
+
+| ID | Task | Goal | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-025 | Transfer/recreate the old MYAI version's existing appearance in the current MyAi 2.0 app as a visual layer, without replacing or regressing existing functionality. | G-14 | Pending | Locate the old-version appearance reference/source, inspect current UI implementation, reproduce the old appearance faithfully; preserve modules, chat input and full-screen improvements; build and test visual/function regression. |
+| T-026 | Define acceptance criteria for G-14's testable app using the old-version appearance. | G-14 | Pending | Locate/inspect the old-version appearance reference and current Beta 2.0 implementation; list visual-fidelity checks, preserved functional checks, build/install evidence and Galaxy A14 physical-device checks. This task is additional and does not replace G-03 tasks. |
+
+## Priority 2 — Programme baseline and scope
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
@@ -26,14 +35,14 @@ The current scope is to be reviewed before further source implementation. The di
 | T-005 | Review and fill the important automated-test gaps in Speech lifecycle/error handling, Diagnostics privacy and report accuracy, Orientation persistence, app lifecycle/recovery and end-to-end behaviour. | G-03 | In progress | Extracted five-answer first-save persistence into OrientationStore and added four regression tests covering defaults, restoration/malformed fallback, trimming/five-answer persistence and overwrite protection; CI run #11 passed. Hardened AppEventLogger so new event values and legacy persisted entries reject free text/overlong values, with regression tests. Hardened SpeechController to reject blank/unready requests, report TTS errors and reset status on completion; extracted SpeechRequestPolicy with four unit tests for readiness, blank input, valid text and 3,000-character bounds. The initial CI run #18 failed on a legacy event-log fixture; corrected its line breaks in commit 48eef8161129dadc80745ac8311846713342ad38. CI run #19 for that latest commit passed Android unit tests, debug APK build and artifact upload. Added a safe bounded crash-report reader so missing/unreadable crash files cannot prevent diagnostics export, with tests for missing files, character limits and unreadable paths. Commits 363eb478ea3db43902aa816320258d01dce9b637, 262dd8ff69b2b30dba74320be82d9f7abbddba61 and c269cec6a5918714c385d96e0a94d1f76b7b25ad; CI run #23 completed successfully for commit c269cec6a5918714c385d96e0a94d1f76b7b25ad; Android unit tests, debug APK build and artifact upload passed. Speech lifecycle was subsequently extracted into an Android-independent state machine with five regression tests covering initialisation, start/completion, error, failed initialisation and shutdown/late callbacks (commits a28f02f95fb3ea7f05b40f065ac05a84b06a19f9, 906979092ff468d1a4056f6824b266c00e0c52d7 and 35cf16cb4fb14b579ef95051645b11d21bf05f3f). Additional event-log hardening now re-sanitises persisted entries before every rewrite, with a regression test for disk contents changed after logger initialisation (commits 60ff0f22f143a37e4074109e2ebbf0b44b18aced, 58dceb43cb1fc500f05789f16ad4862681795d7e and fixture correction d73d74674bc6a7b7ba4ce8203fe72232d34034b5). CI run #28 failed on the legacy fixture's newline escaping; the fixture was corrected in commit d73d74674bc6a7b7ba4ce8203fe72232d34034b5. CI run #29 (ID 49434338582) completed successfully for that latest commit: all 46 Android unit tests passed, debug APK build passed and artifact upload passed. The DiagnosticsReportBuilder fields and privacy disclosure were manually checked against the current implementation and manifest; no mismatch was found. Remaining: add deterministic automated coverage for the report builder's field/privacy contract where it can be tested without an Android runtime. Physical TTS engine behaviour remains a separate T-004 device check. |
 | T-006 | Review diagnostics edge cases, including malformed-memory reporting and crash-handler lifecycle/re-registration behaviour. | G-03 | Completed (CI verified) | Commit 97a36bc2c873116e5a84727739d791e237636053; regression tests, Android unit tests, debug APK build and artifact upload all passed in GitHub Actions run #7. Physical-device behaviour remains covered separately by T-004. |
 
-## Priority 3 — Define the minimum working Brain
+## Priority 4 — Define the minimum working Brain
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
 | T-007 | Evaluate a practical offline Brain approach for the Galaxy A14 5G 4 GB RAM baseline. | G-03, G-10 | Pending | Compare feasible local runtime/model sizes, RAM/storage use, response speed, licensing/packaging constraints and integration effort; recommend a realistic option with evidence. |
 | T-008 | Specify the minimum end-to-end assistant conversation flow. | G-03, G-10 | Pending | Define text input, Brain response, controlled Memory retrieval/persistence and speech output; distinguish implemented wiring from design-only items. |
 
-## Priority 4 — Essential architecture and beta release controls
+## Priority 5 — Essential architecture and beta release controls
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
 |---|---|---|---|---|
