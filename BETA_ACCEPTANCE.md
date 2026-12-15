@@ -81,7 +81,7 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - Physical-device smoke testing remains pending under T-004 and requires the user to install the artifact on the Galaxy A14 5G and report the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
 
 
-## Latest candidate evidence — 15 December 2026
+## Previous candidate evidence — run #184 (15 December 2026)
 
 - Live source branch: `PeareMichael/myai-growing-mind` / `myai-2.0-v0.2-foundation`.
 - Source commit: `d12de1919c3bf01c94eee6a3d0747841103b35b8`.
@@ -91,3 +91,16 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - Source build configuration identifies this candidate as version `0.2.2`, versionCode `4`, application ID `com.myai.app`.
 - The user confirmed the APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the Samsung Galaxy A14 5G remain unverified and are the next required acceptance action.
 - Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49509004110.
+
+
+## Latest automated candidate evidence — run #191 (15 December 2026)
+
+- Source repository: `PeareMichael/myai-growing-mind` (preserved legacy repository; this record reflects existing historical build evidence and does not authorise further writes to that repository).
+- Branch: `myai-2.0-v0.2-foundation`.
+- Source commit: `7772c0d1fb83ad9210329ce86eafafbc273bdd16`.
+- GitHub Actions run #191 (ID `49512901768`) completed successfully. Android unit tests passed; debug APK build and artifact upload passed. Emulator startup/instrumentation was skipped under the user's instruction.
+- Artifact: `myai-2.0-debug`, ID `16863779843`, 9,157,421 bytes, SHA-256 `e54e10eaed48e5cf3d09e8e2abea12f9895b5d85032159ae793bf3244e51711c`; expires 15 March 2027.
+- App version remains `0.2.2` (versionCode `4`), application ID `com.myai.app`.
+- This is the newest CI artifact identified in the current records. The user confirmed downloading run #184, not run #191; do not assume the latest artifact has been downloaded or installed.
+- Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49512901768.
+- This evidence establishes unit-test, debug-build and artifact-upload success only. Installation, launch, real persistence, audible TTS, Diagnostics sharing and physical Galaxy A14 behaviour remain unverified.
