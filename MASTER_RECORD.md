@@ -239,3 +239,8 @@ The user requested a temporary quick-test objective with an approximately 15-min
 ## Future development ideas register — 15 December 2026
 
 A dedicated `FUTURE_DEVELOPMENT_IDEAS.md` register has been created. It preserves the proposed reusable MYAI in-app automated test engine, five test groups (app health, module, integration, functionality/regression, performance/stability), Quick Test/Full Test/Individual Test/Test History interfaces, PASS/FAIL/SKIP reporting, privacy and non-destructive safeguards, and the distinction between runtime checks and GitHub Actions/Gradle/JUnit or instrumentation tests. These are future ideas, not automatic implementation approval or active Task Line items. The temporary G-15 objective remains separately governed by its existing scope and priority.
+
+
+## Approved G-15 integration — Quick Test results in the Data Report (15 December 2026)
+
+The user clarified that the in-app Quick Test and existing Data Report must work together. The Quick Test button triggers safe runtime checks; their structured results flow into the existing Data Report builder. One combined report presents the existing app/device/module diagnostics alongside the latest Quick Test run timestamp, overall outcome, totals, per-check PASS/FAIL/WARN/SKIP status, duration where available and concise details. No separate Quick Test report destination is to be created. If no test has run, the report must state that; stale results must not appear as current. Preserve existing privacy boundaries and distinguish in-app runtime checks from CI/build-time, instrumentation and physical-device tests. This integration is included in G-15/T-027; broader future testing interfaces remain ideas only.
