@@ -8,7 +8,7 @@ This is the assistant-maintained execution roadmap for the user-owned Goal Line 
 
 **M2 / G-03 — Get the MyAi 2.0 app testable: build a working, installable and testable beta app.** See [GOALS.md](GOALS.md) for the full user-owned Goal Line and major milestones.
 
-The current scope is to be reviewed before further source implementation. The distinction between a Foundation test beta and the fully functioning MyAi Beta 1 is an open decision until the user explicitly approves it.
+The current G-03 scope remains the foundation test beta and its acceptance criteria must be recorded before implementation. The user has approved G-16 as the next programme goal after G-03: an integrated test app with basic working versions of every major feature. G-16 does not replace the current G-03 work.
 
 ## Priority 3 — Programme baseline and scope
 
@@ -144,4 +144,16 @@ This is a separate, lightweight supporting workstream. It is not part of G-03's 
 | L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Verified | 20% |
 
 **Headline progress:** 4/5 verified checks = 80%. L3-C04 remains unverified until required build/test outputs are retained and retrievable from a durable GitHub repository location or Release. See `L3_PROGRESS.md` for evidence. This supporting register does not replace the single programme Task Line.
+
+
+
+## Next programme goal — G-16: integrated minimal-feature test app (after G-03)
+
+G-16 is approved as the next goal to complete once the current G-03 foundation beta is accepted. The purpose is to get a small but genuinely exercisable baseline of every major MyAi feature into one installable app, so integration and end-to-end behaviour can be tested before individual features are fully developed. This is a staged prototype, not a full-featured release. G-03 remains the active goal until completed.
+
+| ID | Task | Goal | Status | Remaining work / acceptance evidence |
+|---|---|---|---|---|
+| T-029 | Define the minimal-feature inventory and acceptance checks for the G-16 all-features test app. | G-16 | Pending — next after G-03 | Inspect the current source and map the smallest genuinely working baseline for Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery. For each, define a demonstrable user-visible behaviour, dependencies, safe boundaries and test evidence. Identify temporary/mock constraints explicitly; a non-exercisable placeholder does not count. |
+| T-030 | Build and integrate the minimal-feature test app. | G-16 | Pending — after T-029 and G-03 | Reuse existing modules and preserve behaviour. Implement only the agreed minimum missing functionality, integrate all feature baselines in the existing single app/central-Core architecture, then build and test the integrated app. No new Gradle modules, migrations, new technologies or material architecture changes without explicit approval. |
+| T-031 | Verify the integrated G-16 test app on the target device. | G-16 | Pending — after T-030 | Run automated tests and a physical Samsung Galaxy A14 5G smoke test; verify each minimal feature independently and in an end-to-end flow. Record APK/commit, PASS/FAIL/WARN/SKIP results, limitations, memory/performance observations and device evidence. Do not claim physical testing until the user performs it and reports results. |
 
