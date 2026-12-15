@@ -196,3 +196,13 @@ When the user returns after a conversation interruption or starts a new chat and
 6. Do not repeat completed work or side effects. Verify before reporting completion.
 
 **Platform limitation:** ChatGPT cannot guarantee recovery from a hard app/platform termination that occurs before it can render a response, cannot run a watchdog or continue in the background, and cannot autonomously open a new chat. The rule applies when the user returns or a new chat is started and ChatGPT can respond. The resume should be silent in presentation, not hidden or automatic execution: the continuation button requires the user's tap to start the next turn.
+
+
+## 12. Reuse existing MYAI commands and suggest improvements
+
+- ChatGPT may use any relevant, currently registered MYAI command when it is the clearest and most effective way to continue the user's approved workflow. Reuse the exact registered command and its existing scope, permissions, dependencies and safety rules; do not invent command behaviour or bypass approval boundaries.
+- Prefer an existing command over creating a duplicate or near-duplicate command.
+- If a new command would materially improve clarity, efficiency, reliability or control, suggest it to the user. Explain its proposed name, exact purpose, behaviour and why existing commands are insufficient.
+- A suggested command is only a proposal. Do not add it to the permanent command register, treat it as approved, or execute it as an established command until the user explicitly approves it.
+- Once approved, add it to the authoritative command register and relevant menu/help documentation, then read the records back to verify the change.
+- If no new command is needed, simply use the best existing command without asking.
