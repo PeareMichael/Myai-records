@@ -254,3 +254,7 @@ G-03 remains the active goal and must be completed first. G-16 is next in sequen
 
 ## 16. Current-state reconciliation — 15 December 2026
 T-001 reconciled the current programme authority across the Master Record, Recovery Guide, Source Inventory, Library Reconciliation, Timeline, Task Register and latest checkpoint. The earlier records-only/source-work stop instruction and old sequence placing the Source Code Map before the testable app are dated historical instructions superseded by the user's explicit 14 December 2026 change to G-03 / M2. Source inspection, focused implementation, builds, automated checks and beta preparation are in scope for G-03, subject to T-002 and the existing approval boundaries. G-03 remains active; G-16 is next after G-03. The current checkpoint is `CHECKPOINTS/2026-12-15-priority-continue.md`.
+
+
+## Approved merged five-goal development sequence — 15 December 2026
+The user approved consolidating the discussed development steps into five non-duplicative goals: G-02 Source Code Map (existing, supporting/deferred); G-16 integrated minimal-feature test app (existing, next after G-03); G-17 System Management Foundation (new); G-18 controlled Update File System (new); and G-19 physical-phone message understanding and response with multi-turn context (new, extending G-10). G-03 remains active. The new goals do not change current priority or authorise implementation beyond existing approval boundaries. See GOALS.md, TASKS.md and DECISIONS.md.
