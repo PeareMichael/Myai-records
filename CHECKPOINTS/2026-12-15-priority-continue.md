@@ -47,3 +47,10 @@ The following files were independently fetched from branch `main` after their fi
 - `TIMELINE.md` — blob `2a62c6784f2758c6711a567b861647b3870a4913`: T-001 completion and G-03/G-16 current sequence recorded.
 - `TASKS.md` — blob `e236ba0f82f4285712edc077554243276b38c381`: T-001 status is Completed — read-back verified; T-002 remains awaiting user decision.
 - This checkpoint was fetched successfully before this verification section was finalised; it must be fetched once more after this update.
+
+
+## 15 December 2026 — Foundation Test Beta scope and checklist
+- User approved Foundation Test Beta for G-03: verified Orientation, Memory, Diagnostics and Speech (current Speech scope is text-to-speech output). Genuine AI conversation/offline Brain is excluded from G-03 acceptance.
+- T-002 completed and verified in the decision, goal, task, master, recovery and timeline records.
+- T-003 completed as a checklist-definition task. `BETA_ACCEPTANCE.md` records observable checks and separates automated/CI evidence from physical-device evidence. The existence of source implementations/tests is not equivalent to functional acceptance.
+- Next priority is T-004 physical target-device smoke test on Samsung Galaxy A14 5G, with actual audible TTS, persistence and diagnostics export checks. T-027 Quick Test/Data Report integration remains pending.
