@@ -49,7 +49,11 @@ This register preserves future ideas for later review. Entries here are proposal
 
 ### Result reporting
 
-Each check should report PASS, FAIL or SKIP with a short explanation. Show totals and actionable failure details. A check must only report PASS after actually exercising and verifying the behaviour; module presence alone is not evidence of correct operation. Clearly distinguish runtime checks, build-time tests, emulator/instrumentation tests and physical-device tests.
+Each check should report PASS, FAIL, WARN or SKIP with a short explanation. Show totals and actionable failure details. A check must only report PASS after actually exercising and verifying the behaviour; module presence alone is not evidence of correct operation. Clearly distinguish runtime checks, build-time tests, emulator/instrumentation tests and physical-device tests.
+
+### Integration with the existing Data Report
+
+The Quick Test should feed its structured results into the existing Data Report/Diagnostics report pipeline. The button triggers the tests; the existing report builder produces one combined report containing the normal app/device/module diagnostics and a clearly labelled Quick Test section. Include run timestamp, overall outcome, totals, per-check status, duration where available and concise details. If no test has run, say so; never present stale results as the latest run. Keep execution separate from report formatting and do not create a competing report destination. Preserve all existing privacy boundaries.
 
 ### Architecture and implementation notes
 
@@ -63,4 +67,4 @@ Each check should report PASS, FAIL or SKIP with a short explanation. Show total
 
 ### Relationship to current work
 
-This is a future development idea and design direction only. It does not by itself authorise source-code changes or make the full engine an active goal. The separately recorded temporary G-15 objective remains the current approved quick-test task and should be handled according to its own scope and priority. Any broader permanent engine, Full Test, Individual Test and Test History implementation should be reviewed and explicitly approved before being added to the active Task Line.
+This is a future development idea and design direction only. It does not by itself authorise source-code changes or make the full engine an active goal. The separately recorded temporary G-15 objective remains the current approved quick-test task and should be handled according to its own scope and priority. The user has explicitly directed that its results must integrate into the existing Data Report as one combined diagnostics-and-test report; this is part of G-15/T-027, not a separate report system. Any broader permanent engine, Full Test, Individual Test and Test History interface implementation should be reviewed and explicitly approved before being added to the active Task Line.
