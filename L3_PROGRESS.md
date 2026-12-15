@@ -1,6 +1,6 @@
 # L3 PROGRESS LEDGER
 
-**Workstream status: DEACTIVATED by user instruction on 15 December 2026.** Do not run L3 coordination, L3-specific execution or L3 continuation workflows unless the user explicitly reactivates L3. Preserve the historical acceptance score (4/5 = 80%) and evidence below; deactivation does not erase completed work or mark the remaining check complete. The L3-C04 item remains historically unverified.
+**Workstream status: ACTIVE by explicit user instruction `/l3 active` on 15 December 2026.** Parallel-development coordination is enabled for ChatGPT-side task selection. L3's independent task line and workflow remain under the user's control; do not modify them. Preserve the historical acceptance score (4/5 = 80%) and evidence below; deactivation does not erase completed work or mark the remaining check complete. The L3-C04 item remains historically unverified.
 
 Purpose: track the independent supporting goal L3-G01 and per-chat L3 session progress. This ledger does not replace or modify the MyAi programme Task Line.
 
@@ -127,3 +127,11 @@ No L3 session progress entries recorded yet.
 - Important behaviour rule: “Wait we need to tlk firist” means stop execution and discuss. A newer explicit stop overrides an earlier continue command.
 - User wants a prominent one-tap CONTINUE button at safe stopping points across meaningful MyAi workflows. It must submit the exact full continuation command in the same conversation and recover the latest checkpoint before continuing; it must not bypass essential user decisions/approvals or imply background execution. See COMMANDS.md and the latest checkpoint.
 - L3-G01 score remains 4/5 = 80%; L3-C04 remains unverified. This session does not change that score.
+
+
+### 15 December 2026 — Workstream reactivated
+- User explicitly invoked `/l3 active`.
+- Reactivated parallel-development coordination between L3's independent task line and ChatGPT's task line.
+- This changes ChatGPT-side task selection only; it does not control L3 or change its task order, priorities, scope or workflow.
+- Historical L3-G01 progress remains 4/5 = 80%; L3-C04 remains unverified. No acceptance evidence changed.
+- The available shared ledger does not identify L3's active task or confirmed next 3–5 tasks. Do not guess or claim live awareness; obtain its latest shared progress before selecting potentially overlapping work.
