@@ -1,0 +1,80 @@
+# MYAI 2.0 — FOUNDATION TEST BETA ACCEPTANCE CHECKLIST
+
+Date: 15 December 2026
+Goal: G-03 / M2
+Approved target: Foundation Test Beta
+Target baseline: Samsung Galaxy A14 5G (4 GB RAM), Android 15
+
+## Acceptance boundary
+
+This beta is a practical, installable foundation test build. Its required functional areas are Orientation, Memory, Diagnostics and Speech (text-to-speech output). Genuine AI conversation, offline inference, speech recognition/input, Learning, evolving Personality/Mood and the full integrated feature set are not required for G-03 acceptance; they remain future work, including G-16's integrated minimal-feature test app.
+
+A feature is not accepted merely because its screen, status label or code exists. The relevant action must be exercised and its result observed. CI evidence and physical-device evidence must be reported separately.
+
+## Required functional checks
+
+### 1. App launch and navigation
+- [ ] Debug/beta APK builds reproducibly from the recorded source revision.
+- [ ] APK installs and launches on the Samsung Galaxy A14 5G.
+- [ ] Home, Orientation, Memory and Diagnostics pages can be opened and navigated without a crash.
+- [ ] App remains usable after navigating between pages and returning Home.
+
+### 2. Orientation
+- [ ] Five orientation questions are displayed.
+- [ ] User can enter answers and save all five.
+- [ ] Saved answers remain after leaving the page and restarting the app.
+- [ ] A second save cannot silently overwrite the original answers in this foundation prototype.
+- [ ] Empty/incomplete answers cannot be saved.
+
+### 3. Memory
+- [ ] User can create and save records in the distinct Fact, Experience and Imagination categories.
+- [ ] Saved records remain after leaving the page and restarting the app.
+- [ ] User can view and search saved records.
+- [ ] User can export records as JSON.
+- [ ] User can delete a selected record only after confirming the delete action.
+- [ ] Malformed stored JSON is surfaced safely; save/delete are disabled and original stored content is not silently replaced.
+- [ ] The three memory categories remain distinct.
+
+### 4. Diagnostics
+- [ ] User can generate and share a diagnostics report from the app.
+- [ ] Report identifies app/build and device/Android details, available resource information, Orientation state, Memory record count, Speech readiness, recent operational event names and crash status.
+- [ ] Report includes the privacy disclosure.
+- [ ] Report excludes memory text, orientation answers and conversation transcripts; it must not expose credentials, account identifiers or private user content.
+- [ ] Report accurately labels Offline AI as not integrated; it must not imply a working Brain exists.
+
+### 5. Speech — current scope is text-to-speech output
+- [ ] Speech engine initialisation result is reflected accurately in the UI/status.
+- [ ] User can request spoken output for non-empty typed text.
+- [ ] On the target phone, audible speech is produced through the available Android TTS engine.
+- [ ] Completion, failure and unavailable/not-ready states are handled without crashing.
+- [ ] Speech controller shuts down safely when the Activity is destroyed.
+
+## Verification evidence required
+
+### Automated / CI
+- [ ] Relevant unit tests pass for Memory repository/rules, Orientation persistence, Speech lifecycle/request policy and Diagnostics report formatting/privacy.
+- [ ] Android debug APK build passes.
+- [ ] CI run URL/ID, source commit and artifact identity are recorded.
+- Automated tests do not substitute for the device checks below.
+
+### Physical target-device verification
+- [ ] Install the exact recorded APK on Samsung Galaxy A14 5G (4 GB baseline).
+- [ ] Exercise all five functional areas above on-device, including persistence across app restart.
+- [ ] Confirm actual audible TTS output on the phone.
+- [ ] Generate and inspect/share the diagnostics report from the phone.
+- [ ] Record Android version, app version, APK/source commit, pass/fail/warn outcomes and any defects.
+- [ ] Re-test any fixed failures before acceptance.
+
+## Explicitly outside G-03 acceptance
+- Genuine AI conversation or offline model inference.
+- Speech recognition / voice input.
+- Complete Learning, Personality, Mood or all-feature integrated operation.
+- Secure direct cloud communication, encryption migration or full backup/recovery.
+
+These remain future programme work; G-16 is the approved next goal after G-03.
+
+## Current evidence state at checklist creation
+- CI run #32 was previously recorded as passing Android unit tests, debug APK build and artifact upload at source commit `1e6123af7664489695d4ef978c90eef5e37c9ec3`.
+- Existing source inspection confirms implementations for Orientation, local Memory, Diagnostics report generation and Android TextToSpeech output, plus focused unit tests.
+- The above evidence does not establish physical installation, actual audible TTS, full on-device workflows or final beta acceptance.
+- Physical-device smoke testing remains pending under T-004. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
