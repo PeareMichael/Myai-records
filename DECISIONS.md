@@ -342,3 +342,15 @@ These are future design directions to be refined when the relevant goals are sch
 - Every entry receives a unique RS identifier, a status, rationale/context, logical Roadmap destination and next attention/action.
 - When the user asks for “roadmap suggestions” (or equivalent), retrieve the register, cross-check linked goals/tasks where needed, and show all outstanding items grouped into: **Needs your decision**, **Future attention**, **Ready to add to the active Roadmap**, and **Completed or closed**. Keep completed/closed items out of the outstanding groups while retaining their history.
 - Review the register when requested, during a roadmap review, or when a relevant milestone/goal is reached. Do not imply background monitoring.
+
+## Approved: interactive Roadmap Centre and Notifications — 15 December 2026
+
+**Status:** Approved by explicit user instruction.
+
+- Add `/r` as the entry command for an interactive **MYAI Development Roadmap Centre**, styled like `/c`.
+- Provide selectable buttons for Overall Vision, Major Milestones, Goals, Tasks, Roadmap Suggestions and Notifications.
+- Section navigation is read/review only. It must not silently change goal priority, reorder tasks, approve suggestions or initiate implementation.
+- Add a persistent Notifications message board using `NOTIFICATIONS.md`. Messages carry a unique ID, date, author, exact content, optional related section/reference and status (unread, read or archived).
+- The user can leave messages; the assistant can leave a message only when explicitly asked. Save only supplied/approved message content. Preserve history and archive rather than delete.
+- Provide viewing, unread count, mark-read and archive behaviour. Verify every durable write by reading it back.
+- This is an in-project message board, not push notifications or delivery to external recipients; no background monitoring or notification delivery is implied.
