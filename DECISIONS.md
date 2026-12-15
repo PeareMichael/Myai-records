@@ -193,3 +193,11 @@ The user clarified that the workflow components must not be saved or presented a
 - `/l3-progress` is report-only. It does not execute tasks, change the programme Goal Line, reprioritise the MyAi Task Line or displace active G-03 / M2.
 - L3-G01 is a supporting operational goal and must not interfere with or slow the main MyAi development work. Keep its progress ledger separate in `L3_PROGRESS.md`.
 - Preserve the existing independent `/task`, `/sfd` and `/l3` commands; do not combine them into one command.
+
+
+## Additional goal G-14 — testable app with quick skin (15 December 2026)
+**Status: Added by explicit user direction. This is an additional goal, not a change to existing goals.**
+
+Add G-14: deliver a testable MyAi 2.0 app with the approved quick skin created in approximately 10 minutes. Apply the skin as a visual layer over existing Beta 2.0, preserving existing code, modules, functionality, chat input and full-screen improvements. Visual direction: warm cream background, softer amber/brown accents, dark text and simple vertical layout. The blue speech wave remains unimplemented/unverified. Target device remains Samsung Galaxy A14 5G (4 GB RAM baseline).
+
+Do not rewrite, replace, reorder or cancel any existing goals. G-03 remains active and its T-002 scope decision remains awaiting the user. G-14 is added to the Goal Line and Task Line as a separate additional goal; it is not automatically made the active programme priority.
