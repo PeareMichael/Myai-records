@@ -24,7 +24,7 @@ The current scope is to be reviewed before further source implementation. The di
 |---|---|---|---|---|
 | T-004 | Prepare and carry out a manual physical-device smoke test on the Samsung Galaxy A14 5G (4 GB RAM). | G-03 | Pending | Install the identified APK; test install/launch, navigation, Orientation, Memory persistence and corruption handling, Speech, Diagnostics export and offline behaviour. Record device, APK/commit and results. |
 | T-005 | Review and fill the important automated-test gaps in Speech lifecycle/error handling, Diagnostics privacy and report accuracy, Orientation persistence, app lifecycle/recovery and end-to-end behaviour. | G-03 | Pending | Inspect existing tests first; add focused tests only for genuine gaps and record actual test results. |
-| T-006 | Review diagnostics edge cases, including malformed-memory reporting and crash-handler lifecycle/re-registration behaviour. | G-03 | Pending | Verify that diagnostics do not misrepresent corrupted data and that Activity recreation cannot create unsafe handler chains; add regression tests/fixes if needed. |
+| T-006 | Review diagnostics edge cases, including malformed-memory reporting and crash-handler lifecycle/re-registration behaviour. | G-03 | In progress | Implemented explicit unreadable-memory status in diagnostics and a process-wide crash handler that updates its destination on Activity recreation; regression tests added. Await GitHub Actions test/build result and read-back verification. |
 
 ## Priority 3 — Define the minimum working Brain
 
