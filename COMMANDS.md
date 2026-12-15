@@ -26,6 +26,7 @@ Commands are conversational workflow conventions. They are not native ChatGPT co
 - `/plan` — create or revise a practical task plan.
 - `/audit` — inspect records, repositories or process consistency.
 - `/optimise` — find the fastest practical improvement without unnecessary scope.
+- `/speed` — present practical execution-speed options and recommend one before acting; after the user approves a mode, show the dependency breakdown and proceed within that mode. **Every option and the approved plan must include an estimated time**: give a realistic range for the next deliverable and, where useful, the full goal; state the key assumptions, confidence (high/medium/low), and what is included or excluded. Separate estimated active work time from elapsed time that depends on GitHub/CI queues, downloads, user responses or physical-device testing. Recalculate the estimate when new evidence, failures or scope changes materially affect it. Never present estimates as guarantees or claim background progress.
 - `/chatgpt review` — review how ChatGPT handled a task: explain the actual tools/functions used, information accessed, changes attempted/completed, approval boundaries, verification, limitations and improvements. Never claim unperformed actions or expose hidden internal reasoning.
 - `/chatgpt update` — work on the approved ChatGPT workspace/system update.
 - `/stop update` — stop that update workflow.
