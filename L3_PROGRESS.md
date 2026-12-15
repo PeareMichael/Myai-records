@@ -1,5 +1,7 @@
 # L3 PROGRESS LEDGER
 
+**Workstream status: DEACTIVATED by user instruction on 15 December 2026.** Do not run L3 coordination, L3-specific execution or L3 continuation workflows unless the user explicitly reactivates L3. Preserve the historical acceptance score (4/5 = 80%) and evidence below; deactivation does not erase completed work or mark the remaining check complete. The L3-C04 item remains historically unverified.
+
 Purpose: track the independent supporting goal L3-G01 and per-chat L3 session progress. This ledger does not replace or modify the MyAi programme Task Line.
 
 ## L3-G01 — Xperia L3 GitHub-only MyAi development control centre
@@ -31,6 +33,11 @@ Purpose: track the independent supporting goal L3-G01 and per-chat L3 session pr
 ## Session history
 
 No L3 session progress entries recorded yet.
+
+### 15 December 2026 — Workstream deactivated
+- User issued `/l3 deactive`.
+- L3 supporting workstream and coordination are now deactivated. No further L3 task execution or automatic L3 coordination should occur until the user explicitly reactivates it.
+- Historical L3-G01 evidence remains 4/5 = 80%; L3-C04 remains unverified. No acceptance evidence was changed or deleted.
 
 
 ## Session history
