@@ -9,6 +9,15 @@
 - A button is a user-triggered new turn, not direct execution, background work, or approval. It must not bypass approval, permissions, missing information, physical-device actions or other blockers.
 - This rule applies in all chats and workflows, not only MYAI tasks.
 
+## Download and APK button rule
+
+- Whenever the assistant tells the user to download an APK, app build, generated file or other downloadable artifact, provide a clearly labelled one-tap download button whenever the interface supports it.
+- The button must open the exact, verified download URL or the verified page that contains the download. Prefer a direct artifact download link when one is available and verified.
+- If the only verified route is a GitHub Actions run or release page, the button must open that page and the assistant must briefly tell the user where to select the artifact; do not describe this as a direct download.
+- Never invent, guess or reconstruct an artifact URL. Check the current build/release and use a known verified destination. If no verified destination is available, say so and provide the best verified page or explain what must be checked first.
+- For MYAI APK instructions, label the button clearly (for example, **DOWNLOAD MYAI APK**) and identify the build/run and artifact name in the surrounding text so the user can distinguish the correct build.
+- This rule applies to APKs and all other downloadable deliverables, not only MYAI.
+
 ## Stop-and-continue button rule
 
 - Whenever the assistant must stop or reaches a response boundary while useful, approved work remains unfinished, it must clearly state that it has stopped and why, save or update a recoverable checkpoint when relevant, and provide a prominent one-tap **CONTINUE** button.
