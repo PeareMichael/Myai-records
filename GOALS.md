@@ -133,7 +133,7 @@ The work includes:
 
 **Boundaries:** This improves the MyAi-specific ChatGPT workflow. It cannot retrain OpenAI's underlying GPT model, change model weights, expose hidden chain-of-thought or private system instructions, guarantee perfect future behaviour, or run background work.
 
-**Separate training component:** `CHATGPT_USER_ACTION_BUTTON_SYSTEM.md` defines the user-facing button workflow for approvals, choices, missing information, physical-device actions and user verification. It is a G-13 collaboration convention, not part of the Android app or main command register.
+**Separate training components:** `CHATGPT_SETTINGS_MENU.md` defines `/chatgpt` as the settings/menu command for this G-13 component. `CHATGPT_USER_ACTION_BUTTON_SYSTEM.md` defines the action-button workflow and silent-resume/continuation rules. These are ChatGPT collaboration conventions, not part of the Android app or main command register.
 
 **Acceptance evidence:** a capability/limitations guide, action-transparency checklist, repeatable performance review, documented improvements based on actual results, and representative verification of the User Action Button System (T-036).
 
