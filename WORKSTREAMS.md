@@ -25,7 +25,7 @@ The workstream model governs how MYAI work is performed. It does not create new 
 
 | Stream | Model status | Operational status | Notes |
 |---|---|---|---|
-| COORD | Defined and implemented | In progress | First stream to operationalise under this model. |
+| COORD | Defined and implemented | Operational baseline completed — checkpoint and handoffs verified | Coordination snapshot, accountable owners, dependencies and next-stream handoff recorded in CHECKPOINTS/2026-12-15-workstream-coordination.md. |
 | SFD | Existing model retained | User-confirmed finished | User identified SFD as the one finished stream. Do not reopen without a concrete gap or user request. |
 | ARC | Defined and implemented | Pending operational completion | Architecture ownership and integration controls are now specified. |
 | TST | Defined and implemented | Pending operational completion | Evidence-led test and defect model is now specified. |
