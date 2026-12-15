@@ -28,7 +28,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | Milestone | Major outcome | Goals | Status / completion evidence |
 |---|---|---|---|
 | M1 — Records and development foundation | Establish reliable project records, decisions, source foundations and a repeatable development workspace. | G-01; G-02 supporting | Records Foundation completed. Source Code Map remains deferred/supporting work and is not a prerequisite to current beta work. |
-| M2 — Working, testable Android app | Deliver a coherent, installable and genuinely testable MyAi 2.0 beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | G-03 | Active. Requires build evidence, working feature checks and physical-device test evidence; CI alone is insufficient. |
+| M2 — Working, testable Android app | Deliver a coherent, installable and genuinely testable MyAi 2.0 beta on the Samsung Galaxy A14 5G (4 GB RAM baseline), followed by an integrated minimal-feature test app. | G-03; G-16 | G-03 active; G-16 is the next goal after G-03. Requires build evidence, working feature checks and physical-device test evidence; CI alone is insufficient. |
 | M3 — Core intelligence and conversation | Give MyAi a practical Brain capable of genuine assistant conversation, initially offline where feasible. | G-04; G-10 | Pending. Requires a selected feasible runtime/model, end-to-end input/response flow and verified operation on the target baseline. |
 | M4 — Memory and learning | Develop controlled learning from relevant experiences and feedback, with traceable and safe use of Memory. | G-11 | Future. Requires defined learning boundaries, user controls, evaluation and protection against unsupported facts or unwanted changes. |
 | M5 — Human-like evolving Personality | Develop the approved evolving Personality direction, including bounded drives, emotional memory and consistency. | G-05 | Future. Design direction approved; implementation and evaluation remain future work. |
@@ -43,8 +43,9 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | Goal ID | Goal / desired outcome | Milestone | Status | Notes |
 |---|---|---|---|---|
 | G-01 | Complete the MyAi 2.0 Records Foundation. | M1 | Completed | Permanent records and recovery foundation established. |
-| G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | M2 | Active | Current practical programme goal. Exact acceptance boundary between a Foundation test beta and full MyAi Beta 1 remains awaiting the user's decision. |
+| G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable foundation beta on the Samsung Galaxy A14 5G (4 GB RAM baseline). | M2 | Active | Current goal. Complete this foundation stage first; do not confuse it with the later all-features minimal prototype G-16. |
 | G-04 | Resume and advance MyAi 2.0 development beyond the testable foundation. | M3–M6 | Pending | Broad continuation goal covering the next major capability-development stages. Detailed outcomes are represented by G-10, G-11, G-05 and G-12. |
+| G-16 | Build an integrated MyAi 2.0 test app with basic, minimal working versions of every major feature so the whole system can be exercised together. | M2 extension / next after G-03 | Next — after G-03 | Approved as the next programme goal to complete after the current foundation beta. Each feature must have a small, demonstrable baseline implementation; this is a prototype/testing stage, not the finished versions. |
 | G-10 | Develop MyAi's Core Intelligence: a genuine working Brain and end-to-end assistant conversation capability. | M3 | Pending | Offline-first is preferred; feasibility on the 4 GB device must be evaluated rather than assumed. |
 | G-11 | Develop MyAi's Learning System: controlled learning from experiences and feedback while preserving provenance, user control and protected Identity. | M4 | Future | New goal approved as part of the programme roadmap; detailed design and implementation remain future work. |
 | G-05 | Develop the approved human-like evolving Personality system. | M5 | Future | Design direction approved; includes bounded internal drives, emotional memory and personality consistency, with safeguards. |
@@ -84,6 +85,24 @@ The finished Android app is the product end reference for the current MyAi 2.0 p
 
 This is the end reference, not a requirement to implement every capability in the current beta. Preserve the existing goals and their IDs; use the milestone roadmap to deliver the capabilities in manageable stages. Any new goal or change to the end reference remains subject to the user's approval.
 
+
+## G-16 — Integrated minimal-feature test app (approved 15 December 2026)
+
+**Desired outcome:** After the current G-03 foundation beta is completed, build an installable MyAi 2.0 test app containing a basic, minimal working version of every major feature so the features can be tested together as one system.
+
+The minimum feature inventory must cover:
+- **Brain:** a basic demonstrable conversation/input-response path. It must be labelled honestly if it uses a temporary or constrained implementation rather than a capable offline AI model.
+- **Memory:** basic save, retrieve and user-controlled clear/manage behaviour.
+- **Personality:** a basic, consistent personality configuration that visibly influences responses or interaction.
+- **Mood:** a simple, bounded simulated mood state with observable, explainable transitions.
+- **Orientation / Identity:** basic identity, purpose and operating-boundary behaviour.
+- **Body and interaction:** a coherent usable app interface and basic navigation/input.
+- **Speech:** basic voice input and/or spoken output, with unsupported device conditions reported clearly.
+- **Diagnostics and recovery:** basic status reporting, safe error handling and a combined diagnostic/test report.
+
+**Delivery rule:** use the smallest practical implementation for each feature, reuse existing code and preserve existing behaviour. The prototype must build, install and demonstrate the feature baselines together on the Samsung Galaxy A14 5G (4 GB RAM baseline), with automated and physical-device evidence clearly distinguished. A placeholder that cannot be exercised does not count as a working minimal feature. Define the exact per-feature acceptance checks before implementation.
+
+**Sequence:** G-03 remains the current active goal. G-16 is explicitly the next programme goal to complete after G-03; it does not cancel or silently replace G-03 or any other goal. Full-quality implementations and later capability goals remain subsequent work. No source implementation is authorised merely by recording this goal.
 
 ## G-13 — ChatGPT capability, understanding and training (M10)
 
