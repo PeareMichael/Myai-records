@@ -68,3 +68,17 @@ The Quick Test should feed its structured results into the existing Data Report/
 ### Relationship to current work
 
 This is a future development idea and design direction only. It does not by itself authorise source-code changes or make the full engine an active goal. The separately recorded temporary G-15 objective remains the current approved quick-test task and should be handled according to its own scope and priority. The user has explicitly directed that its results must integrate into the existing Data Report as one combined diagnostics-and-test report; this is part of G-15/T-027, not a separate report system. Any broader permanent engine, Full Test, Individual Test and Test History interface implementation should be reviewed and explicitly approved before being added to the active Task Line.
+
+
+## Future design ideas — Personality, Identity, Memory and Learning (15 December 2026)
+
+These ideas were added to the MYAI Development Roadmap for later design review. They are not active implementation approval.
+
+1. **Clear module separation and contracts:** keep protected Identity, evolving Personality and Memory distinct, with explicit ownership, permissions, provenance and controlled interfaces.
+2. **User-controlled Personality development:** make lasting adaptations gradual, explainable and visible; allow the user to inspect, correct and reverse changes.
+3. **Evidence thresholds and provenance:** define what evidence is sufficient before experiences or feedback can influence lasting Personality or Learning changes. Keep observed facts, remembered experiences, subjective interpretations and Imagination distinct.
+4. **Hard behavioural boundaries:** ensure Personality and Learning cannot override user instructions, safety or protected Identity; ensure Memory retrieval does not silently mutate other systems.
+5. **Independent and integrated verification:** test Identity, Personality and Memory independently and together for permissions, continuity, regression, unwanted-change prevention and recovery.
+6. **Mood remains deferred:** Mood is not part of current development or G-16. Any later Mood subsystem requires a fresh design review and explicit approval.
+
+Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-032–T-034 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or delay G-03.
