@@ -13,10 +13,10 @@ Purpose: track the independent supporting goal L3-G01 and per-chat L3 session pr
 | L3-C01 Repository access | Successful read/inspection of authorised MyAi repositories through connected GitHub access. | Verified | Read Myai-records and MyAi-source-code via connected GitHub access; inspected live main tree and files, 15 Dec 2026. |
 | L3-C02 Approved GitHub changes | A user-approved change safely applied to the intended repository/branch. | Verified | User invoked /priority/task/sfd/l3; applied the approved focused diagnostics change to PeareMichael/MyAi-source-code main, 15 Dec 2026. |
 | L3-C03 Commit and read-back verification | A durable change committed and fetched back; content verified against intended result. | Verified | Commit 97a36bc2c873116e5a84727739d791e237636053; all six changed/new source and test files fetched back with expected blob SHAs, 15 Dec 2026. |
-| L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release. | Verified | GitHub Actions run #7 passed unit tests and debug APK build; artifact `myai-2.0-debug` (ID 16827213695) listed and ZIP download retrieved, 15 Dec 2026. |
+| L3-C04 Build/test output access | Required build/test outputs retained and retrievable through GitHub repository or release, not solely as expiring CI artifacts. | Unverified | Runs #7 and #11 and the current run #13 provide successful/ongoing CI artifact access, but outputs remain expiring Actions artifacts; no durable repository copy or GitHub Release asset verified, 15 Dec 2026. |
 | L3-C05 Physical-device handoff handling | Device-dependent work accurately labelled awaiting user action; no unsupported claim of remote device testing. | Verified | T-004 remains explicitly pending physical installation and smoke testing on the Samsung Galaxy A14 5G; no remote device test claimed, 15 Dec 2026. |
 
-**Current overall goal progress:** 5/5 verified = 100%. All five L3-G01 acceptance checks have recorded evidence, 15 Dec 2026.
+**Current overall goal progress:** 4/5 verified = 80%. L3-C04 remains unverified until a required build/test output is retained and retrievable from a durable GitHub repository location or Release; an expiring Actions artifact alone does not meet the durable-output rule, 15 Dec 2026.
 
 ## Session reporting rules
 
@@ -51,3 +51,11 @@ No L3 session progress entries recorded yet.
 - Verified artifact `myai-2.0-debug`, ID 16827213695, is unexpired; downloaded the ZIP artifact through GitHub and received a valid ZIP file reference.
 - Updated T-006 to Completed (CI verified); physical-device verification remains outstanding under T-004.
 - L3-C04 is now Verified based on successful tests/build and retrievable uploaded artifact; L3-G01 is 5/5 = 100%.
+
+
+### 15 December 2026 — L3 evidence reconciliation and T-005 continuation
+- Re-read the authoritative Task Line, Goal Line, L3 ledger, source tree and CI evidence.
+- Confirmed the earlier 5/5 L3 headline overstated L3-C04: Actions artifacts are retrievable but expire, while the L3 operating rules require durable repository/Release outputs. Corrected L3-C04 to Unverified and the overall L3-G01 headline to 4/5 = 80%; preserved the historical entries as dated history.
+- L3-C01, C02 and C03 remain verified from authorised repository access, approved source changes and commit/read-back verification. L3-C05 remains verified because device-dependent T-004 work is explicitly pending user/device action and no remote device test is claimed.
+- T-005: run #11 passed for OrientationStore changes. Added event-log privacy filtering and a regression test against free-text, secret-like and overlong values; CI for the latest commits is pending.
+- Current session work item: continue T-005 automated-test/privacy improvements; in progress pending latest CI and remaining Speech/Diagnostics test coverage.
