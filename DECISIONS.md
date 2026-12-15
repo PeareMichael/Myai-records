@@ -253,7 +253,7 @@ This integration is part of the approved temporary G-15/T-027 behaviour. It does
 The user approved a new goal: build an installable MyAi 2.0 test app containing basic, minimal working versions of all major features, and make this the next programme goal to complete after the current G-03 foundation-beta goal.
 
 - G-03 remains the current active goal and must be completed first; G-16 is the next goal in sequence, not a replacement for G-03.
-- G-16 must include exercisable minimum baselines for Brain, Memory, Personality, Mood, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery.
+- G-16 must include exercisable minimum baselines for Brain, Memory, Personality, Orientation/Identity, Body/UI, Speech, and Diagnostics/Recovery. Mood is explicitly deferred and excluded from G-16 by the later 15 December 2026 decision below.
 - Each baseline must have a demonstrable behaviour and a defined test. A purely decorative or non-exercisable placeholder does not count as a working minimal feature.
 - The G-16 app must integrate these baselines together in the existing app and be tested on the Samsung Galaxy A14 5G (4 GB RAM baseline). Clearly distinguish automated/CI evidence from physical-device evidence.
 - Define the per-feature acceptance checks before implementation. Reuse existing code and preserve behaviour; no new Gradle modules, migrations, technologies or material architecture changes without separate approval.
