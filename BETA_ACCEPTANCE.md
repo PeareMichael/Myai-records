@@ -104,3 +104,8 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - This is the newest CI artifact identified in the current records. The user confirmed downloading run #184, not run #191; do not assume the latest artifact has been downloaded or installed.
 - Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49512901768.
 - This evidence establishes unit-test, debug-build and artifact-upload success only. Installation, launch, real persistence, audible TTS, Diagnostics sharing and physical Galaxy A14 behaviour remain unverified.
+
+
+## Superseding next-APK requirement — 16 December 2026
+
+The original acceptance boundary above records the Foundation Test Beta scope as approved on 15 December 2026. On 16 December 2026, the user explicitly changed the requirement for the **next APK build**: it must also include a genuinely working Brain with real model-generated responses. Therefore, do not prepare a Foundation-only APK as the next build. Retain all foundation checks in this document and add Brain acceptance from `CONVERSATION_FLOW_SPEC.md` / T-039: local model availability, genuine inference, multi-turn conversation, honest load/error states, no fake replies, and measured physical Galaxy A14 4G memory/performance/thermal behaviour. The original Foundation-only scope remains historical context, not the next-build target. This addendum does not mean Brain is implemented or that the APK build is authorised; explicit user approval is still required before packaging/providing the APK.
