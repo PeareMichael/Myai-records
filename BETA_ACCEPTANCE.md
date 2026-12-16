@@ -3,7 +3,7 @@
 Date: 15 December 2026
 Goal: G-03 / M2
 Approved target: Foundation Test Beta
-Target baseline (provisional): Samsung Galaxy A14, 4 GB RAM, Android 15. Previous records specify 5G, but the runtime model identifier is `SM-A145P`, which public references identify as the 4G model. Confirm Settings > About phone before device-specific testing or changing the approved programme target.
+Target baseline confirmed by user: Samsung Galaxy A14 4G, 4 GB RAM, Android 15. Runtime model identifier `SM-A145P` is consistent with the MediaTek Helio G80 4G variant. Exact regional suffix/storage configuration remains unconfirmed; the 4 GB 4G baseline is sufficient for current planning.
 
 ## Acceptance boundary
 
@@ -78,7 +78,7 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - Existing source inspection confirms implementations for Orientation, local Memory, Diagnostics report generation and Android TextToSpeech output, plus focused unit tests.
 - The above evidence does not establish physical installation, actual audible TTS, full on-device workflows or final beta acceptance.
 - Current APK application ID: `com.myai.app`; version name `0.2.0`, version code `2`; min SDK 26, target SDK 35. CI artifact download: `https://api.github.com/repos/PeareMichael/MyAi-source-code/actions/artifacts/16847105768/zip` (GitHub may require sign-in).
-- Physical-device smoke testing remains pending under T-004. Confirm the exact model in Settings > About phone first; then the user installs the matching verified artifact on that Galaxy A14 and reports the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
+- Physical-device smoke testing remains pending under T-004. The user has confirmed the target as Galaxy A14 4G. After a separately approved and verified artifact is available, the user installs it on that phone and reports observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
 
 
 ## Previous candidate evidence — run #184 (15 December 2026)
@@ -89,7 +89,7 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - APK artifact: `myai-2.0-debug`, artifact ID `16864645221`, 9,155,398 bytes; artifact ZIP digest `sha256:c73ed531cd4b7737ad857f8e6611cad1eb46d881a8d4b30ffa209f1138cc1af8`; expires 15 March 2027.
 - APK file SHA-256 (downloaded and extracted): `77995b53548d0ab5a03b20cfcf30ef0a766e2f4f407fc59219b8335a4634b7ae`.
 - Source build configuration identifies this candidate as version `0.2.2`, versionCode `4`, application ID `com.myai.app`.
-- The user confirmed the APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the physical Galaxy A14 remain unverified; exact model confirmation is required before treating it as the 5G target previously recorded.
+- The user previously confirmed an APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the physical Galaxy A14 4G remain unverified. Historical APK evidence must not be confused with a current-source build.
 - Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49509004110.
 
 
