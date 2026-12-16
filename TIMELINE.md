@@ -291,3 +291,11 @@ The user instructed that all five discussed development areas be added as goals 
 
 ## 16 December 2026 — Galaxy A14 4G target confirmed
 The user confirmed the target phone is Samsung Galaxy A14 4G. The active target baseline is now 4G/4 GB RAM rather than the previously assumed 5G variant. Runtime identifier `SM-A145P` is consistent with the Helio G80 4G family; exact regional suffix remains unconfirmed. T-007 was reassessed for a small quantised local model, with physical-device performance testing still required.
+
+
+## 16 December 2026 — Next APK must include a working Brain
+- User explicitly changed the next-build requirement: the next MyAi 2.0 APK must include a genuinely working Brain capable of real model-generated responses.
+- This supersedes the earlier Foundation Test Beta exclusion of Brain for the next APK; do not make a Foundation-only APK the next build and defer Brain.
+- Bring local runtime/model integration and the T-008 end-to-end conversation flow forward. Preserve existing foundation requirements and the Galaxy A14 4G / 4 GB RAM target.
+- Add T-039 to track runtime/model selection, integration, genuine response and multi-turn tests, model delivery decision, CI and physical-device verification.
+- This is a priority/scope decision only. Brain is not yet integrated; physical-device testing remains pending and APK build still requires explicit user approval.
