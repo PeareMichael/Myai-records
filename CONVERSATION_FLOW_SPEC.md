@@ -44,3 +44,7 @@ Define the smallest genuine end-to-end text conversation path for the Brain inte
 - The current manifest has no Internet permission. Preserve the local-only boundary unless a separate user-approved connectivity design is made.
 - No model has been loaded or benchmarked on the user's physical phone. No implementation or debug APK is authorised by this specification alone.
 - The original Foundation Test Beta acceptance boundary required Orientation, Memory, Diagnostics and Speech TTS. The user's 16 December 2026 decision supersedes that exclusion for the next APK candidate: the next APK must also include a genuine Brain. Preserve all original foundation checks and use this specification as the Brain/conversation acceptance contract.
+
+
+## Existing implementation reconciliation — 16 December 2026
+This document is an acceptance contract, not a statement that the Brain implementation is absent. The preserved MYAI v0.2.2 Master already contains the `BrainEngine` contract, `ConversationCoordinator`, `LlamaCppBrainEngine`, private GGUF model store/import and validation, native llama.cpp JNI integration, streaming/cancellation and Home chat wiring. Reuse and audit these components. The remaining proof is exact development-branch parity/approved deltas, CI/source tests, successful loading of the intended supported GGUF model, genuine generated multi-turn responses, and physical Galaxy A14 4G stability/performance. Do not implement a second runtime or duplicate conversation coordinator without demonstrated need.
