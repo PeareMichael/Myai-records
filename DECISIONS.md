@@ -394,3 +394,16 @@ Retained boundaries: no emulator testing; do not build or provide a debug APK un
 
 ## Device target correction — 16 December 2026
 The user explicitly confirmed that the initial physical target is **Samsung Galaxy A14 4G (4 GB RAM baseline)**. This supersedes the earlier 5G assumption for current target planning and testing; retain historical references as dated history. The runtime identifier `SM-A145P` is consistent with the MediaTek Helio G80 4G family, although the exact regional suffix remains unconfirmed. G-03 remains active and G-16 remains next. Hardware-specific recommendations and tests must use the 4G baseline. See `GOALS.md`, `TASKS.md`, `BETA_ACCEPTANCE.md` and `CHECKPOINTS/2026-12-16-galaxy-a14-4g-confirmation.md`.
+
+
+## Decision — include a working Brain in the next APK (16 December 2026)
+
+**Approved by explicit user instruction:** “No i want the brain in next apk build.”
+
+- The next MyAi 2.0 APK candidate must include a genuinely working Brain capable of producing real model-generated responses.
+- This supersedes the earlier Foundation Test Beta exclusion of genuine AI conversation for the next APK build. Do not prepare a Foundation-only APK as the next build and defer Brain again.
+- Bring Brain runtime/model integration and the T-008 conversation flow forward into the current development sequence. Preserve the existing foundation capabilities (Orientation, Memory, Diagnostics and Speech) and the approved Identity/Memory/privacy boundaries.
+- Initial target remains Samsung Galaxy A14 4G, 4 GB RAM. Start with the previously assessed small quantised local-model envelope, but verify actual device suitability rather than assuming performance.
+- A placeholder, canned response or status-only chat is not a working Brain. Acceptance requires genuine generated responses and multi-turn testing, with honest failure/unavailable states.
+- Decide and document whether model weights are bundled in the APK or provided through a controlled model-import/download path, including APK size and offline implications.
+- This decision changes priority and implementation scope; it does not claim Brain is implemented, does not waive physical-device testing, and does not authorise building/providing the APK without the user's explicit build approval.
