@@ -34,3 +34,8 @@ Updated and read-back verified:
 - No APK was built or installed; no emulator or physical-device tests were performed.
 - A debug APK build still requires the user's explicit approval.
 - Continue with T-007 runtime/integration planning, then T-008 minimum end-to-end conversation flow. Physical performance validation waits until an approved APK/runtime test can be installed on the phone.
+
+## Source integration inspection
+Current source at the checkpoint remains `PeareMichael/MyAi-source-code` branch `main`, HEAD `c5249611f4250b06ad94dcdcfe9cdba828577301`. The Android project is one Kotlin/Jetpack Compose app module, `minSdk 26`, `compileSdk 35`; it currently has no NDK/CMake/JNI integration or local inference runtime dependency. The manifest has no Internet permission, consistent with the local-only preview and current no-network design. Integrating llama.cpp would be a material native-runtime change requiring NDK/CMake/JNI setup and arm64-v8a packaging; it has not been implemented or approved in this assessment.
+
+T-007's feasibility assessment is now complete. Its implementation-level runtime benchmark is deferred until an approved physical-device integration test. This is not evidence that any model has been loaded or run on the phone.
