@@ -42,3 +42,7 @@ T-007's feasibility assessment is now complete. Its implementation-level runtime
 
 ## T-008 — minimum conversation flow specification
 Created and read-back verified `CONVERSATION_FLOW_SPEC.md`. It defines bounded multi-turn input, a conversation coordinator, policy-scoped Memory retrieval, provider-neutral local Brain adapter, honest unavailable/error states, optional TTS, controlled Memory writes, separation of session history from persistent Memory, protected Identity and privacy-safe Diagnostics. It includes acceptance tests and explicitly distinguishes the later genuine Brain work from G-03 Foundation Test Beta. T-008 is marked specification complete; implementation remains later work and is not authorised by the specification alone.
+
+
+## Superseding next-APK priority — 16 December 2026
+The user explicitly instructed that the next MyAi 2.0 APK must include a genuinely working Brain. This supersedes the earlier plan to deliver a Foundation-only APK and defer Brain. T-039 now tracks local runtime/model selection, integration through T-008, real response/multi-turn tests, model delivery, CI and physical Galaxy A14 4G verification. The Foundation acceptance checks remain required alongside Brain. The current source still has no inference runtime; no Brain implementation or APK build is claimed. APK packaging still requires explicit user approval. `GOALS.md`, `TASKS.md`, `DECISIONS.md`, `TIMELINE.md`, `MASTER_RECORD.md`, `BETA_ACCEPTANCE.md` and `CONVERSATION_FLOW_SPEC.md` were updated to align with this decision.
