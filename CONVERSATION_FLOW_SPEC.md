@@ -1,11 +1,11 @@
 # MyAi 2.0 — Minimum Conversation Flow Specification
 
-Status: T-008 specification complete; implementation remains pending the relevant goal sequence and source-change approval.
+Status: T-008 specification complete; implementation prioritised under T-039 for inclusion in the next APK.
 Date: 16 December 2026
 Target baseline: Samsung Galaxy A14 4G, 4 GB RAM.
 
 ## Purpose and scope
-Define the smallest genuine end-to-end text conversation path for the later Brain integration. This is a design/acceptance specification, not evidence that Brain or offline inference is implemented. G-03 Foundation Test Beta does not require genuine AI conversation. The integrated minimal-feature and Brain/conversation goals remain later work.
+Define the smallest genuine end-to-end text conversation path for the Brain integration required in the next APK. This remains a design/acceptance specification, not evidence that Brain or offline inference is implemented. The user's 16 December 2026 decision supersedes the earlier Foundation-only next-build scope: genuine Brain conversation is now required in the next APK candidate and must be delivered through T-039.
 
 ## Required request path
 1. **Input and session** — accept user text, reject empty/oversized input, assign a request/correlation ID, and attach only the bounded current-session conversation context. The first prototype should use a conservative context limit; the UI must show sending, responding, cancellation and failure states.
@@ -43,4 +43,4 @@ Define the smallest genuine end-to-end text conversation path for the later Brai
 - Current source is a single Kotlin/Compose Android app module (minSdk 26) and currently has no NDK/CMake/JNI or inference-runtime dependency. Native llama.cpp integration would be a material source/build change requiring deliberate NDK/CMake/JNI and arm64-v8a packaging work.
 - The current manifest has no Internet permission. Preserve the local-only boundary unless a separate user-approved connectivity design is made.
 - No model has been loaded or benchmarked on the user's physical phone. No implementation or debug APK is authorised by this specification alone.
-- Keep G-03 Foundation Test Beta acceptance separate: it requires Orientation, Memory, Diagnostics and Speech TTS, not a genuine Brain.
+- The original Foundation Test Beta acceptance boundary required Orientation, Memory, Diagnostics and Speech TTS. The user's 16 December 2026 decision supersedes that exclusion for the next APK candidate: the next APK must also include a genuine Brain. Preserve all original foundation checks and use this specification as the Brain/conversation acceptance contract.
