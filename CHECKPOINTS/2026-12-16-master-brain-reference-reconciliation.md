@@ -1,0 +1,69 @@
+# MYAI 2.0 — Master Brain reference reconciliation checkpoint
+
+**Date:** 16 December 2026  
+**Status:** Saved; source inspection and branch comparison completed. Continue from this checkpoint.
+
+## Permanent source reference
+- Repository: `PeareMichael/myai-growing-mind`
+- Preserved Master branch: `myai-2.0-v0.2.2-master`
+- Saved Build 4 snapshot commit: `60e99d339afc9d6c603f8d24279606e62203bbc0`
+- Current Master branch tip observed: `8e1cd51f6c849fe95c8ebb3daed7ce9373eef878` (three commits ahead of saved snapshot; the inspected additions are Master-record/checkpoint documentation).
+- Active development branch: `myai-2.0-v0.2-foundation`
+- Current development HEAD observed: `82e51218b6a0e399698f4f970c5b6f3affd9ee02`
+- The separate repository `PeareMichael/MyAi-source-code` on `main` is NOT the source baseline. Earlier inspection of it caused the incorrect conclusion that no Brain runtime was integrated. Do not use it as a substitute for the saved Master.
+
+## User-approved direction
+- The next APK must include the Brain.
+- Always use the preserved Master build as the reference.
+- Preserve the Master; make development changes on the active development branch only.
+- Reuse existing working components; do not recreate the Brain stack.
+- No APK build/package until the user explicitly approves the build. No debug APK unless explicitly approved.
+- Physical target: Samsung Galaxy A14 4G, 4 GB RAM baseline.
+
+## Master Brain implementation verified in source
+The Master contains 108 tracked files and includes:
+- `BrainContract.kt`, `BrainRules.kt`, `ConversationCoordinator.kt`.
+- `BrainModelStore.kt`, private GGUF model import/storage and integrity/metadata validation.
+- `LlamaCppBrainEngine.kt`, Kotlin adapter with serial worker, load/unload lifecycle, streamed generation and cancellation.
+- `app/src/main/cpp/llama_jni.cpp` and `CMakeLists.txt`, JNI bridge and CPU llama.cpp native build.
+- `third_party/llama.cpp` Git submodule, pinned per `docs/OFFLINE_BRAIN_PLAN.md` to `08c00f2becc85024ef5cb4d705e402bf9a65b0a0`.
+- ARM64-only ABI configuration, NDK 27.2.12479018 and CMake 3.22.1.
+- MainActivity/Home chat wiring, GGUF picker/import, model loading/status, streamed responses and stop/cancel.
+- Tests for Brain contracts/rules, model integrity, GGUF metadata and conversation coordination.
+
+This establishes substantial source implementation, NOT successful real model inference on the physical phone.
+
+## Development branch comparison
+- Development tree: 110 tracked files.
+- Tree comparison against current Master: 12 paths differ.
+- Brain runtime, JNI, model store, CMake, Gradle app build configuration and other core Brain files have matching blob SHAs between branches.
+- Meaningful Kotlin differences:
+  - `MainActivity.kt`: development branch adds `SettingsPageScrollPolicy` handling for nested settings scrolling; it has a corresponding `SettingsPageScrollPolicyTest.kt`.
+  - `ConversationCoordinator.kt`: development branch adds a saved-record name/term matching instruction to the rendered system context; its coordinator tests differ accordingly.
+- Other differences are project memory/changelog/command/checkpoint and build-protocol documentation, plus the corresponding test and command-centre spec.
+- No broad Brain rewrite or missing runtime gap was found in this comparison.
+
+## CI evidence
+- Exact development HEAD `82e51218b6a0e399698f4f970c5b6f3affd9ee02`.
+- GitHub Actions run #679, ID `49925741345`: completed successfully on that exact HEAD.
+- Workflow steps include native Brain build (`externalNativeBuildRelease`), release Kotlin compilation, Android JVM unit tests and Android test-source compilation.
+- Run #679 produced no Actions artifact; it did NOT package an APK.
+- Run: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49925741345
+
+## What remains unverified
+1. Whether the exact approved GGUF model file is present, supported and passes the native model load on the Galaxy A14 4G.
+2. Genuine model-generated replies through the normal Home chat, including streamed output and stop/cancel.
+3. Multi-turn context in real inference, plus permitted Identity/Personality/opt-in Memory effects.
+4. Model load failure/recovery, lifecycle and out-of-memory handling on the actual handset.
+5. Real RAM usage, generation speed, thermal/battery behaviour and sustained stability on the Galaxy A14 4G.
+6. Next signed APK preparation and artifact verification, which remain separate from CI source compilation and require explicit user approval at the build gate.
+
+## Continue from here — no repeat baseline work
+1. Keep Master branch `myai-2.0-v0.2.2-master` as the permanent comparison reference and development branch `myai-2.0-v0.2-foundation` as the working branch.
+2. Inspect the full diff for the two meaningful Kotlin deltas and associated tests; preserve both unless a demonstrated regression is found.
+3. Audit the existing Master Brain against the approved conversation-flow and next-APK acceptance criteria. Identify only real gaps; do not reimplement the runtime.
+4. Review the latest exact-head CI/workflow and signed-release gates; establish whether the approved Qwen2 GGUF target/model provisioning path is ready.
+5. Present only any material source change proposal required by the approved Build & Verification Protocol; do not bypass its implementation/inspection gates.
+6. Keep all records consistent with this checkpoint and report evidence/status honestly.
+
+**Important correction:** Earlier notes in the records repository stated that the app had no inference runtime and that Brain integration needed to be created. Those statements were based on the wrong repository and are superseded by this checkpoint. The correct status is: Brain infrastructure and chat wiring already exist in the preserved Master; exact model load/genuine inference and handset acceptance remain unverified.
