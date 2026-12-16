@@ -299,3 +299,11 @@ The user confirmed the target phone is Samsung Galaxy A14 4G. The active target 
 - Bring local runtime/model integration and the T-008 end-to-end conversation flow forward. Preserve existing foundation requirements and the Galaxy A14 4G / 4 GB RAM target.
 - Add T-039 to track runtime/model selection, integration, genuine response and multi-turn tests, model delivery decision, CI and physical-device verification.
 - This is a priority/scope decision only. Brain is not yet integrated; physical-device testing remains pending and APK build still requires explicit user approval.
+
+
+## 16 December 2026 — Master Brain baseline reconciled
+- Corrected the source reference: always use `PeareMichael/myai-growing-mind` / `myai-2.0-v0.2.2-master` (saved snapshot `60e99d339afc9d6c603f8d24279606e62203bbc0`; current Master branch tip `8e1cd51f6c849fe95c8ebb3daed7ce9373eef878`) and work on `myai-2.0-v0.2-foundation` (head `82e51218b6a0e399698f4f970c5b6f3affd9ee02`).
+- Master already contains local Brain components: GGUF model store/import/validation, Kotlin llama.cpp engine, C++ JNI runtime, ARM64 build and chat streaming/cancellation wiring. Do not create a replacement.
+- Tree comparison: Master 108 tracked files; development 110; 12 path/blob differences. Brain runtime and build files match. MainActivity settings scroll and ConversationCoordinator saved-record lookup are the code deltas, with related test/docs changes.
+- Development exact-head CI run #679 succeeded. Workflow compiles native Brain and release Kotlin, runs JVM tests and compiles Android test sources. No APK artifact was produced.
+- Physical Galaxy A14 4G model loading, genuine generation, memory/performance/thermal behaviour remain unverified. Next action is detailed source-diff/acceptance audit and minimal gap closure, not rebuilding Brain infrastructure.
