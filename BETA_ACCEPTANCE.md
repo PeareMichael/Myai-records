@@ -3,7 +3,7 @@
 Date: 15 December 2026
 Goal: G-03 / M2
 Approved target: Foundation Test Beta
-Target baseline: Samsung Galaxy A14 5G (4 GB RAM), Android 15
+Target baseline (provisional): Samsung Galaxy A14, 4 GB RAM, Android 15. Previous records specify 5G, but the runtime model identifier is `SM-A145P`, which public references identify as the 4G model. Confirm Settings > About phone before device-specific testing or changing the approved programme target.
 
 ## Acceptance boundary
 
@@ -15,7 +15,7 @@ A feature is not accepted merely because its screen, status label or code exists
 
 ### 1. App launch and navigation
 - [ ] Debug/beta APK builds reproducibly from the recorded source revision.
-- [ ] APK installs and launches on the Samsung Galaxy A14 5G.
+- [ ] APK installs and launches on the confirmed Samsung Galaxy A14 model (4 GB RAM).
 - [ ] Home, Orientation, Memory and Diagnostics pages can be opened and navigated without a crash.
 - [ ] App remains usable after navigating between pages and returning Home.
 
@@ -58,7 +58,7 @@ A feature is not accepted merely because its screen, status label or code exists
 - Automated tests do not substitute for the device checks below.
 
 ### Physical target-device verification
-- [ ] Install the exact recorded APK on Samsung Galaxy A14 5G (4 GB baseline).
+- [ ] Install the exact recorded APK on the confirmed Samsung Galaxy A14 model (4 GB baseline).
 - [ ] Exercise all five functional areas above on-device, including persistence across app restart.
 - [ ] Confirm actual audible TTS output on the phone.
 - [ ] Generate and inspect/share the diagnostics report from the phone.
@@ -78,7 +78,7 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - Existing source inspection confirms implementations for Orientation, local Memory, Diagnostics report generation and Android TextToSpeech output, plus focused unit tests.
 - The above evidence does not establish physical installation, actual audible TTS, full on-device workflows or final beta acceptance.
 - Current APK application ID: `com.myai.app`; version name `0.2.0`, version code `2`; min SDK 26, target SDK 35. CI artifact download: `https://api.github.com/repos/PeareMichael/MyAi-source-code/actions/artifacts/16847105768/zip` (GitHub may require sign-in).
-- Physical-device smoke testing remains pending under T-004 and requires the user to install the artifact on the Galaxy A14 5G and report the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
+- Physical-device smoke testing remains pending under T-004. Confirm the exact model in Settings > About phone first; then the user installs the matching verified artifact on that Galaxy A14 and reports the observed outcomes. Do not mark G-03 complete until all required checks have evidence and outstanding failures are resolved or explicitly dispositioned.
 
 
 ## Previous candidate evidence — run #184 (15 December 2026)
@@ -89,7 +89,7 @@ These remain future programme work; G-16 is the approved next goal after G-03.
 - APK artifact: `myai-2.0-debug`, artifact ID `16864645221`, 9,155,398 bytes; artifact ZIP digest `sha256:c73ed531cd4b7737ad857f8e6611cad1eb46d881a8d4b30ffa209f1138cc1af8`; expires 15 March 2027.
 - APK file SHA-256 (downloaded and extracted): `77995b53548d0ab5a03b20cfcf30ef0a766e2f4f407fc59219b8335a4634b7ae`.
 - Source build configuration identifies this candidate as version `0.2.2`, versionCode `4`, application ID `com.myai.app`.
-- The user confirmed the APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the Samsung Galaxy A14 5G remain unverified and are the next required acceptance action.
+- The user confirmed the APK download completed. Installation, launch, persistence, audible TTS and diagnostics export on the physical Galaxy A14 remain unverified; exact model confirmation is required before treating it as the 5G target previously recorded.
 - Run URL: https://github.com/PeareMichael/myai-growing-mind/actions/runs/49509004110.
 
 
