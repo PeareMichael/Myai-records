@@ -1,6 +1,6 @@
 # MYAI 2.0 — GOAL LINE
 
-Last reviewed: 14 December 2026
+Last reviewed: 17 December 2026 — Goal 0 approved as the new active priority
 
 ## Purpose, ownership and structure
 
@@ -24,6 +24,8 @@ A goal is not a task. Keep broad desired outcomes here; keep actionable steps an
 The Android app is the first delivery platform, not the limit of the overall ambition. MyAi's core capabilities and boundaries should remain capable of evolving beyond a single app or device.
 
 ## Major milestone roadmap
+
+| M0 — Project reorganisation | Establish a clear, protected and automation-ready MYAI 2.0 project structure before continuing app construction. | G-00 | Active — newly approved 17 December 2026. This is a preparatory programme goal; it does not replace or complete the Android app milestones. |
 
 | Milestone | Major outcome | Goals | Status / completion evidence |
 |---|---|---|---|
@@ -60,6 +62,24 @@ The Android app is the first delivery platform, not the limit of the overall amb
 | G-18 | Build a controlled Update File System so MyAi can export, receive, validate, preview and apply approved update packages safely, with versioning, integrity checks, clear results and recovery boundaries. | M7 | Approved; pending | Keep the current ChatGPT-mediated user-controlled workflow; direct cloud communication remains a separate future goal (G-08). Do not treat a report or update package as trusted merely because it is present. |
 | G-19 | Deliver and verify genuine message understanding and relevant responses through MyAi on the Samsung Galaxy A14 4G, including multi-turn conversation context. | M3 | Approved; pending | Extends G-10 Brain and conversation work. Must be exercised on the physical target phone; distinguish a constrained prototype from a capable AI Brain and document offline/connectivity requirements honestly. |
 | G-13 | Learn, teach and train the ChatGPT-based MyAi development partner: understand its capabilities, tools, limitations, approval boundaries and verification; review and improve how it carries out user requests. | M10 | Approved; not started | Training improves project-specific instructions, workflows and evaluations; it does not retrain OpenAI's underlying model. |
+
+## G-00 — MYAI 2.0 Project Reorganisation (approved 17 December 2026)
+
+**Desired outcome:** Reorganise the MYAI 2.0 project before continuing application construction, so the project has a clear structure, reliable records, protected source baselines and a repeatable, highly automated development workflow.
+
+The goal includes:
+- Audit all existing MYAI 2.0 repositories, branches, records, source snapshots and current project artefacts.
+- Confirm and document the responsibility of each repository and the relationship between the authoritative records, active app source, preserved legacy/Master source and verified beta releases.
+- Design and implement a coherent source/project folder structure suitable for the selected Sketchware Pro app-building workflow without assuming unsupported import or build capabilities.
+- Inventory existing app features, modules, screens, data formats, dependencies, Brain/native components, tests and unfinished work; distinguish reusable, portable, rebuild-required, deferred and unverified items.
+- Preserve known-good source, Master references, history, user data and approved decisions. No destructive cleanup or replacement during the audit.
+- Define the working boundary between ChatGPT, GitHub, Sketchware Pro and Termux, favouring GitHub for repository work and reserving Termux for device-only tasks.
+- Establish repeatable project backup/export, versioning, change tracking, test evidence and recovery procedures.
+- Identify practical automation opportunities and validate them in small steps before relying on them.
+
+**Completion evidence:** the repository roles and structure are documented and reflected in GitHub; the source/feature inventory and Sketchware compatibility map are complete enough to guide implementation; protected baselines are identified; the development/backup/verification workflow is documented and repeatable; records are reconciled and read back. Goal 0 does not itself claim that the app has been migrated, built or device-tested.
+
+**Priority effect:** G-00 is now the active programme goal. G-03 remains retained and is the next app-delivery priority after G-00, subject to reassessment against the user's latest instructions. Existing goal IDs, product scope, Brain requirements, device target and approval boundaries remain intact.
 
 ## Merged five-goal development sequence — approved 15 December 2026
 
