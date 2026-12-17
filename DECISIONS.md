@@ -411,3 +411,21 @@ The user explicitly confirmed that the initial physical target is **Samsung Gala
 
 ## Decision clarification — use preserved Master Brain as source of truth (16 December 2026)
 The user instructed: **“Always use this as a reference.”** The saved MYAI 2.0 v0.2.2 Build 4 Master is the permanent source reference for all development. The correct source repository is `PeareMichael/myai-growing-mind`, Master branch `myai-2.0-v0.2.2-master`; do not substitute the separate `PeareMichael/MyAi-source-code` repository's `main` branch as the app baseline. Work only on the active development branch `myai-2.0-v0.2-foundation`, preserving the Master unchanged. The Master already contains the Brain runtime, model store/import, GGUF validation, JNI/llama.cpp integration and chat wiring. The earlier record wording that runtime integration was absent is superseded. Reuse the Master implementation; compare branch deltas and fix only verified gaps. Do not infer real inference success from source presence or CI. The next APK must include this Brain. Preserve the no-APK-without-explicit-build-approval boundary.
+
+
+## Decision — Sketchware Pro as the primary Android app-building environment (17 December 2026)
+
+**Approved direction:** The user has chosen to use **Sketchware Pro itself to build the MYAI 2.0 Android application**, not merely to test or package APKs. Sketchware Pro is the primary Android app construction environment for the next implementation phase.
+
+**Working arrangement:**
+- Build the app's Android UI, screens, event logic, application components and installable builds inside Sketchware Pro.
+- ChatGPT supports architecture translation, code generation, implementation guidance, troubleshooting and verification.
+- GitHub remains the authoritative home for project records and preserved source/reference material. Continue using GitHub for repository work wherever practical.
+- Termux remains limited to device-side tasks that cannot reasonably be done through GitHub or Sketchware Pro.
+- Preserve the existing MYAI architecture, approved behaviours, privacy/security boundaries, Brain requirements and Samsung Galaxy A14 4G target.
+
+**Migration constraint:** The existing source baseline is an Android Studio/Gradle Kotlin + Jetpack Compose project. Sketchware Pro does not provide direct import of an existing Android Studio project; the upstream import request was closed as not planned. Therefore, do not assume the current project can be opened unchanged in Sketchware Pro. First inventory and map existing source/features/contracts, then recreate or port them into a Sketchware Pro project in controlled increments. Preserve the original GitHub source as the reference and do not delete or overwrite it as part of migration.
+
+**Verification and approval boundaries:** Confirm the installed Sketchware Pro release and its actual Java/Kotlin/library capabilities on the target phone before selecting implementation details. Verify each migrated feature against the existing acceptance requirements. No APK is to be built/provided for user testing without the existing explicit build approval. Physical-device testing remains user-performed; emulator testing remains excluded.
+
+This decision changes the Android implementation environment, not the product scope or acceptance criteria. It does not claim that migration or app implementation has begun or succeeded.
