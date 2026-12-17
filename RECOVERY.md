@@ -98,3 +98,9 @@ The user explicitly directed full-speed execution of everything until the comple
 The latest implementation checkpoint is `CHECKPOINTS/2026-12-16-priority-continue.md`. TEST history and DATA REPORT remain implemented; Home now has a chat-first local-only preview with explicit non-AI status wording. The approved slate/blue visual skin and acceptance checklist are documented in the source repository. Current-source unit tests and source compilation passed through run #69; run #71 also passed for the latest documentation commit. No debug APK was built or uploaded. Physical-device checks, audible TTS, screenshot comparison and exact target-model confirmation remain outstanding. G-03 is not complete.
 
 T-007 offline Brain feasibility assessment is complete for the confirmed Galaxy A14 4G/4 GB baseline. Initial recommendation: a tiny 0.3B–0.6B quantised GGUF model, llama.cpp, CPU inference, 1,024–2,048-token context and short foreground sessions; 1B only as a later measured experiment. Current app source has no NDK/CMake/JNI or inference runtime, so native integration is a material future source change and has not been made. No on-device model benchmark exists. See `CHECKPOINTS/2026-12-16-galaxy-a14-4g-confirmation.md`.
+
+
+
+## Latest priority change — Goal 0: MYAI 2.0 Project Reorganisation (17 December 2026)
+
+The user has approved **G-00 / M0 — MYAI 2.0 Project Reorganisation** as the current active goal and first programme priority. Start with T-041 in TASKS.md. Audit existing repositories, branches, records, source baselines, features and dependencies; then establish clear repository roles, a safe project structure, a Sketchware compatibility map and repeatable GitHub backup/versioning/recovery/verification procedures. Preserve all source and history; do not perform destructive cleanup during the audit. G-03 and its requirements remain retained as the next app-delivery priority after G-00. See GOALS.md, TASKS.md and DECISIONS.md.
