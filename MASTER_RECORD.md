@@ -15,11 +15,11 @@ The older Goal Model is archived separately and must not be used. Pocket Dude is
 
 Latest G-00 foundation handover: [17 December 2026 G-00 foundation checkpoint](CHECKPOINTS/2026-12-17-G00-foundation-checkpoint.md). The preserved Alpha V0.00 binary/source evidence is in [the known-good build checkpoint](CHECKPOINTS/2026-12-17-known-good-alpha-v0.00-model-build.md). Current execution state is in TASKS.md and TIMELINE.md; outstanding risks are in [G00_ISSUES_REGISTER.md](G00_ISSUES_REGISTER.md). The detailed source-side continuation checkpoint is `MYAI_PROJECT_MEMORY/CURRENT_CHECKPOINT.md` in the private development repository. The 15 December command-directory checkpoint remains historical, not the latest project handover. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; preserve its historical evidence and do not reactivate without explicit instruction.
 
-## 2. Current primary goal — G-00 project reorganisation
+## 2. Current primary goal — G-03 app delivery
 
-**Current active goal: G-00 / M0 — MYAI 2.0 Project Reorganisation (approved 17 December 2026).** Complete the repository/source audit, feature and test inventory, requirements traceability, outstanding-work reconciliation, Sketchware Pro compatibility assessment, backup/recovery workflow and one verified foundation checkpoint before resuming app construction.
+**Current active goal: G-03 — Get the MyAi 2.0 app testable.** G-00 / M0 project reorganisation was completed on 17 December 2026 with a user-approved exception: GitHub Free is retained, archive branches are procedural recovery refs only, and ISS-001 remains open as a disclosed technical protection risk. The final checkpoint and governing records were read-back verified. Continue with the existing Master Brain, the current source snapshot and the Sketchware JNI proof gate.
 
-**Next app-delivery priority:** G-03 remains retained and is the next app-delivery goal after G-00, unless the user changes the sequence. Its requirements are not cancelled. The next app candidate must include a genuinely working Brain, reusing the preserved Master implementation; the historical Foundation Test Beta boundary is superseded for that next APK. No APK may be built/provided without the user's explicit approval.
+**Next app-delivery priority:** G-03 remains the active app-delivery goal. Its requirements are not cancelled. Its requirements are not cancelled. The next app candidate must include a genuinely working Brain, reusing the preserved Master implementation; the historical Foundation Test Beta boundary is superseded for that next APK. No APK may be built/provided without the user's explicit approval.
 
 Current G-00 task sequence is in TASKS.md:
 - T-041 — project/repository audit and Sketchware-ready operating structure (active).
