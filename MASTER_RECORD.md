@@ -13,7 +13,7 @@ This repository, `PeareMichael/Myai-records`, is the authoritative home for curr
 
 The older Goal Model is archived separately and must not be used. Pocket Dude is separate and paused; do not resume it unless the user explicitly says “carry on with Pocket Dude”.
 
-Latest session checkpoint: [15 December 2026 command directory implementation](CHECKPOINTS/2026-12-15-command-directory-implementation.md), following the SYS, ADM, ARC and TST specialist baselines. Run #191 unit tests, debug APK build and artifact upload are verified successful; emulator tests were skipped as instructed, and physical-device testing remains outstanding. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
+Latest G-00 preservation checkpoint: [17 December 2026 known-good Alpha V0.00 model build](CHECKPOINTS/2026-12-17-known-good-alpha-v0.00-model-build.md). Current execution state is in TASKS.md and TIMELINE.md; outstanding risks are in [G00_ISSUES_REGISTER.md](G00_ISSUES_REGISTER.md). The detailed source-side continuation checkpoint is `MYAI_PROJECT_MEMORY/CURRENT_CHECKPOINT.md` in the private development repository. The 15 December command-directory checkpoint remains historical, not the latest project handover. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; preserve its historical evidence and do not reactivate without explicit instruction.
 
 ## 2. Current primary goal — G-00 project reorganisation
 
