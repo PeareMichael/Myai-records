@@ -32,6 +32,9 @@ Priority: **P1** threatens G-00 acceptance or a critical preservation/recovery b
 | ISS-011 | P2 | OPEN | Exact current Sketchware project export/backup and restore workflow has not been proven. Proposed folder layout and recovery steps are documented but not executed. | After compatibility proof, export and re-import a disposable project, record version/project ID/hash and prove recovery. Do not claim the proposed workflow is tested yet. | T-040/T-043 |
 | ISS-012 | P3 | DEFERRED | Actual public mirror sync, beta release publishing, advanced Learning/Personality adaptation, secure direct cloud update communication and full app development are outside current G-00 scope. | Retain in approved goals/ideas; only start when the relevant goal and approval boundary permits. | Later goals |
 
+
+| ISS-013 | P2 | DEFERRED to T-043 | Current approved visual direction is grey-slate with blue accents, but the audited `MyAiOriginalSkin.kt` still sets `Accent = #71C7B2` and `AccentDeep = #285B55` (teal). The prior visual spec/README described teal and contradicted the later user-approved blue-accent direction. | Visual spec and README corrected; T-043 must map all source colour usage and propose a focused source correction without changing functionality. Verify with source readback and permitted automated checks; physical visual acceptance remains user-performed. | T-042/T-043 |
+
 ## Resolved during T-042
 
 - **Duplicate task IDs:** resolved in TASKS.md. Original G-13 T-035 command-directory task and G-17/G-18 T-033/T-034 tasks retained. Later conflicting tasks assigned T-045, T-046, T-047 and T-048. ROADMAP_SUGGESTIONS.md references updated. All 48 task rows were checked for uniqueness.
