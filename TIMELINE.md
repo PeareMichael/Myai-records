@@ -307,3 +307,13 @@ The user confirmed the target phone is Samsung Galaxy A14 4G. The active target 
 - Tree comparison: Master 108 tracked files; development 110; 12 path/blob differences. Brain runtime and build files match. MainActivity settings scroll and ConversationCoordinator saved-record lookup are the code deltas, with related test/docs changes.
 - Development exact-head CI run #679 succeeded. Workflow compiles native Brain and release Kotlin, runs JVM tests and compiles Android test sources. No APK artifact was produced.
 - Physical Galaxy A14 4G model loading, genuine generation, memory/performance/thermal behaviour remain unverified. Next action is detailed source-diff/acceptance audit and minimal gap closure, not rebuilding Brain infrastructure.
+
+
+## 17 December 2026 — Sketchware Pro selected as the MYAI 2.0 Android app-building environment
+- The user clarified that Sketchware Pro is to be used to **build the app itself**, not merely to build test APKs.
+- Recorded Sketchware Pro as the primary Android app construction environment for the next implementation phase.
+- GitHub remains the authoritative records and preserved-source environment; ChatGPT supports architecture translation, code, guidance and troubleshooting; Termux remains for device-only work that cannot be done through GitHub or Sketchware Pro.
+- Identified a migration constraint: the existing Android Studio/Gradle Kotlin + Jetpack Compose project cannot be assumed to import directly into Sketchware Pro; the upstream Android Studio import request was closed as not planned.
+- Added T-040 for a controlled source/feature inventory, compatibility mapping, migration plan, first vertical slice and repeatable GitHub backup/export workflow.
+- Preserve the original MYAI source/master and all approved product requirements. No APK build/provision without explicit user approval; emulator testing remains excluded; physical-device checks remain user-performed.
+- This is an approved tooling-direction decision, not evidence that migration or app implementation has started.
