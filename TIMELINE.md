@@ -394,3 +394,7 @@ Created and read-back-verified `docs/G00_SKETCHWARE_COMPATIBILITY_MATRIX.md` in 
 
 ## 17 December 2026 — Current exact-head CI check #727
 After the requirements/source map and Sketchware compatibility documents were committed, current branch head `39d523d7f62e787f7e3ba09a9a6b6f86bbbde4b9` triggered run #727 (ID `50126316088`). The run completed as failure; its only job returned `steps: null` and `logs_url: null`. The previous docs-only run #726 also failed. This continues the pre-step runner/job-startup pattern; no source compile/test step was executed, so the root cause remains unconfirmed. Updated ISS-002 and the task register; do not change application source to address a failure for which no executed step/log exists.
+
+
+## 17 December 2026 — Latest CI runner status #730
+Current docs-only branch head `64dcc08d415a49c9e0bdb25a2f4a45beba246948` triggered run #730 (ID `50126577134`), which failed before executing any job steps. Job response: `steps: null`, `logs_url: null`. Runs #728–#730 repeat the same pre-step failure pattern. Root cause remains unconfirmed; no build/test command ran. Updated ISS-002 and TASKS.md; preserve the last successful run #679 as historical same-source evidence and do not modify app source to address an unobserved failure.
