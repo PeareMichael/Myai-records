@@ -1,6 +1,6 @@
 # MYAI 2.0 — PERMANENT TASK REGISTER
 
-Last reviewed: 17 December 2026 — G-00 active; T-042 complete; T-043 active; T-041 audit/design complete but blocked on GitHub-side branch protection and durable APK retention (ISS-001/ISS-003); 14-item issue register; Alpha V0.00 APK recovered and checksum/content verified; current source code validated by historical CI run #679 on same app-source snapshot, while latest exact-head CI #725 failed before steps/logs; no application source code changed during G-00.
+Last reviewed: 17 December 2026 — G-00 active; T-042 complete; T-043 active; T-041 audit/design complete but blocked on GitHub-side branch protection and durable APK retention (ISS-001/ISS-003); 15-item issue register; Alpha V0.00 APK recovered and checksum/content verified; current source code validated by historical CI run #679 on same app-source snapshot, while latest exact-head CI #727 failed before steps/logs; no application source code changed during G-00.
 
 This is the assistant-maintained execution roadmap for the user-owned Goal Line and major milestone roadmap in [GOALS.md](GOALS.md). It shows how to reach each goal through practical tasks, dependencies, priorities and acceptance evidence. Whenever the user changes a goal or milestone, reassess and update this Task Line before continuing. Keep tasks linked to Goal IDs and milestone IDs; do not preserve obsolete work as active. Tasks remain visible until verified complete, explicitly cancelled, or superseded. Do not mark proposals or decisions approved merely because they appear here.
 
