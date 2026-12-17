@@ -249,6 +249,16 @@ The `/r` command opens a selectable Roadmap Centre with sections for Overall Vis
 
 **Safety:** scans and reports may be performed without destructive approval. Any code/file deletion, behaviour-changing cleanup, dependency/tool upgrade or material architecture change requires a reviewable proposal and the appropriate explicit approval. Preserve legacy repositories, Git history, records and user data. Continue to skip emulator startup/instrumentation tests unless the user changes that instruction; keep physical-device checks separate.
 
+
+
+## G-21 — Prepare a GitHub-to-Termux build workflow
+
+**Desired outcome:** Establish a reliable, repeatable route for preparing MYAI Android build inputs through GitHub's free Actions capacity where available, then completing the required final build locally in Termux with one short command.
+
+**Operating model:** GitHub remains the primary development and source-management environment. GitHub Actions may perform free, repeatable preparation, dependency checks and ARM64 native-component preparation where technically suitable; it is not the final APK build environment for this goal. Termux performs only the necessary device-local final build/assembly and verification, launched through a simple command such as `bash termux-build.sh` from the repository.
+
+**Constraints:** Avoid paid runners and unnecessary cloud APK builds. Do not assume Android SDK/NDK tooling is available in Termux; verify the real toolchain requirements and provide automated checks/setup guidance. Never claim a working build path until the preparation artifact, short Termux command and resulting build have been tested. Preserve all existing APK approval, signing, privacy, no-debug-APK and physical-device safeguards. This goal supports G-03 and must not replace its app-delivery priority or the approved Sketchware Pro direction without a separately approved change.
+
 ## Next APK Brain requirement — approved 16 December 2026
 
 The user explicitly changed the next-build priority: **the next MyAi 2.0 APK must include a genuinely working Brain**. The earlier Foundation Test Beta exclusion of genuine AI conversation is superseded for the next APK candidate. Bring the G-10/G-19 Brain and conversation implementation forward into the current build sequence rather than postponing it until after a separate Foundation-only APK. Retain the foundation requirements for Orientation, Memory, Diagnostics and Speech; integrate the Brain through the approved conversation-flow boundaries and ensure the app produces actual model-generated responses. A placeholder, canned reply or status-only chat does not satisfy this requirement. The initial hardware feasibility target remains Samsung Galaxy A14 4G with 4 GB RAM, with a deliberately small local model as the starting point. Runtime/model selection, APK size/model delivery, physical-device performance and stability must be verified. This is a priority change for the next APK, not evidence that Brain integration is already complete and not permission to build/provide the APK before the user explicitly approves that build.
@@ -267,3 +277,5 @@ G-00 is not complete until all of the following are evidenced and recorded:
 - **Repeatable workflow:** backup/export, change tracking, versioning, test evidence, recovery and record read-back are practical and repeatable.
 
 These are acceptance requirements for the organisation/foundation goal, not permission to build an APK, make destructive changes, alter approved product scope or implement deferred ideas.
+
+| G-21 | Prepare a reliable GitHub-to-Termux Android build workflow using free GitHub Actions preparation and a short, automated Termux final-build command. | M2 supporting | Approved — preparation pending | Supports G-03; does not replace G-03 priority or the approved Sketchware Pro direction. GitHub Actions may prepare/test build inputs and native ARM64 components where practical; Termux performs the required final local build. Verify actual SDK/NDK feasibility, repeatability and the resulting build before claiming completion. |
