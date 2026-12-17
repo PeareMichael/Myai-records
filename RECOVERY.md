@@ -8,9 +8,9 @@ Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RE
 
 ## Current goal and milestone sequence — authority checked 17 December 2026
 
-The overall vision and complete goal register are in GOALS.md. The current active goal is **G-00 / M0 — MYAI 2.0 Project Reorganisation**. Resume with T-041 and then continue through T-042, T-043 and T-044 in dependency order. T-041's feature/module inventory and repository/recovery workflow design have been created in the private source repository; remaining G-00 progress is tracked in TASKS.md and the latest TIMELINE.md entries.
+The overall vision and complete goal register are in GOALS.md. **G-00 / M0 was completed on 17 December 2026**, with the user's explicit acceptance of GitHub Free as a documented exception to technical branch protection. T-041 through T-044 are complete; the final checkpoint and governing records were read-back verified. ISS-001 remains open as a disclosed residual risk; archive refs are not technically protected.
 
-G-00 must be completed before further app construction. It does not cancel app goals or product requirements. **G-03 remains the next app-delivery priority after G-00**, and the next APK must include a genuinely working Brain, reusing the preserved Master implementation. Do not build/provide an APK without explicit user approval.
+The current active goal is **G-03 — Get the MyAi 2.0 app testable**. It does not cancel app goals or product requirements. **G-03 is now the active app-delivery priority**, and the next APK must include a genuinely working Brain, reusing the preserved Master implementation. Do not build/provide an APK without explicit user approval.
 
 Use the active goal and task status in GOALS.md and TASKS.md as current authority. The dated G-03-first, Foundation-only-next-APK and earlier goal-sequence sections later in this recovery file are historical snapshots; they must not override the 17 December G-00 priority or the 16 December Brain inclusion decision. The archived Goal Model must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 
