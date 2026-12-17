@@ -1,3 +1,5 @@
+> **Current source inventory notice — 17 December 2026:** This file is a dated historical record of an earlier public-source snapshot and must not be used as the current implementation map. The live current feature/module/test inventory is `docs/G00_FEATURE_MODULE_INVENTORY.md` in `PeareMichael/myai-growing-mind`, branch `myai-2.0-v0.2-foundation`, audited source HEAD `924bf3091c09e15e6833a3a07857373b17d5e828`. The current working source is the private `myai-growing-mind` repository; the public `MyAi-source-code` snapshot is incomplete relative to it. Current device target is Galaxy A14 4G, not the historical 5G references below. Preserve this document as historical evidence; refresh only through T-043 with exact commit/test evidence.
+
 # MYAI 2.0 — SOURCE INVENTORY AND MIGRATION RECORD
 
 Last updated: 15 December 2026
