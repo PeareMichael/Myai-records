@@ -6,6 +6,11 @@ This is the assistant-maintained execution roadmap for the user-owned Goal Line 
 
 ## Current active goal — G-00 / M0: MYAI 2.0 Project Reorganisation
 
+### Newly identified known-good app baseline — 17 December 2026
+
+The user confirmed the earlier working/installable version is the build with the installed language model. Identified and preserved **MyAi://Alpha V 0.00** at source commit `48a972b288dfe88d1b622a1169c826e10ff44f79` on the new read-only reference branch `known-good/myai-alpha-v0.00-with-bundled-model` in `PeareMichael/myai-growing-mind`. Its successful Actions run #49502344514 uploaded artifact `MyAi-Alpha-V-0.00-APK` (artifact ID `16861650778`, 269,156,077 bytes; SHA-256 `1f9b76324a52e16106d562844f2b6d32cdf7c12206bb5c01a926d654cdada296`). The build configuration bundles `SmolLM2-360M-Instruct-Q4_K_M.gguf`; its workflow checks for that asset and both ARM native libraries. Full evidence and limits: [known-good build checkpoint](CHECKPOINTS/2026-12-17-known-good-alpha-v0.00-model-build.md). This is the selected historical baseline; no fresh phone installation/runtime test is claimed. Preserve it unchanged and compare later versions against it.
+
+
 The user approved Goal 0 on 17 December 2026. This goal takes priority before further app construction. Preserve the existing source and product requirements; reorganise safely and verify every substantive record change. G-00 completion additionally requires a protected known-good baseline, requirements-to-code traceability, a prioritised issues register, truthful separation of test evidence, a repeatable recovery workflow and one verified authoritative starting checkpoint.
 
 | ID | Task | Goal | Status | Remaining work / acceptance evidence |
