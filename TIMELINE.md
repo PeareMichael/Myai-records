@@ -317,3 +317,14 @@ The user confirmed the target phone is Samsung Galaxy A14 4G. The active target 
 - Added T-040 for a controlled source/feature inventory, compatibility mapping, migration plan, first vertical slice and repeatable GitHub backup/export workflow.
 - Preserve the original MYAI source/master and all approved product requirements. No APK build/provision without explicit user approval; emulator testing remains excluded; physical-device checks remain user-performed.
 - This is an approved tooling-direction decision, not evidence that migration or app implementation has started.
+
+
+
+## 17 December 2026 — Goal 0 approved: MYAI 2.0 Project Reorganisation
+
+- The user instructed: “Make this goal 0.”
+- Added **G-00 / M0 — MYAI 2.0 Project Reorganisation** as the first programme goal and current active priority.
+- Scope: audit existing repositories and source baselines; clarify repository roles; design a coherent project/source structure; inventory features, modules, dependencies and tests; map compatibility/reuse/porting requirements for Sketchware Pro; establish repeatable GitHub backup, versioning, recovery and verification workflows.
+- Added T-041 as the active execution task. T-040's Sketchware transition is now subordinate to G-00 and follows its audit/inventory/compatibility work.
+- Existing goals, app requirements, Master references and source history remain preserved. G-03 remains the next app-delivery priority after G-00 unless the user changes the sequence.
+- This records approval and priority only; no project restructuring, migration, APK build or physical-device verification is claimed complete.
