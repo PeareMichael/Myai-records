@@ -406,3 +406,7 @@ Created `docs/G00_SOURCE_BUILD_BASELINE_REPORT.md` in the private development re
 
 ## 17 December 2026 — Current CI status #732
 The source/build baseline report commit `bf438fdd47052340a1c54bb3db6efd301143cfcf` triggered run #732 (ID `50126888864`). The job failed before any steps; response has `steps: null` and `logs_url: null`. Run #731 showed the same result. Updated ISS-002 and TASKS.md. This remains a runner/job-startup failure of unknown cause; no source compilation or test step ran. No further CI retries or source changes are justified without new diagnostic evidence.
+
+
+## 17 December 2026 — T-039 Master Brain comparison refreshed under T-043
+Compared the preserved Master branch tip `8e1cd51f6c849fe95c8ebb3daed7ce9373eef878` with active development implementation snapshot `924bf3091c09e15e6833a3a07857373b17d5e828` (latest docs-only head at report preparation `bf438fdd47052340a1c54bb3db6efd301143cfcf`). The active branch is 91 commits ahead/3 behind. Only two production Kotlin files differ (`MainActivity.kt` settings scroll and `ConversationCoordinator.kt` saved-memory attribution), plus corresponding tests/docs; native Brain runtime/build files and llama.cpp pin are unchanged. CI #679 passed on the same application source snapshot, with native build/Kotlin compile/unit tests/test-source compile and no APK. Latest docs-only CI #732 failed before steps/logs. Updated T-039 to record this comparison and deferred app implementation until after G-00. No merge, rebase, source refactor or APK build occurred.
