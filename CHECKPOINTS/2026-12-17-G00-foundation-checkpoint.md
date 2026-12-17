@@ -166,3 +166,13 @@ The following compatibility/recovery records were updated and read-back verified
 - `Myai-records/G00_ISSUES_REGISTER.md` — commit `49bd8a3c55c506f0cf18c9245ce5a39efe19e476`.
 
 This does **not** prove Sketchware compatibility. The disposable project round-trip, Kotlin/library, prebuilt ARM64 JNI, and large-file/private-storage tests remain unperformed. No migration or APK build is authorised or claimed. G-00 remains blocked by ISS-001 (GitHub branch protection) and ISS-003 (durable preservation of the recovered historical Alpha APK).
+
+
+## 10. GitHub free-plan preservation fallback — 17 December 2026
+
+The user reported GitHub's warning that branch-protection rules on this private repository are not enforced unless upgrading to a Team or Enterprise organization account. The user approved a no-upgrade fallback. Two additional archive branches were created in `PeareMichael/myai-growing-mind` and verified by reading the repository branch list:
+
+- `archive/myai-2.0-v0.2.2-master` -> `8e1cd51f6c849fe95c8ebb3daed7ce9373eef878` (matches original Master reference commit).
+- `archive/known-good-myai-alpha-v0.00-with-bundled-model` -> `48a972b288dfe88d1b622a1169c826e10ff44f79` (matches original known-good Alpha source commit).
+
+This adds convenient recovery refs but is not branch protection: both archive refs report `protected: false`, and they can still be modified or deleted. ISS-001 remains open as a technical protection limitation; do not represent this fallback as equivalent enforcement. Continue without a paid upgrade. ISS-003 (durable user-controlled APK backup) remains the outstanding T-041 preservation action. No application source was changed.
