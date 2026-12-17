@@ -2,7 +2,7 @@
 
 # MYAI 2.0 — Future Development Ideas
 
-Last updated: 15 December 2026
+Last updated: 17 December 2026
 
 This register preserves future ideas for later review. Entries here are proposals/ideas, not approval to implement, active goals, or changes to the current Task Line. Promote an idea into an approved goal/task only after the user explicitly chooses to do so.
 
@@ -83,7 +83,7 @@ These ideas were added to the MYAI Development Roadmap for later design review. 
 5. **Independent and integrated verification:** test Identity, Personality and Memory independently and together for permissions, continuity, regression, unwanted-change prevention and recovery.
 6. **Mood remains deferred:** Mood is not part of current development or G-16. Any later Mood subsystem requires a fresh design review and explicit approval.
 
-Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-045, T-046 and T-048 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or delay G-03.
+Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-045, T-046 and T-048 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or interrupt G-00; G-03 remains next app-delivery priority after G-00.
 
 ## MYAI Project Maintenance System — codebase and build health
 
