@@ -261,7 +261,7 @@ The previous next-APK note described Brain runtime integration as absent. That s
 G-00 is not complete until all of the following are evidenced and recorded:
 - **Protected baseline:** exact repositories, branches and commits for the active source, known-good references and historical Master are identified; recoverable backup/versioning and rollback procedures are documented and checked. No original baseline is overwritten or discarded.
 - **Requirements-to-code traceability:** every approved major feature/requirement is mapped to relevant source locations, modules/contracts, tests and evidence, with implemented/partial/missing/unverified status.
-- **Outstanding-work register:** bugs, incomplete integrations, risks and unresolved decisions are recorded with priority, dependency and acceptance evidence.
+- **Outstanding-work register:** bugs, incomplete integrations, risks and unresolved decisions are recorded with priority, dependency and acceptance evidence in [G00_ISSUES_REGISTER.md](G00_ISSUES_REGISTER.md).
 - **Testing truthfulness:** source inspection, automated tests, CI builds, APK installation and physical-device behaviour are distinguished. Compilation is never treated as proof of runtime functionality; no-emulator and user-performed physical-device rules remain in force.
 - **Verified starting checkpoint:** one authoritative report captures project state, exact source/build baseline, approved decisions, reusable components, gaps/risks, Sketchware Pro compatibility, outstanding tasks and the next ordered development steps.
 - **Repeatable workflow:** backup/export, change tracking, versioning, test evidence, recovery and record read-back are practical and repeatable.
