@@ -1,7 +1,7 @@
 # MYAI 2.0 — MASTER RECORD
 
-Last updated: 15 December 2026
-Status: Complete — records foundation consolidated and verified on 14 December 2026
+Last updated: 17 December 2026
+Status: Active programme record — current authority reconciled to G-00; historical sections remain dated evidence
 
 ## 1. Project identity and authority
 
@@ -15,55 +15,40 @@ The older Goal Model is archived separately and must not be used. Pocket Dude is
 
 Latest session checkpoint: [15 December 2026 command directory implementation](CHECKPOINTS/2026-12-15-command-directory-implementation.md), following the SYS, ADM, ARC and TST specialist baselines. Run #191 unit tests, debug APK build and artifact upload are verified successful; emulator tests were skipped as instructed, and physical-device testing remains outstanding. The separate L3 supporting workstream was deactivated by the user on 15 December 2026; its historical 4/5 (80%) evidence remains preserved, with L3-C04 unverified. Do not reactivate L3 workflows without an explicit user instruction.
 
-## 2. Current primary goal — working test beta app
+## 2. Current primary goal — G-00 project reorganisation
 
-**Current primary goal: Build a working, installable and testable MyAi 2.0 beta app.** The user explicitly changed the priority on 14 December 2026. The Records Foundation is complete. The immediate focus is now practical application progress rather than completing the full architecture paperwork first.
+**Current active goal: G-00 / M0 — MYAI 2.0 Project Reorganisation (approved 17 December 2026).** Complete the repository/source audit, feature and test inventory, requirements traceability, outstanding-work reconciliation, Sketchware Pro compatibility assessment, backup/recovery workflow and one verified foundation checkpoint before resuming app construction.
 
-Primary outcome:
-- A reproducible Android debug/beta build that installs and launches.
-- A usable, coherent minimum feature set based on the existing source and approved product direction.
-- Core existing functionality preserved, with critical defects fixed.
-- Offline/local behaviour and data persistence working to the extent included in this test beta.
-- Diagnostics that truthfully report app/module status and failures.
-- A clear manual test checklist and a beta artifact the user can install and test.
-- Honest separation of build/CI verification from actual physical-device verification.
+**Next app-delivery priority:** G-03 remains retained and is the next app-delivery goal after G-00, unless the user changes the sequence. Its requirements are not cancelled. The next app candidate must include a genuinely working Brain, reusing the preserved Master implementation; the historical Foundation Test Beta boundary is superseded for that next APK. No APK may be built/provided without the user's explicit approval.
 
-Execution approach:
-1. Inspect the live source repository, branch, build configuration, current CI and available tests.
-2. Establish the smallest realistic beta scope from what already exists; do not invent unfinished features or overbuild.
-3. Fix build blockers and critical runtime issues; reuse suitable code and preserve existing data formats.
-4. Implement only the minimum missing wiring/UI needed for a coherent test app.
-5. Build, run automated checks and prepare a test APK/artifact.
-6. Provide installation and manual test instructions for the Samsung Galaxy A14 5G (4 GB RAM baseline), then incorporate test findings.
+Current G-00 task sequence is in TASKS.md:
+- T-041 — project/repository audit and Sketchware-ready operating structure (active).
+- T-042 — reconcile unfinished tasks, discussions, decisions and ideas (queued/starting after initial evidence collection).
+- T-043 — inspect the current source/build baseline and map requirements, implementation, tests and Sketchware compatibility.
+- T-044 — produce and verify the authoritative G-00 checkpoint and handover.
 
-The former full Architecture and Source-Code Design goal and Source Code Map are no longer prerequisites. Preserve approved architecture decisions and existing design work as guidance. Resolve only the design questions that materially block safe implementation or a testable beta. Continue the remaining architecture refinement and fresh source mapping after a working beta exists or when a concrete blocker requires it. See [ARCHITECTURE_DESIGN.md](ARCHITECTURE_DESIGN.md) and the latest project checkpoint.
+G-00 is preparatory. It does not mean migration, app build, model inference or physical-device acceptance is complete. Current live evidence and exact branch/commit references must be taken from TASKS.md, TIMELINE.md and the latest dated checkpoint, not from historical snapshots below.
 
-## 3. GitHub repository roles
+## 3. GitHub repository roles — current operating boundary
 
-All three new repositories are intentionally **public**, as directed by the user.
+- `PeareMichael/Myai-records` — authoritative programme records: goals, tasks, decisions, timeline, checkpoints and recovery instructions.
+- `PeareMichael/myai-growing-mind` — private development workspace and canonical current Android source/history. Active working branch: `myai-2.0-v0.2-foundation`. Preserve `myai-2.0-v0.2.2-master` and the dedicated Alpha V0.00 reference branch unchanged.
+- `PeareMichael/MyAi-source-code` — public source publication/mirror candidate, currently an earlier/incomplete snapshot relative to the private development branch. Do not treat it as a complete source-of-truth mirror until reconciled and deliberately synchronised.
+- `PeareMichael/MyAi-2.0-beta` — release/distribution destination candidate. The inspected repository root had only README.md and no evidenced release artifact; do not treat it as a populated release archive.
+- Sketchware Pro project exports will be stored in a distinct, documented project area only after compatibility checks and an approved migration plan. Do not mix generated Sketchware project files into the current Gradle source tree prematurely.
 
-- `PeareMichael/Myai-records` — authoritative project records, decisions, timeline, workstreams, commands, inventory and checkpoints.
-- `PeareMichael/MyAi-source-code` — Android source, architecture documentation and tests; active implementation/build/test work is now authorised within the working-beta goal.
-- `PeareMichael/MyAi-2.0-beta` — tested beta releases, APKs, release notes and beta documentation. No APK has been published there.
+These are the current operating roles based on the live audit. Preserve historical public-repository creation and snapshot-migration records as dated history; they do not override the current private-source working boundary.
 
-Legacy repository `PeareMichael/myai-growing-mind` is preserved. A one-way snapshot was copied from commit `7f6fdd90682a407c6e685e9c2b74bb1b871a817b` into the new source repository with explicit approval. The legacy repository, branch and history were not changed. Do not modify or delete the legacy repository without separate explicit approval.
+## 4. Product direction and major milestones — current authority
 
-## 4. Product direction, Goal Line and major milestones
+The overall vision remains to build MyAi into a complete, independent, evolving AI system, with the Android app as its first home. `GOALS.md` is the authoritative Goal Line; `TASKS.md` is the execution roadmap.
 
-The overall vision is to build MyAi into a complete, independent, evolving AI system, with the Android app as its first home. The Goal Line is organised into three levels: overall vision, major milestones and individual goals. The authoritative ordered milestone and goal register is [GOALS.md](GOALS.md).
+- **M0 — Project reorganisation:** G-00 active; complete before further app construction.
+- **M1 — Records and development foundation:** records foundation complete; source-code map remains supporting material.
+- **M2 — Working, testable Android app:** G-03 remains next app-delivery priority after G-00; G-16 remains a later integrated minimal-feature test-app milestone.
+- **M3 onward:** core intelligence/conversation, memory/learning, evolving Personality, integrated system, security/privacy/resilience, secure connected operation and the future development ecosystem remain in the order and status shown in GOALS.md.
 
-The current major milestone sequence is:
-1. **M1 — Records and development foundation:** records foundation completed; Source Code Map is deferred supporting work, not a prerequisite gate.
-2. **M2 — Working, testable Android app:** current active milestone; deliver a coherent, installable and genuinely testable app for the Samsung Galaxy A14 5G (4 GB RAM baseline).
-3. **M3 — Core intelligence and conversation:** develop a genuine working Brain and end-to-end assistant conversation, evaluating offline feasibility.
-4. **M4 — Memory and learning:** develop controlled, traceable learning from experiences and feedback.
-5. **M5 — Human-like evolving Personality:** implement the approved design direction with bounded drives, emotional memory, consistency and safeguards.
-6. **M6 — Integrated MyAi system:** integrate Brain, Memory, Identity, Personality, Learning and supporting modules into one coherent system.
-7. **M7 — Security, privacy and resilience:** data protection, encryption, backup, recovery and secure controlled updates, under separate review and approval.
-8. **M8 — Secure connected operation:** future user-controlled direct report/update communication; current workflow remains ChatGPT-mediated.
-9. **M9 — MyAi development ecosystem:** parked exploration of a purpose-built development environment.
-
-The Goal IDs and milestone mapping are in GOALS.md. The Task Line is in TASKS.md. G-03 / M2 remains active. G-16 is the approved next programme goal after G-03: an integrated test app with basic working versions of all major features. The G-03 acceptance boundary was approved on 15 December 2026: Foundation Test Beta (verified Orientation, Memory, Diagnostics and Speech); genuine AI conversation/offline Brain is not required for G-03 acceptance. T-003 has defined the detailed checklist in [BETA_ACCEPTANCE.md](BETA_ACCEPTANCE.md). Beta acceptance requires evidence appropriate to the approved scope; a successful build or installation alone is insufficient. Physical-device testing must not be claimed without evidence.
+Do not use the archived Goal Model. Do not revive the obsolete G-03-first sequence while G-00 is active. Preserve all approved product requirements, the confirmed Samsung Galaxy A14 4G (4 GB RAM) target, no-emulator instruction, user-performed physical-device testing, and explicit APK approval boundary.
 
 ## 5. Development and governance rules
 
@@ -100,13 +85,11 @@ Approved memory classes:
 
 Never silently convert Imagination into Fact. Avoid logging private memory contents or conversation transcripts; never store credentials. Destructive memory actions require confirmation; exports require explicit user action. Preserve these as product constraints.
 
-## 8. Historical Android baseline
+## 8. Historical Android baseline and current source boundary
 
-The recovered historical build configuration recorded Kotlin, Jetpack Compose, Material 3, minimum API 26, compile/target SDK 35, JDK 17 and Gradle 8.9 in GitHub Actions. Recheck the active source configuration before relying on these details for future changes.
+This section's earlier source snapshot and device details are historical. The current target is Samsung Galaxy A14 4G (4 GB RAM). The current active source is the private `myai-growing-mind` repository, branch `myai-2.0-v0.2-foundation`; exact current HEAD and live module/test inventory are recorded in the 17 December 2026 G-00 inventory and TASKS.md.
 
-The target device remains Samsung Galaxy A14 5G, 4 GB RAM. CI success is not physical-device verification.
-
-The inspected legacy source included Memory data/repository/rules/UI, diagnostics/event logging and TextToSpeech controller. Detailed file/test observations are in [SOURCE_INVENTORY.md](SOURCE_INVENTORY.md).
+The current source contains Kotlin/Jetpack Compose, Android Gradle build configuration, CMake/JNI and pinned llama.cpp integration. This does not establish direct Sketchware Pro import compatibility or genuine model inference on the target phone. CI success is not physical-device verification. The earlier public `MyAi-source-code` snapshot is incomplete relative to the private development branch and must not be used as the app baseline without reconciliation.
 
 ## 9. Source snapshot migration and CI evidence
 
