@@ -44,7 +44,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 
 | Goal ID | Goal / desired outcome | Milestone | Status | Notes |
 |---|---|---|---|---|
-| G-00 | Reorganise the MYAI 2.0 project: establish clear repository roles, a coherent source/project structure, preserved historical baselines, an accurate feature inventory and an automation-ready development workflow for Sketchware Pro and GitHub. | M0 | **Active — current priority** | Complete the audit, agree and implement the organisation safely, map existing functionality and establish repeatable backup/versioning/verification. Preserve all existing source and records; do not delete or overwrite historical work. |
+| G-00 | Reorganise the MYAI 2.0 project and establish a protected, traceable, verified foundation for continuing development in Sketchware Pro. | M0 | **Active — current priority** | Audit repositories, records, discussions, tasks, ideas and the current app/source baseline; reconcile unfinished work; map requirements to implementation and tests; identify defects and gaps; establish repeatable backup/versioning/recovery; and produce one authoritative, evidence-based starting checkpoint. Preserve source/history and user-approved decisions; do not claim functionality, builds or device tests without evidence. |
 | G-01 | Complete the MyAi 2.0 Records Foundation. | M1 | Completed | Permanent records and recovery foundation established. |
 | G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable foundation beta on the Samsung Galaxy A14 4G (4 GB RAM baseline). | M2 | Next app-delivery priority after G-00 | Retain this foundation stage and complete it after project reorganisation; do not confuse it with the later all-features minimal prototype G-16. |
 | G-04 | Resume and advance MyAi 2.0 development beyond the testable foundation. | M3–M6 | Pending | Broad continuation goal covering the next major capability-development stages. Detailed outcomes are represented by G-10, G-11, G-05 and G-12. |
@@ -256,3 +256,14 @@ The user explicitly changed the next-build priority: **the next MyAi 2.0 APK mus
 
 ## Master Brain source reconciliation — 16 December 2026
 The previous next-APK note described Brain runtime integration as absent. That statement was based on the wrong source repository and is superseded. The preserved Master source already contains a substantial local Brain implementation: Brain contract/coordinator, private GGUF model import/store and validation, Kotlin llama.cpp adapter, C++ JNI inference interface, ARM64 build configuration, chat UI connection, streaming and cancellation. The next APK must reuse and verify this existing implementation rather than build a replacement. The current work is Master-to-development-branch reconciliation and evidence-based closure of any genuine gaps. Source compilation/CI does not prove successful model loading or genuine inference on the physical Galaxy A14 4G. See T-039 and the 16 December Master Brain checkpoint.
+
+### G-00 completion standard — reliable development foundation
+G-00 is not complete until all of the following are evidenced and recorded:
+- **Protected baseline:** exact repositories, branches and commits for the active source, known-good references and historical Master are identified; recoverable backup/versioning and rollback procedures are documented and checked. No original baseline is overwritten or discarded.
+- **Requirements-to-code traceability:** every approved major feature/requirement is mapped to relevant source locations, modules/contracts, tests and evidence, with implemented/partial/missing/unverified status.
+- **Outstanding-work register:** bugs, incomplete integrations, risks and unresolved decisions are recorded with priority, dependency and acceptance evidence.
+- **Testing truthfulness:** source inspection, automated tests, CI builds, APK installation and physical-device behaviour are distinguished. Compilation is never treated as proof of runtime functionality; no-emulator and user-performed physical-device rules remain in force.
+- **Verified starting checkpoint:** one authoritative report captures project state, exact source/build baseline, approved decisions, reusable components, gaps/risks, Sketchware Pro compatibility, outstanding tasks and the next ordered development steps.
+- **Repeatable workflow:** backup/export, change tracking, versioning, test evidence, recovery and record read-back are practical and repeatable.
+
+These are acceptance requirements for the organisation/foundation goal, not permission to build an APK, make destructive changes, alter approved product scope or implement deferred ideas.
