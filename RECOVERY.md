@@ -6,39 +6,36 @@ Treat this project as MyAi 2.0 by default. Read this guide, then read `MASTER_RE
 ## Authority
 `PeareMichael/Myai-records` is the authoritative project-records repository. ChatGPT is the primary workspace. GitHub is the approved external exception for durable records, source hosting and approved release hosting.
 
-## Current goal and milestone sequence
-The overall vision is to build MyAi into a complete, independent, evolving AI system, with the Android app as its first home. The Goal Line has three levels: overall vision, major milestones and individual goals. Read GOALS.md for the authoritative full register.
+## Current goal and milestone sequence — authority checked 17 December 2026
 
-Major milestones:
-1. M1 — Records and development foundation (records foundation complete; Source Code Map is deferred supporting work).
-2. **M2 — Working, testable Android app (current active milestone; G-03).**
-3. M3 — Core intelligence and conversation (G-10, within broad continuation goal G-04).
-4. M4 — Memory and learning (G-11).
-5. M5 — Human-like evolving Personality (G-05).
-6. M6 — Integrated MyAi system (G-12).
-7. M7 — Security, privacy and resilience (G-06, G-07).
-8. M8 — Secure connected operation (G-08).
-9. M9 — MyAi development ecosystem (G-09, parked).
-10. M10 — ChatGPT capability, understanding and training (G-13, approved supporting goal).
+The overall vision and complete goal register are in GOALS.md. The current active goal is **G-00 / M0 — MYAI 2.0 Project Reorganisation**. Resume with T-041 and then continue through T-042, T-043 and T-044 in dependency order. T-041's feature/module inventory and repository/recovery workflow design have been created in the private source repository; remaining G-00 progress is tracked in TASKS.md and the latest TIMELINE.md entries.
 
-G-02 Source Code Map is deferred supporting work, not a prerequisite gate. G-03 remains the current active goal. The G-03 beta acceptance boundary is approved: Foundation Test Beta (Orientation, Memory, Diagnostics and Speech); genuine AI conversation/offline Brain is not required for G-03 acceptance. T-003 is completed; the detailed acceptance checklist is in BETA_ACCEPTANCE.md.
+G-00 must be completed before further app construction. It does not cancel app goals or product requirements. **G-03 remains the next app-delivery priority after G-00**, and the next APK must include a genuinely working Brain, reusing the preserved Master implementation. Do not build/provide an APK without explicit user approval.
 
-The user explicitly changed the immediate priority on 14 December 2026. Full architecture completion and the Source Code Map are no longer prerequisites to implementation. Preserve approved decisions and useful design work, but do only what is needed to deliver a practical beta. The older Goal Model is archived separately and must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
+Use the active goal and task status in GOALS.md and TASKS.md as current authority. The dated G-03-first, Foundation-only-next-APK and earlier goal-sequence sections later in this recovery file are historical snapshots; they must not override the 17 December G-00 priority or the 16 December Brain inclusion decision. The archived Goal Model must not be used. Pocket Dude remains paused unless the user explicitly says “carry on with Pocket Dude”.
 
 ## Current work boundary
-Source inspection, application implementation, focused builds, automated checks and beta test preparation are now in scope. Prioritise the smallest coherent working app, preserve existing behaviour/data, avoid speculative features and verify every change. The user has confirmed the target device is Samsung Galaxy A14 4G (4 GB RAM baseline). Runtime identifier `SM-A145P` is consistent with the MediaTek Helio G80 4G variant; exact regional suffix/storage configuration remains unconfirmed. Hardware recommendations and T-007 must use the 4G baseline. A successful CI build is not proof of physical-device testing.
+
+- Use GitHub for repository inspection, source/record changes, branch comparisons, CI and durable checkpoints wherever possible.
+- Sketchware Pro is the selected environment for constructing the Android application, but the existing Android Studio/Gradle Kotlin + Compose project is not assumed to import directly. Migration is not yet verified.
+- ChatGPT supports planning, code/architecture translation, implementation guidance, troubleshooting and verification.
+- Termux is reserved for device-local tasks that cannot be performed through GitHub or Sketchware Pro.
+- Preserve all source, history, Master references, approved decisions and user data. No destructive cleanup or source replacement during G-00.
+- The confirmed physical target is Samsung Galaxy A14 4G, 4 GB RAM baseline. No emulator testing. Physical-device testing is performed by the user; do not claim it has happened without evidence.
+- Source inspection, automated tests, CI builds, APK installation and runtime/model behaviour are separate evidence levels.
+- Ask only for genuine decisions, permissions, required physical-device actions, essential missing information or hard capability limits. Continue safe work automatically when possible.
 
 ## Repository roles
-- `Myai-records`: authoritative records.
-- `MyAi-source-code`: Android source, architecture documentation and tests; source inspection and implementation are authorised within the current working-beta goal, subject to the current review and approval boundaries.
-- `MyAi-2.0-beta`: tested beta releases and documentation; no APK published there.
-- `myai-growing-mind`: preserved legacy repository; do not modify without explicit approval.
 
-All three new repositories are public by user direction. Never store secrets or credentials.
+- `PeareMichael/Myai-records`: authoritative programme records, goals, tasks, decisions, timeline, checkpoints and recovery.
+- `PeareMichael/myai-growing-mind`: private current development source and preserved Android implementation history. Work on `myai-2.0-v0.2-foundation`; preserve Master and known-good Alpha V0.00 reference branches.
+- `PeareMichael/MyAi-source-code`: public source publication/mirror candidate, currently an earlier/incomplete snapshot relative to the private development branch.
+- `PeareMichael/MyAi-2.0-beta`: release destination candidate; no release artifact was evidenced in its inspected root.
+- Sketchware project exports belong in a separate project area after compatibility proof and approved migration planning.
 
 ## Recovery behaviour
-Resume directly from the latest checkpoint, identify the current task and continue within its scope. Distinguish verified facts from plans and historical results. Verify every substantive GitHub write by fetching it back. If access fails, diagnose and ask only when user action or permission is genuinely required. ChatGPT cannot run background work between messages or after a chat closes.
 
+Resume directly from the latest verified checkpoint and current Task Line. Inspect live GitHub state before repeating any action. Read back every substantive record/source write. Distinguish current facts from historical snapshots and proposals. If one action is blocked, continue independent safe work. ChatGPT cannot run background work between messages or after a chat closes.
 
 ## Latest approved workflow update — Interactive Goal Selection Centre (14 December 2026)
 - The /goal workflow is an interactive selector styled like /c, showing the overall vision, milestones and all goal IDs with evidence-based status and selectable goal buttons.
@@ -93,11 +90,9 @@ The command is now registered and should appear automatically in the full `/c` C
 The user explicitly directed full-speed execution of everything until the complete MYAI 2.0 application goal is achieved. Treat T-038 as the full-app delivery objective and follow G-03 → G-16 → T-038 without unnecessary pauses. Continue ordinary authorised implementation, builds, automated tests, safe fixes and verification without waiting for routine prompts. When a single item is blocked, advance independent work. Ask only for genuine decisions/approvals, physical-device actions, essential missing information, access/permission or hard safety/technical limits. No emulator testing. Ask after each major change whether the user wants a debug APK; do not build/provide one unless explicitly approved. Keep security-sensitive approvals and all existing boundaries intact. Full completion requires integrated evidence for the complete scope, not just CI success or G-16.
 
 
-## Latest source implementation checkpoint — 15 December 2026
+## Historical source implementation checkpoint — superseded 17 December 2026
 
-The latest implementation checkpoint is `CHECKPOINTS/2026-12-16-priority-continue.md`. TEST history and DATA REPORT remain implemented; Home now has a chat-first local-only preview with explicit non-AI status wording. The approved slate/blue visual skin and acceptance checklist are documented in the source repository. Current-source unit tests and source compilation passed through run #69; run #71 also passed for the latest documentation commit. No debug APK was built or uploaded. Physical-device checks, audible TTS, screenshot comparison and exact target-model confirmation remain outstanding. G-03 is not complete.
-
-T-007 offline Brain feasibility assessment is complete for the confirmed Galaxy A14 4G/4 GB baseline. Initial recommendation: a tiny 0.3B–0.6B quantised GGUF model, llama.cpp, CPU inference, 1,024–2,048-token context and short foreground sessions; 1B only as a later measured experiment. Current app source has no NDK/CMake/JNI or inference runtime, so native integration is a material future source change and has not been made. No on-device model benchmark exists. See `CHECKPOINTS/2026-12-16-galaxy-a14-4g-confirmation.md`.
+This dated section is retained as historical context only. Its source repository/commit and statements that no NDK/CMake/JNI Brain runtime existed are superseded by the live private-source audit and the 16 December Master Brain reconciliation. The current source inventory is `docs/G00_FEATURE_MODULE_INVENTORY.md` in `PeareMichael/myai-growing-mind`; it confirms Kotlin/Compose, CMake/JNI and llama.cpp integration are present in the active development branch. Actual target-model load/inference and physical-device behaviour remain unverified. Do not use this historical section as current source authority.
 
 
 
