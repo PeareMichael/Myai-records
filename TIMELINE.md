@@ -358,3 +358,7 @@ Reconciled the current authority in the private source project-memory records: u
 
 ## 17 December 2026 — Duplicate task register audit completed for known conflicts
 A full task-row scan identified one further duplicate ID: T-032 was assigned both to the G-03 interface completion task and a later deferred Identity/Personality/Memory boundary task. Preserved the earlier G-03 interface task as T-032 and assigned the later boundary task T-048; updated ROADMAP_SUGGESTIONS.md. The task register now has unique IDs across all 48 task rows (verified by parsing the live file); duplicate T-033/T-034/T-035 conflicts were already resolved as T-045/T-046/T-047. T-042 remains active for the remaining broader records, idea, status and dependency review.
+
+
+## 17 December 2026 — G-00 issue register and runner failure update
+Created `G00_ISSUES_REGISTER.md` and verified its read-back. It currently records 12 prioritised issues with evidence, dependencies and acceptance criteria. Added run #712 (ID `50123879635`) for docs HEAD `0367275127d3ace8794e7157b6a4096bdd8faaba`: the run failed before executing any steps; the job object exposed no steps or log URL and log retrieval returned 404. Root cause remains unconfirmed and must not be described as a source compile/test failure. Updated T-042 and the issue register. The private project-memory CURRENT_CHECKPOINT.md was refreshed with the T-042 progress and latest evidence. T-042 remains active.
