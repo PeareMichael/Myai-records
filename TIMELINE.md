@@ -328,3 +328,6 @@ The user confirmed the target phone is Samsung Galaxy A14 4G. The active target 
 - Added T-041 as the active execution task. T-040's Sketchware transition is now subordinate to G-00 and follows its audit/inventory/compatibility work.
 - Existing goals, app requirements, Master references and source history remain preserved. G-03 remains the next app-delivery priority after G-00 unless the user changes the sequence.
 - This records approval and priority only; no project restructuring, migration, APK build or physical-device verification is claimed complete.
+
+## 17 December 2026 — Expanded Goal 0 review scope
+The user requested a full review and reconciliation of unfinished MYAI 2.0 work up to this point, including half-completed tasks, discussions and ideas, and a separate review of the current app build and source to establish a reliable foundation for continued work in Sketchware Pro. Added T-042 to audit, classify, fix and dependency-order unfinished tasks and ideas without treating proposals as approved or erasing history. Added T-043 to inspect the actual source/build baseline, map features and dependencies to Sketchware Pro, identify gaps and define a verified starting point. Both tasks are recorded under G-00 in TASKS.md; T-041 remains the first active repository/project audit task. No source code or app build was changed by this record update.
