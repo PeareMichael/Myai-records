@@ -154,3 +154,15 @@ Other mirror/release, backup, future-goal and acceptance issues are recorded in 
 5. Do not build an APK, migrate source, change signing, or run emulator tests without the required user approval/instruction.
 
 **Handover rule:** On resume, query live branch heads and workflow runs again. Use this checkpoint together with TASKS.md and G00_ISSUES_REGISTER.md; do not rely on old source SHAs or historical status statements.
+
+
+## Addendum — Sketchware Pro v7 confirmation
+
+**User confirmation received:** the installed app-building environment is **Sketchware Pro v7**. This confirms the major version only; the exact v7 point/build number and release channel have not yet been read from the app's About/version screen.
+
+The following compatibility/recovery records were updated and read-back verified to reflect this:
+- `myai-growing-mind/docs/G00_SKETCHWARE_COMPATIBILITY_MATRIX.md` — commit `17ce83ae0f8eb82c671b6177f5daaec5342cc06a`.
+- `myai-growing-mind/docs/G00_REPOSITORY_AND_RECOVERY_WORKFLOW.md` — commit `1acedd99743c33b4fd0b1ed16ab2fa33952a96c5`.
+- `Myai-records/G00_ISSUES_REGISTER.md` — commit `49bd8a3c55c506f0cf18c9245ce5a39efe19e476`.
+
+This does **not** prove Sketchware compatibility. The disposable project round-trip, Kotlin/library, prebuilt ARM64 JNI, and large-file/private-storage tests remain unperformed. No migration or APK build is authorised or claimed. G-00 remains blocked by ISS-001 (GitHub branch protection) and ISS-003 (durable preservation of the recovered historical Alpha APK).
