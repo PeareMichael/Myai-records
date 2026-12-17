@@ -429,3 +429,15 @@ The user instructed: **“Always use this as a reference.”** The saved MYAI 2.
 **Verification and approval boundaries:** Confirm the installed Sketchware Pro release and its actual Java/Kotlin/library capabilities on the target phone before selecting implementation details. Verify each migrated feature against the existing acceptance requirements. No APK is to be built/provided for user testing without the existing explicit build approval. Physical-device testing remains user-performed; emulator testing remains excluded.
 
 This decision changes the Android implementation environment, not the product scope or acceptance criteria. It does not claim that migration or app implementation has begun or succeeded.
+
+
+
+## Decision — Goal 0: MYAI 2.0 Project Reorganisation (17 December 2026)
+
+**Approved by the user:** Make project reorganisation the first programme goal, designated **Goal 0 (G-00)**.
+
+**Desired outcome:** Before continuing app construction, establish clear repository roles, a coherent source/project structure, a verified inventory of existing work, protected source baselines and a repeatable, automation-ready workflow for Sketchware Pro and GitHub.
+
+**Priority:** G-00 is the current active programme goal. Existing app-delivery goals and requirements are retained; G-03 remains the next app-delivery priority after G-00, subject to the user's later direction.
+
+**Boundaries:** Preserve all existing repositories, source history, Master references, approved decisions and user data. Audit before moving, replacing or deleting anything. Keep GitHub as the authoritative location for project records and preserved source; use Sketchware Pro to construct the Android app; use ChatGPT for coordination, design, code and troubleshooting; reserve Termux for device-only work that cannot be handled elsewhere. Do not assume direct Android Studio project import into Sketchware Pro. This approval does not authorise destructive cleanup, an APK build/release or unverified claims of migration/device testing.
