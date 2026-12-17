@@ -1,3 +1,5 @@
+> **Current authority notice — 17 December 2026:** This is a historical Library reconciliation. Its G-03-first goal sequence and Galaxy A14 5G references are superseded. The active goal is G-00 Project Reorganisation; G-03 remains the next app-delivery priority after G-00. Current device baseline is Samsung Galaxy A14 4G (SM-A145P, 4 GB RAM). Use GOALS.md, TASKS.md, DECISIONS.md, TIMELINE.md and the latest checkpoint in this repository as current authority. Do not promote historical Library snapshots over live GitHub evidence.
+
 # MYAI 2.0 — LIBRARY RECORD RECONCILIATION
 
 Last checked: 15 December 2026
