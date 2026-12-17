@@ -1,7 +1,7 @@
 # MYAI 2.0 — G-00 Foundation Checkpoint and Handover
 
 **Checkpoint date:** 17 December 2026  
-**Status:** **FINAL CHECKPOINT UPDATE — user-approved GitHub Free-plan exception recorded; technical protection remains unavailable.**  
+**Status:** **G-00 COMPLETE — final checkpoint and governing records read-back verified; GitHub Free-plan limitation retained as an explicitly accepted residual risk.**  
 **Current active goal:** G-00 — MYAI 2.0 Project Reorganisation  
 **Next app-delivery goal:** G-03 after G-00  
 **Authoritative records repository:** `PeareMichael/Myai-records`, branch `main`  
@@ -14,9 +14,9 @@
 | T-041 — repository/source audit and operating/recovery design | **Completed with accepted exception** | Inventory, repository roles, recovery design and Alpha artifact verification are complete. User explicitly chose to retain GitHub Free and accept the lack of technical branch protection as a documented residual risk (ISS-001 remains open). User-confirmed local APK retention resolves the save action under ISS-003; on-device checksum verification remains optional. |
 | T-042 — reconcile tasks, decisions, ideas and records | **Completed** | Current authority corrected, duplicate IDs resolved, 48 task rows verified unique, command/goal/acceptance/idea references reconciled, dependency-led order recorded. |
 | T-043 — source/build baseline and Sketchware compatibility | **Completed** | Source inventory, requirement/test map, compatibility matrix and baseline report created and read-back verified. T-039 Master comparison refreshed. |
-| T-044 — final checkpoint and handover | **In progress — final read-back** | This document now records the user's explicit acceptance of the GitHub Free-plan limitation. Complete final record read-back before deciding G-00 closure. |
+| T-044 — final checkpoint and handover | **Completed** | Final checkpoint, task register, issue register and goal/authority records read back successfully. G-00 is closed with ISS-001 retained as an accepted technical residual risk, not a technical resolution. |
 
-**G-00 closure rule:** the user explicitly chose GitHub Free and accepted procedural archive protection instead of paying for technical branch protection. ISS-001 remains open as an accepted residual risk and must never be described as technically resolved. The user confirmed the historical Alpha V0.00 APK is saved in phone Downloads (ISS-003 USER-SAVED); the transferred copy checksum has not been independently verified. Final G-00 closure is subject to read-back verification.
+**G-00 is complete with an accepted exception:** the user explicitly chose GitHub Free and accepted procedural archive protection instead of paying for technical branch protection. ISS-001 remains open as an accepted residual risk and must never be described as technically resolved. The user confirmed the historical Alpha V0.00 APK is saved in phone Downloads (ISS-003 USER-SAVED); the transferred copy checksum has not been independently verified. Final G-00 closure is subject to read-back verification.
 
 ## 2. Repository roles and exact baselines
 
