@@ -1,7 +1,7 @@
 # MYAI 2.0 — G-00 Foundation Checkpoint and Handover
 
 **Checkpoint date:** 17 December 2026  
-**Status:** **BLOCKED — foundation evidence consolidated; G-00 is not yet complete.**  
+**Status:** **FINAL CHECKPOINT UPDATE — user-approved GitHub Free-plan exception recorded; technical protection remains unavailable.**  
 **Current active goal:** G-00 — MYAI 2.0 Project Reorganisation  
 **Next app-delivery goal:** G-03 after G-00  
 **Authoritative records repository:** `PeareMichael/Myai-records`, branch `main`  
@@ -11,12 +11,12 @@
 
 | Task | Status | Outcome |
 |---|---|---|
-| T-041 — repository/source audit and operating/recovery design | **Blocked on user action** | Inventory, repository roles, recovery design and Alpha artifact verification are complete. Remaining acceptance blocker is GitHub branch protection (ISS-001); user-confirmed local APK retention resolves the save action under ISS-003, with on-device checksum verification still optional. |
+| T-041 — repository/source audit and operating/recovery design | **Completed with accepted exception** | Inventory, repository roles, recovery design and Alpha artifact verification are complete. User explicitly chose to retain GitHub Free and accept the lack of technical branch protection as a documented residual risk (ISS-001 remains open). User-confirmed local APK retention resolves the save action under ISS-003; on-device checksum verification remains optional. |
 | T-042 — reconcile tasks, decisions, ideas and records | **Completed** | Current authority corrected, duplicate IDs resolved, 48 task rows verified unique, command/goal/acceptance/idea references reconciled, dependency-led order recorded. |
 | T-043 — source/build baseline and Sketchware compatibility | **Completed** | Source inventory, requirement/test map, compatibility matrix and baseline report created and read-back verified. T-039 Master comparison refreshed. |
-| T-044 — final checkpoint and handover | **Checkpoint produced; waiting on T-041 blockers** | This document consolidates the verified foundation. Read-back and final closure remain dependent on user-side preservation actions. |
+| T-044 — final checkpoint and handover | **In progress — final read-back** | This document now records the user's explicit acceptance of the GitHub Free-plan limitation. Complete final record read-back before deciding G-00 closure. |
 
-**G-00 cannot be marked complete yet.** The remaining hard preservation blocker is technical branch protection. The user confirmed on 17 December 2026 that the historical Alpha V0.00 APK is saved in the phone's Downloads folder (ISS-003 USER-SAVED); the transferred copy checksum has not been independently verified on-device.
+**G-00 closure rule:** the user explicitly chose GitHub Free and accepted procedural archive protection instead of paying for technical branch protection. ISS-001 remains open as an accepted residual risk and must never be described as technically resolved. The user confirmed the historical Alpha V0.00 APK is saved in phone Downloads (ISS-003 USER-SAVED); the transferred copy checksum has not been independently verified. Final G-00 closure is subject to read-back verification.
 
 ## 2. Repository roles and exact baselines
 
@@ -122,9 +122,9 @@ No fresh install, launch, model load or inference test was performed. The ChatGP
 ## 8. Current outstanding issues
 
 The single authoritative register is `G00_ISSUES_REGISTER.md` (15 items). Highest priority:
-- **ISS-001:** Alpha and Master reference branches both report `protected: false`. GitHub-side branch protection could not be enabled through the available connected actions. User must enable branch rules preventing deletion/force-push and restrict writes.
+- **ISS-001:** Alpha and Master reference branches both report `protected: false`. User chose GitHub Free and accepted this as a documented technical limitation. Archive branches are procedural recovery refs only; preserve all four refs unchanged and verify their SHAs periodically. Do not imply enforcement.
 - **ISS-002:** GitHub Actions runner/job startup failures; root cause unconfirmed. Do not assume billing. If the user confirms an Actions billing restriction, Termux may be considered only for local build/test tasks GitHub cannot perform, while preserving Sketchware Pro as the app-building environment.
-- **ISS-003:** APK binary verified but no durable Library/release copy; user-side save or freed Library capacity required.
+- **ISS-003:** User confirmed the verified Alpha V0.00 APK is saved in phone Downloads; transferred-copy checksum remains unverified (user-save action satisfied).
 - **ISS-004:** Installed Sketchware Pro version and prebuilt ARM64 JNI/GGUF proof remain unknown.
 - **ISS-007:** Real Qwen2 model inference on the target phone remains a later G-03 acceptance item.
 - **ISS-013:** approved blue-accent/source-teal discrepancy.
@@ -175,4 +175,4 @@ The user reported GitHub's warning that branch-protection rules on this private 
 - `archive/myai-2.0-v0.2.2-master` -> `8e1cd51f6c849fe95c8ebb3daed7ce9373eef878` (matches original Master reference commit).
 - `archive/known-good-myai-alpha-v0.00-with-bundled-model` -> `48a972b288dfe88d1b622a1169c826e10ff44f79` (matches original known-good Alpha source commit).
 
-This adds convenient recovery refs but is not branch protection: both archive refs report `protected: false`, and they can still be modified or deleted. ISS-001 remains open as a technical protection limitation; do not represent this fallback as equivalent enforcement. Continue without a paid upgrade. ISS-003 (durable user-controlled APK backup) remains the outstanding T-041 preservation action. No application source was changed.
+This adds convenient recovery refs but is not branch protection: both archive refs report `protected: false`, and they can still be modified or deleted. The user explicitly confirmed: **keep GitHub Free**. Do not upgrade, change repository visibility or represent this fallback as equivalent enforcement. ISS-001 remains open as an accepted technical limitation. ISS-003's user-save action is satisfied: the user confirmed the APK is in phone Downloads; only the transferred-copy checksum remains unverified. No application source was changed.
