@@ -38,6 +38,9 @@ Priority: **P1** threatens G-00 acceptance or a critical preservation/recovery b
 
 | ISS-014 | P2 | DEFERRED to G-17/G-18 | Current Personality source persists a static character description, tendencies and preferences and supplies optional default-off context. No gradual adaptive-learning/evolving-personality engine is present in the audited source, despite the approved longer-term human-like Personality direction. | Preserve the approved requirement; define observable adaptation rules, user control/consent, provenance and rollback in the relevant later goal. Do not label the current static profile as a completed evolving Personality system. | T-045/T-046; later G-17/G-18 |
 
+
+| ISS-015 | P2 | DEFERRED to security/privacy goal | Conversation history is stored as app-private JSON files and the diagnostics capability report explicitly states it is not encrypted at rest. App-private storage limits access but is not equivalent to encryption at rest. | Preserve local-only behaviour; define an approved encryption/key-management and migration strategy under the later security/privacy goal. Do not introduce cryptography or change existing data format during G-00/T-043 without approval and recovery tests. | Later security/privacy goal; T-043 traceability |
+
 ## Resolved during T-042
 
 - **Duplicate task IDs:** resolved in TASKS.md. Original G-13 T-035 command-directory task and G-17/G-18 T-033/T-034 tasks retained. Later conflicting tasks assigned T-045, T-046, T-047 and T-048. ROADMAP_SUGGESTIONS.md references updated. All 48 task rows were checked for uniqueness.
