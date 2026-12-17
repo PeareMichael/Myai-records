@@ -402,3 +402,7 @@ Current docs-only branch head `64dcc08d415a49c9e0bdb25a2f4a45beba246948` trigger
 
 ## 17 December 2026 — T-043 source/build baseline report saved
 Created `docs/G00_SOURCE_BUILD_BASELINE_REPORT.md` in the private development repository and read it back. It records exact active/Master/Alpha source references, 91-ahead/3-behind Master comparison, the two production Kotlin differences, same-source CI #679 evidence, repeated pre-step CI failures #725–#730, 38/28/2/2 source/test/native file counts, build configuration, real Brain/model import boundary, public-source and beta repository state, Alpha APK artifact hashes/contents, and Sketchware JNI/NDK feasibility risk. The report links the inventory, requirement/test map, compatibility matrix and authoritative issues register. Updated T-043. No application source was changed.
+
+
+## 17 December 2026 — Current CI status #732
+The source/build baseline report commit `bf438fdd47052340a1c54bb3db6efd301143cfcf` triggered run #732 (ID `50126888864`). The job failed before any steps; response has `steps: null` and `logs_url: null`. Run #731 showed the same result. Updated ISS-002 and TASKS.md. This remains a runner/job-startup failure of unknown cause; no source compilation or test step ran. No further CI retries or source changes are justified without new diagnostic evidence.
