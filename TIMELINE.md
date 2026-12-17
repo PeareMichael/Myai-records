@@ -374,3 +374,7 @@ Downloaded the exact GitHub Actions artifact ZIP for Alpha V0.00 artifact ID `16
 
 ## 17 December 2026 — G-13 status aligned with task evidence
 GOALS.md previously marked G-13/M10 as not started while T-035 recorded the specialist workstreams and `/c` command directory as operationalised and structurally verified. Updated the milestone and goal register to **In progress**, with T-020 to T-024 (capability guide, action transparency, performance review, teaching workflow and review command) still pending. This preserves the distinction between completed supporting interface work and the wider G-13 outcome. Updated T-042.
+
+
+## 17 December 2026 — T-042 task order, commands and acceptance criteria reconciled
+Added a dependency-led execution sequence to TASKS.md: T-041 → T-042 → T-043 → T-044; then G-03 app delivery; then G-16 integrated test app; with G-13 collaboration tasks and later goals retained separately. Updated COMMANDS.md `/goal` so it identifies G-00 as active and G-03 as next app-delivery priority. Updated GOALS.md G-13/M10 status to match T-035 command-directory evidence. Updated BETA_ACCEPTANCE.md to preserve the original Foundation Test Beta checks while adding the approved working-Brain requirement for the next APK, signed-release-only packaging and the no-emulator/user-performed-device-test rules. Reviewed ROADMAP_SUGGESTIONS.md and FUTURE_DEVELOPMENT_IDEAS.md and corrected deferred task links/status. Updated T-042 progress; final read-back remains.
