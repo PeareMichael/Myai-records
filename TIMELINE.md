@@ -414,3 +414,12 @@ Compared the preserved Master branch tip `8e1cd51f6c849fe95c8ebb3daed7ce9373eef8
 
 ## 17 December 2026 — T-044 consolidated checkpoint created and verified
 Created `CHECKPOINTS/2026-12-17-G00-foundation-checkpoint.md` (commit `c610008f0c3be31cd778fc18148fd12244326d17`) and read it back. It consolidates T-041 to T-043, exact source/Master/Alpha branches and commits, current source-code/CI evidence, module and requirement traceability, Sketchware Pro compatibility gates, the 15-item issue register, preserved Alpha APK hashes and the next approved sequence. Updated MASTER_RECORD.md and RECOVERY.md to point to this handover and TASKS.md to mark T-044 blocked on T-041's user-side preservation actions. G-00 is not complete until ISS-001 (GitHub branch protection) and ISS-003 (durable APK retention) are resolved. No application source code, model or APK was built or changed.
+
+
+## 17 December 2026 — G-00 closed with accepted GitHub Free exception
+
+- The user explicitly chose to keep GitHub Free and not upgrade.
+- The user accepted procedural archive references as the practical preservation fallback. The Master and known-good Alpha refs, and their matching archive refs, remain unprotected; ISS-001 stays open as an accepted technical residual risk and must not be described as technically resolved.
+- The user had already confirmed that the recovered Alpha V0.00 APK is saved in phone Downloads (ISS-003 user-save action satisfied; transferred-copy checksum remains unverified).
+- T-041, T-042, T-043 and T-044 are complete. TASKS.md, G00_ISSUES_REGISTER.md, the G-00 checkpoint, GOALS.md, MASTER_RECORD.md, RECOVERY.md and this timeline entry were updated and read back. No application source or repository visibility was changed.
+- G-00 / M0 is closed with the accepted exception. **G-03 is now the active app-delivery goal.** The next technical gate is the Sketchware Pro v7 proof exercise, especially Kotlin/library and prebuilt ARM64 JNI packaging/loading; no migration or APK build is authorised by this record update.
