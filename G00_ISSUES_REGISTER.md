@@ -1,0 +1,45 @@
+# MYAI 2.0 — G-00 Outstanding Issues Register
+
+**Created:** 17 December 2026  
+**Authority:** G-00 / M0 — MYAI 2.0 Project Reorganisation  
+**Maintained in:** `PeareMichael/Myai-records`  
+**Rule:** One current register for defects, incomplete integrations, risks and unresolved decisions. Statuses are evidence-based; historical observations are not promoted to current defects without confirmation.
+
+## Status and priority definitions
+
+- **OPEN** — identified, needs action/evidence.
+- **BLOCKED** — cannot progress until a specific dependency or user action is resolved.
+- **IN_PROGRESS** — being actively investigated or addressed.
+- **DEFERRED** — retained for a later goal; not a current G-00 blocker unless stated.
+- **RESOLVED** — fix or decision is saved and verified; retain history.
+
+Priority: **P1** threatens G-00 acceptance or a critical preservation/recovery boundary; **P2** material project risk or required before app migration/release; **P3** later enhancement/housekeeping.
+
+## Current issues
+
+| ID | Priority | Status | Issue / evidence | Required action and acceptance evidence | Owner/task |
+|---|---|---|---|---|---|
+| ISS-001 | P1 | BLOCKED | Known-good Alpha V0.00 branch `known-good/myai-alpha-v0.00-with-bundled-model` and Master reference branch report `protected: false` through GitHub. Exact SHAs are recorded, but GitHub-side write protection is not enforced. The current connected GitHub actions expose no branch-protection/ruleset write operation. | Enable branch rules in GitHub settings to prevent deletion/force-push and restrict writes; then re-read the branch/ruleset API and record verified enforcement. Until then, treat branches as procedurally read-only only. | User GitHub settings; T-041/T-044 |
+| ISS-002 | P1 | IN_PROGRESS | GitHub Actions runner/job startup failures: runs #699 and #700 failed before steps/logs were available; run #708 also failed; latest run #712 is queued for current docs HEAD `0367275127d3ace8794e7157b6a4096bdd8faaba`. Root cause is unconfirmed; no source compile/test step has been shown to fail. | Inspect #712 job assignment/result. If it starts, verify exact-head unit/native compile steps. If it fails before steps again, use the visible job annotation or owner-side GitHub Actions settings evidence; do not blindly change source or increase paid usage. | T-041/T-043 |
+| ISS-003 | P1 | OPEN — time-bound | Historical Alpha V0.00 bundled-model APK artifact ID `16861650778`, SHA-256 `1f9b76324a52e16106d562844f2b6d32cdf7c12206bb5c01a926d654cdada296`, expires 15 March 2027. The protected source branch preserves source, not the APK binary. | Download the exact workflow artifact and retain a durable copy in approved storage; verify ZIP/APK contents and checksum after transfer. Do not rebuild it as a substitute for preserving the historical binary. | T-041/T-044 |
+| ISS-004 | P1 | OPEN — compatibility proof | Sketchware Pro is the approved app-building environment, but the installed version is not recorded and current Kotlin/Compose/CMake/JNI/llama.cpp/GGUF compatibility is not proven. | When ready to perform the on-device compatibility proof, confirm installed Sketchware Pro version; test export/import round trip, Kotlin/library support, prebuilt ARM64 JNI packaging/loading and large asset/private-storage handling in a disposable project. Record evidence before migration. | T-040/T-043 |
+| ISS-005 | P2 | OPEN | Public `PeareMichael/MyAi-source-code` is an earlier/incomplete source snapshot relative to private `myai-growing-mind`; it lacks newer Brain, conversation, Identity and Personality areas. | Decide and document whether this repository remains a public mirror, is retired, or is synchronised from the private canonical source. Do not overwrite it until a publication/sync policy is explicit and differences are reviewed. | T-042/T-043 |
+| ISS-006 | P2 | OPEN | `PeareMichael/MyAi-2.0-beta` inspected root contains only README.md; repository size reported as 0 and no release artifact was evidenced. | Confirm its intended future release role and define release contents/evidence before publishing. No release publication during G-00. | T-042/T-044 |
+| ISS-007 | P1 | DEFERRED to G-03 / T-043 | Current app source contains Brain contract, GGUF store/validator, llama.cpp Kotlin engine, C++ JNI and pinned native runtime; real target GGUF import/load/inference and handset performance remain unverified. | Under T-043, map approved Brain requirements to source/tests and confirm CI evidence; actual phone inference remains a later user-performed acceptance test. Do not rebuild the Brain unnecessarily or claim runtime success from source presence. | T-043; later G-03 |
+| ISS-008 | P1 | IN_PROGRESS | Approved requirements-to-code/test traceability is not yet complete. The feature inventory and source/test map exist, but each approved major requirement still needs status and evidence mapping. | Produce a concise matrix linking each approved requirement to source, contract/module, tests, exact CI/build/device evidence and implemented/partial/missing/unverified status. | T-043 |
+| ISS-009 | P2 | IN_PROGRESS | Multiple dated source docs/checkpoints contain stale priorities, old branch SHAs, old device variant and historical verification statements. Top-level authority notices were added to key records/docs; not every historical snapshot has been individually reconciled. | Continue auditing dated records. Preserve historical entries but label them as historical/superseded; do not bulk rewrite evidence or delete history. | T-042 |
+| ISS-010 | P2 | OPEN | Some historical task and roadmap statuses still describe app work as active while G-00 is the current programme priority. Duplicate task IDs T-032 through T-035 have been corrected; all 48 task rows now have unique IDs. | Finish checking active/paused/deferred status, dependencies and acceptance criteria. Ensure G-03 app tasks are sequenced behind G-00 without losing their requirements. | T-042 |
+| ISS-011 | P2 | OPEN | Exact current Sketchware project export/backup and restore workflow has not been proven. Proposed folder layout and recovery steps are documented but not executed. | After compatibility proof, export and re-import a disposable project, record version/project ID/hash and prove recovery. Do not claim the proposed workflow is tested yet. | T-040/T-043 |
+| ISS-012 | P3 | DEFERRED | Actual public mirror sync, beta release publishing, advanced Learning/Personality adaptation, secure direct cloud update communication and full app development are outside current G-00 scope. | Retain in approved goals/ideas; only start when the relevant goal and approval boundary permits. | Later goals |
+
+## Resolved during T-042
+
+- **Duplicate task IDs:** resolved in TASKS.md. Original G-13 T-035 command-directory task and G-17/G-18 T-033/T-034 tasks retained. Later conflicting tasks assigned T-045, T-046, T-047 and T-048. ROADMAP_SUGGESTIONS.md references updated. All 48 task rows were checked for uniqueness.
+- **Current programme authority:** opening sections of MASTER_RECORD.md and RECOVERY.md updated to G-00 active; G-03 remains next app-delivery priority.
+- **Source-of-truth clarification:** private `myai-growing-mind` is the current development workspace; public `MyAi-source-code` is an incomplete mirror candidate, not the current baseline.
+- **Device and test policy:** current device is Galaxy A14 4G (SM-A145P, 4 GB RAM); no emulator tests; physical testing is user-performed.
+- **Technical workstream naming:** source-project WS1–WS6 retained as technical subsystem ownership map; programme workstreams remain COORD/SFD/ARC/TST/ADM/SYS.
+
+## Review rule
+
+Update this register whenever a material issue is found, resolved, deferred, blocked or reprioritised. Link the exact commit, workflow run, file or decision. Never close an issue based solely on intention or source presence. T-044 must link this register from the final G-00 checkpoint.
