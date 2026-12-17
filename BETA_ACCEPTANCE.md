@@ -1,3 +1,5 @@
+> **Current acceptance update — 17 December 2026:** This checklist was approved on 15 December as the Foundation Test Beta baseline. On 16 December the user changed the next APK requirement: it must include a genuinely working Brain, reusing the preserved Master implementation. Therefore, the foundation checks below remain required, but the next candidate also requires genuine typed Brain responses and multi-turn conversation verification; the old exclusion of Brain applies only to the earlier foundation-only definition and is superseded for the next APK. The user also directed no debug APK: only an explicitly authorised, signed release APK may be produced for handset testing. Do not run emulator tests. Physical-device testing is user-performed on the Samsung Galaxy A14 4G (SM-A145P, 4 GB RAM). T-043 must reconcile this checklist with the live source and exact acceptance evidence before G-03 resumes.
+
 # MYAI 2.0 — FOUNDATION TEST BETA ACCEPTANCE CHECKLIST
 
 Date: 15 December 2026
@@ -14,7 +16,7 @@ A feature is not accepted merely because its screen, status label or code exists
 ## Required functional checks
 
 ### 1. App launch and navigation
-- [ ] Debug/beta APK builds reproducibly from the recorded source revision.
+- [ ] An explicitly authorised signed release APK builds reproducibly from the recorded source revision; do not build or provide a debug APK.
 - [ ] APK installs and launches on the confirmed Samsung Galaxy A14 model (4 GB RAM).
 - [ ] Home, Orientation, Memory and Diagnostics pages can be opened and navigated without a crash.
 - [ ] App remains usable after navigating between pages and returning Home.
@@ -40,7 +42,7 @@ A feature is not accepted merely because its screen, status label or code exists
 - [ ] Report identifies app/build and device/Android details, available resource information, Orientation state, Memory record count, Speech readiness, recent operational event names and crash status.
 - [ ] Report includes the privacy disclosure.
 - [ ] Report excludes memory text, orientation answers and conversation transcripts; it must not expose credentials, account identifiers or private user content.
-- [ ] Report accurately labels Offline AI as not integrated; it must not imply a working Brain exists.
+- [ ] Report accurately reflects the real Brain integration/runtime state; do not label it absent if present in source, and do not claim working inference until exercised on the target phone.
 
 ### 5. Speech — current scope is text-to-speech output
 - [ ] Speech engine initialisation result is reflected accurately in the UI/status.
@@ -53,7 +55,7 @@ A feature is not accepted merely because its screen, status label or code exists
 
 ### Automated / CI
 - [ ] Relevant unit tests pass for Memory repository/rules, Orientation persistence, Speech lifecycle/request policy and Diagnostics report formatting/privacy.
-- [ ] Android debug APK build passes.
+- [ ] The approved signed release APK build and signature verification pass.
 - [ ] CI run URL/ID, source commit and artifact identity are recorded.
 - Automated tests do not substitute for the device checks below.
 
@@ -65,8 +67,16 @@ A feature is not accepted merely because its screen, status label or code exists
 - [ ] Record Android version, app version, APK/source commit, pass/fail/warn outcomes and any defects.
 - [ ] Re-test any fixed failures before acceptance.
 
-## Explicitly outside G-03 acceptance
-- Genuine AI conversation or offline model inference.
+## Additional next-APK Brain acceptance — approved 16 December 2026
+- [ ] The existing Master Brain implementation is reused; no placeholder or canned response is accepted.
+- [ ] The approved Qwen2 1.5B Instruct GGUF Q3_K_M model is imported/validated and loads through the real llama.cpp runtime on the physical Galaxy A14 4G.
+- [ ] Typed user messages produce genuine model-generated responses through the normal chat path.
+- [ ] Multi-turn conversation context, streaming/Stop, errors and unavailable states behave correctly.
+- [ ] Model/runtime, memory use, startup, latency, stability and offline behaviour are recorded from the physical device.
+- [ ] Do not claim Brain acceptance from source presence, GGUF metadata validation, fake-engine tests or CI compilation alone.
+
+## Explicitly outside the original Foundation Test Beta baseline
+- Speech recognition / voice input.
 - Speech recognition / voice input.
 - Complete Learning, Personality, Mood or all-feature integrated operation.
 - Secure direct cloud communication, encryption migration or full backup/recovery.
