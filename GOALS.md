@@ -25,7 +25,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 
 ## Major milestone roadmap
 
-| M0 — Project reorganisation | Establish a clear, protected and automation-ready MYAI 2.0 project structure before continuing app construction. | G-00 | Active — newly approved 17 December 2026. This is a preparatory programme goal; it does not replace or complete the Android app milestones. |
+| M0 — Project reorganisation | Establish a clear, traceable and recoverable MYAI 2.0 project structure before continuing app construction. | G-00 | **Completed 17 December 2026 with user-approved GitHub Free-plan exception.** Archive refs are procedural recovery copies, not technical branch protection; residual risk ISS-001 remains open. |
 
 | Milestone | Major outcome | Goals | Status / completion evidence |
 |---|---|---|---|
@@ -44,7 +44,7 @@ The Android app is the first delivery platform, not the limit of the overall amb
 
 | Goal ID | Goal / desired outcome | Milestone | Status | Notes |
 |---|---|---|---|---|
-| G-00 | Reorganise the MYAI 2.0 project and establish a protected, traceable, verified foundation for continuing development in Sketchware Pro. | M0 | **Active — checkpoint produced; blocked on ISS-001/ISS-003 preservation actions** | Audit repositories, records, discussions, tasks, ideas and the current app/source baseline; reconcile unfinished work; map requirements to implementation and tests; identify defects and gaps; establish repeatable backup/versioning/recovery; and produce one authoritative, evidence-based starting checkpoint. Preserve source/history and user-approved decisions; do not claim functionality, builds or device tests without evidence. |
+| G-00 | Reorganise the MYAI 2.0 project and establish a traceable, verified foundation for continuing development in Sketchware Pro. | M0 | **Completed 17 December 2026 with accepted limitation** | Repository/source audit, records reconciliation, requirements-to-source/test traceability, Sketchware compatibility assessment, prioritised issue register and authoritative checkpoint are complete and read-back verified. User explicitly chose to retain GitHub Free and accept the lack of technical branch protection; ISS-001 remains open as a disclosed residual risk. User confirmed the historical Alpha V0.00 APK is saved in phone Downloads (ISS-003 user-save action satisfied; transferred-copy checksum unverified). No APK/device/runtime verification is implied. |
 | G-01 | Complete the MyAi 2.0 Records Foundation. | M1 | Completed | Permanent records and recovery foundation established. |
 | G-03 | Get the MyAi 2.0 app testable: build a working, installable and testable foundation beta on the Samsung Galaxy A14 4G (4 GB RAM baseline). | M2 | Next app-delivery priority after G-00 | Retain the foundation functional checks and complete them after project reorganisation; do not confuse them with the later all-features minimal prototype G-16. The user subsequently required the next APK to include a genuinely working Brain, so the original foundation-only exclusion of Brain is superseded for the next APK candidate; see BETA_ACCEPTANCE.md. |
 | G-04 | Resume and advance MyAi 2.0 development beyond the testable foundation. | M3–M6 | Pending | Broad continuation goal covering the next major capability-development stages. Detailed outcomes are represented by G-10, G-11, G-05 and G-12. |
