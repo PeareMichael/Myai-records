@@ -11,12 +11,12 @@
 
 | Task | Status | Outcome |
 |---|---|---|
-| T-041 — repository/source audit and operating/recovery design | **Blocked on user action** | Inventory, repository roles, recovery design and Alpha artifact verification are complete. Remaining acceptance blockers are GitHub branch protection and durable APK retention (ISS-001/ISS-003). |
+| T-041 — repository/source audit and operating/recovery design | **Blocked on user action** | Inventory, repository roles, recovery design and Alpha artifact verification are complete. Remaining acceptance blocker is GitHub branch protection (ISS-001); user-confirmed local APK retention resolves the save action under ISS-003, with on-device checksum verification still optional. |
 | T-042 — reconcile tasks, decisions, ideas and records | **Completed** | Current authority corrected, duplicate IDs resolved, 48 task rows verified unique, command/goal/acceptance/idea references reconciled, dependency-led order recorded. |
 | T-043 — source/build baseline and Sketchware compatibility | **Completed** | Source inventory, requirement/test map, compatibility matrix and baseline report created and read-back verified. T-039 Master comparison refreshed. |
 | T-044 — final checkpoint and handover | **Checkpoint produced; waiting on T-041 blockers** | This document consolidates the verified foundation. Read-back and final closure remain dependent on user-side preservation actions. |
 
-**G-00 cannot be marked complete yet.** The two hard preservation requirements remain open: technical branch protection and a durable user-controlled copy of the historical APK.
+**G-00 cannot be marked complete yet.** The remaining hard preservation blocker is technical branch protection. The user confirmed on 17 December 2026 that the historical Alpha V0.00 APK is saved in the phone's Downloads folder (ISS-003 USER-SAVED); the transferred copy checksum has not been independently verified on-device.
 
 ## 2. Repository roles and exact baselines
 
