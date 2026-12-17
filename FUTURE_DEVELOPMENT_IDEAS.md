@@ -1,3 +1,5 @@
+> **Current authority notice — 17 December 2026:** This is a future-ideas register, not an active task list. G-00 — MYAI 2.0 Project Reorganisation is the current active goal; do not let future ideas interrupt it. Current approved goals/tasks are in GOALS.md and TASKS.md. Duplicate deferred task IDs have been reconciled: Identity/Personality/Memory boundaries T-048, Personality adaptation T-045, and module tests T-046. No emulator tests; physical-device testing is user-performed on Galaxy A14 4G.
+
 # MYAI 2.0 — Future Development Ideas
 
 Last updated: 15 December 2026
@@ -81,7 +83,7 @@ These ideas were added to the MYAI Development Roadmap for later design review. 
 5. **Independent and integrated verification:** test Identity, Personality and Memory independently and together for permissions, continuity, regression, unwanted-change prevention and recovery.
 6. **Mood remains deferred:** Mood is not part of current development or G-16. Any later Mood subsystem requires a fresh design review and explicit approval.
 
-Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-032–T-034 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or delay G-03.
+Suggested sequencing: establish module boundaries first; define evidence and user controls before enabling adaptation; then implement independent module tests and integration tests as the relevant goals are scheduled. Link these ideas to deferred tasks T-045, T-046 and T-048 in TASKS.md and future goals G-05, G-11 and G-12. Do not create an active parallel workstream or delay G-03.
 
 ## MYAI Project Maintenance System — codebase and build health
 
